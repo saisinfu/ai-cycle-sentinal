@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T01:04:55Z",
+ "updated_at": "2026-11-30T01:12:11Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1194,6 +1194,72 @@
      "key": "market",
      "label": "Milton Berg Edge: ตลาดปิด 27 พ.ย. 2026",
      "url": "https://miltonbergedge.com/daily/2026-11-27?via=x#sp500-best-week-since-april-2025"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-11-30",
+   "indicators": {
+    "tsa_throughput_yoy_pct": -0.1,
+    "us_hotel_revpar_yoy_pct": 12.9,
+    "wti_usd": 83.08,
+    "real_disposable_income_yoy_pct": 1.61,
+    "bkng_room_nights_growth_yoy_pct": 6.7
+   },
+   "confidence": {
+    "tsa": "low",
+    "hotel": "medium",
+    "oil": "high",
+    "income": "high",
+    "bookings": "medium",
+    "prices": "high"
+   },
+   "notes_th": {
+    "tsa": "ผู้โดยสาร TSA เฉลี่ย 7 วัน 21–27 พ.ย. (ช่วงวันขอบคุณพระเจ้า) 17.02 ล้านคน เทียบวันเดียวกันปีก่อน 17.04 ล้าน = −0.1% จากเดิม −0.8% · ความเชื่อมั่นต่ำ: ตัวเลขมาจากบทความที่อ้างข้อมูล TSA เพราะเปิดหน้า TSA โดยตรงไม่ได้ และตัวเลขวันขอบคุณพระเจ้า (−10.6%) อาจถูกปรับ",
+    "hotel": "ไม่มีข้อมูลใหม่ คงค่าเดิม · RevPAR โรงแรมสหรัฐฯ สัปดาห์ 8–14 พ.ย. 2026 +12.9% เทียบปีก่อน (ฐานปีก่อนต่ำเพราะรัฐบาลปิด) ยังไม่พบรายงานสัปดาห์ถัดไป",
+    "oil": "น้ำมัน WTI $83.08/บาร์เรล (ปิด 27 พ.ย. Yahoo Finance) จากเดิม $83.68 · OPEC+ (29 พ.ย.) ตกลงโควตาปี 2027 ไม่ได้ คงเป้าไตรมาส 1 · ฮูตีอ้างโจมตีท่าเรือเจดดาห์และโรงก๊าซซาอุฯ (ยังไม่ยืนยันความเสียหาย) · คืนวันอาทิตย์ WTI ทรงตัวแถว $83 ยังต่ำกว่าเกณฑ์กังวล $95",
+    "income": "รายได้หลังหักภาษีที่แท้จริง ต.ค. 2026 +1.61% เทียบปีก่อน (FRED อัปเดต 25 พ.ย.: 18,460 vs 18,168 พันล้านดอลลาร์) จากเดิม +0.95% (ก.ย.) ดีขึ้น",
+    "bookings": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Booking Holdings คืนห้องพักไตรมาส 3/2026 +6.7%",
+    "prices": "ราคาปิดล่าสุดจาก Yahoo Finance (ศ. 27 พ.ย.): BKNG $150.39 (+0.60% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -31.54%) · MAR $421.01 (+1.26% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -1.90%) · ABNB $179.16 (+4.07% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -5.95%) · ตลาดสหรัฐฯ วันจันทร์ 30 พ.ย. ยังไม่เปิด (เปิดคืนนี้เวลาไทย) คืนวันอาทิตย์ฟิวเจอร์สสหรัฐฯ บวกเล็กน้อย"
+   },
+   "prices": {
+    "BKNG": 150.39,
+    "MAR": 421.01,
+    "ABNB": 179.16
+   },
+   "prices_as_of": "2026-11-27",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "tsa",
+     "label": "The Company Chronicle: TSA Thanksgiving week figures",
+     "url": "https://thecompanychronicle.com/story/tsa-thanksgiving-week-wednesday-up-2-4-percent-thursday-down-10-6-november-28-2026"
+    },
+    {
+     "key": "tsa",
+     "label": "The Company Chronicle: TSA Thanksgiving run-up",
+     "url": "https://thecompanychronicle.com/story/tsa-thanksgiving-run-up-flat-vs-2025-monday-2-56-million-november-24-2026"
+    },
+    {
+     "key": "hotel",
+     "label": "Hospitality Net: US hotel results week ending 14 Nov",
+     "url": "https://www.hospitalitynet.org/news/4135615/us-hotel-results-for-week-ending-14-november"
+    },
+    {
+     "key": "income",
+     "label": "FRED DSPIC96",
+     "url": "https://fred.stlouisfed.org/data/DSPIC96"
+    },
+    {
+     "key": "oil",
+     "label": "Reuters via BusinessDay: OPEC+ fails to agree on 2027 decisions",
+     "url": "https://www.businessday.co.za/world/2026-11-29-opec-fails-to-agree-on-key-2027-decisions-as-rifts-emerge/"
     }
    ],
    "created_by": "claude",

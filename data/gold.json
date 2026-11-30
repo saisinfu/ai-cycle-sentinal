@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T01:04:55Z",
+ "updated_at": "2026-11-30T01:12:11Z",
  "readings": [
   {
    "date": "2026-11-20",
@@ -656,6 +656,65 @@
      "key": "market",
      "label": "Milton Berg Edge: ตลาดปิด 27 พ.ย. 2026",
      "url": "https://miltonbergedge.com/daily/2026-11-27?via=x#sp500-best-week-since-april-2025"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-11-30",
+   "indicators": {
+    "real_yield_10y_pct": 2.73,
+    "usd_index_change_3m_pct": 4.3,
+    "central_bank_gold_tonnes_q": 321.2,
+    "gold_etf_flows_tonnes_1m": 19,
+    "breakeven_inflation_10y_pct": 2.15,
+    "gold_usd_oz": 3668.5,
+    "usd_thb": 34.02,
+    "thai_gold_bar_sell_thb": 58950
+   },
+   "confidence": {
+    "real_yield": "high",
+    "dollar": "high",
+    "central_banks": "high",
+    "etf_flows": "medium",
+    "inflation_expect": "low",
+    "prices": "high"
+   },
+   "notes_th": {
+    "real_yield": "ดอกเบี้ยแท้จริง 10 ปีสหรัฐฯ (TIPS) 2.73% (FRED 25 พ.ย.) จากเดิม 2.88% (19 พ.ย.) ลดลง 0.15 จุด แต่ยังสูงกว่าเกณฑ์ 2.5% เป็นแรงกดดันหลักต่อทอง",
+    "dollar": "ดัชนีดอลลาร์ (DXY) 104.01 (27 พ.ย.) เทียบ 3 เดือนก่อน 99.70 = +4.3% จากเดิม +4.4% ดอลลาร์ยังแข็ง กดดันทอง",
+    "central_banks": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ธนาคารกลางทั่วโลกซื้อทองสุทธิไตรมาส 3/2026 = 321.2 ตัน (WGC) ยังเป็นแรงหนุนหลัก",
+    "etf_flows": "ไม่มีข้อมูลใหม่ คงค่าเดิม · กองทุนทองทั่วโลก ต.ค. 2026 ถือทองเพิ่ม 19 ตัน ตัวเลข พ.ย. ยังไม่ออก (คาดต้น ธ.ค.)",
+    "inflation_expect": "ไม่มีข้อมูลใหม่ คงค่าเดิม · เงินเฟ้อคาดการณ์ 10 ปีสหรัฐฯ 2.15% (FRED 20 พ.ย.) ความเชื่อมั่นต่ำ หาค่ารายวันใหม่ไม่ได้ (ค่าเฉลี่ยรายสัปดาห์ถึง 27 พ.ย. = 2.13% ใกล้เคียงเดิม)",
+    "gold_thai": "ทองโลก (GC=F) $3,668.5/ออนซ์ (ปิด 27 พ.ย. Yahoo) จากเดิม $3,535.8 (+3.8%) · คืนวันอาทิตย์ทองขึ้นต่อราว +1% แถว $3,700 · เงินบาท 34.02 บาท/ดอลลาร์ (Yahoo 27 พ.ย.) · ทองแท่งไทย 96.5% ขายออก: คงค่า 58,950 บาท (สมาคมค้าทองคำ 27 พ.ย.) เพราะเปิดเว็บสมาคมไม่ได้ (สื่อรายงานราคา 29 พ.ย. 58,800 บาท ยังไม่ยืนยันจากสมาคม) สำหรับคนถือทองในไทย: ทองโลกเป็นตัวหลัก ถ้าเงินบาทแข็งขึ้น ราคาทองไทยจะขึ้นน้อยกว่าทองโลก",
+    "prices": "ราคาปิดล่าสุดจาก Yahoo Finance (ศ. 27 พ.ย.): GLD $334.40 (+2.12% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -32.57%) · GDX $79.18 (+7.16% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -31.65%) · ตลาดสหรัฐฯ วันจันทร์ 30 พ.ย. ยังไม่เปิด (เปิดคืนนี้เวลาไทย) คืนวันอาทิตย์ฟิวเจอร์สสหรัฐฯ บวกเล็กน้อย"
+   },
+   "prices": {
+    "GLD": 334.4,
+    "GDX": 79.18
+   },
+   "prices_as_of": "2026-11-27",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "real_yield",
+     "label": "FRED DFII10",
+     "url": "https://fred.stlouisfed.org/graph/?id=DFII10"
+    },
+    {
+     "key": "inflation_expect",
+     "label": "FRED T10YIE (weekly)",
+     "url": "https://fred.stlouisfed.org/graph?graph_id=581495"
+    },
+    {
+     "key": "gold_thai",
+     "label": "PPTV: ราคาทองวันนี้",
+     "url": "https://www.pptvhd36.com/wealth/information/gold-price"
     }
    ],
    "created_by": "claude",

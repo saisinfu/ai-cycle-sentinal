@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T01:04:55Z",
+ "updated_at": "2026-11-30T01:12:11Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1079,6 +1079,62 @@
      "key": "prices",
      "label": "Yahoo Finance (data/market.json)",
      "url": "https://finance.yahoo.com/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-11-30",
+   "indicators": {
+    "consumer_sentiment": 51.5,
+    "food_services_sales_yoy_pct": 7.0,
+    "food_at_home_cpi_yoy_pct": 1.77,
+    "fao_food_price_yoy_pct": 5.9,
+    "costco_us_comp_sales_pct": 8.1
+   },
+   "confidence": {
+    "sentiment": "medium",
+    "restaurant_sales": "medium",
+    "food_inflation": "high",
+    "input_cost": "high",
+    "costco_comps": "high",
+    "prices": "high"
+   },
+   "notes_th": {
+    "sentiment": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ความเชื่อมั่นผู้บริโภค ม.มิชิแกน พ.ย. 2026 ค่าสุดท้าย 51.5 (ต่ำกว่าเกณฑ์กังวล 55) ค่าเบื้องต้น ธ.ค. ออกกลางเดือน",
+    "restaurant_sales": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ยอดขายร้านอาหาร ต.ค. 2026 +7.0% เทียบปีก่อน ยังไม่มีเดือนใหม่",
+    "food_inflation": "คงไว้ +1.77% (ก.ย. 2026) · CPI ต.ค. ออกแล้วแต่คำนวณเทียบปีก่อนไม่ได้ เพราะ CPI ต.ค. 2025 ถูกยกเลิกช่วงรัฐบาลปิด · CPI พ.ย. ออก 10 ธ.ค.",
+    "input_cost": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ดัชนีราคาอาหารโลก FAO ต.ค. 2026 +5.9% เทียบปีก่อน ตัวเลขใหม่ออก 4 ธ.ค.",
+    "costco_comps": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Costco ยอดขายสาขาเดิมในสหรัฐฯ ต.ค. 2026 +8.1% · ตัวเลข พ.ย. ออกต้น ธ.ค. · Adobe: ยอดช้อปออนไลน์ Black Friday สหรัฐฯ สูงสุดเป็นประวัติการณ์ $13.1 พันล้าน +11.1%",
+    "prices": "ราคาปิดล่าสุดจาก Yahoo Finance (ศ. 27 พ.ย.): COST $1,097.81 (+1.01% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -1.43%) · PEP $144.60 (+0.47% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -15.19%) · MCD $282.62 (-0.31% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -17.13%) · ตลาดสหรัฐฯ วันจันทร์ 30 พ.ย. ยังไม่เปิด (เปิดคืนนี้เวลาไทย) คืนวันอาทิตย์ฟิวเจอร์สสหรัฐฯ บวกเล็กน้อย"
+   },
+   "prices": {
+    "COST": 1097.81,
+    "PEP": 144.6,
+    "MCD": 282.62
+   },
+   "prices_as_of": "2026-11-27",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "food_inflation",
+     "label": "FRED CUSR0000SAF11",
+     "url": "https://fred.stlouisfed.org/data/CUSR0000SAF11"
+    },
+    {
+     "key": "costco_comps",
+     "label": "Costco October 2026 sales (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/11/04/3395861/0/en/index.html"
+    },
+    {
+     "key": "costco_comps",
+     "label": "Adobe holiday shopping report",
+     "url": "https://business.adobe.com/resources/holiday-shopping-report.html"
     }
    ],
    "created_by": "claude",
