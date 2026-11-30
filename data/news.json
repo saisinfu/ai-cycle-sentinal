@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T01:13:14Z",
+ "updated_at": "2026-11-30T13:55:00Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -4166,6 +4166,116 @@
     {
      "label": "Adobe: Holiday shopping report",
      "url": "https://business.adobe.com/resources/holiday-shopping-report.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-set-uptick-rule-boT-loan-caps",
+   "date": "2026-11-30",
+   "time_utc": "2026-11-30T10:35:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "thailand",
+   "title_th": "SET +2.1% ปิด 1,470 หลังคุมชอร์ต · ธปท.เล็งลดเพดานดอกเบี้ยเงินกู้",
+   "summary_th": "30 พ.ย. ดัชนี SET ปิด 1,470.67 จุด +30.38 จุด (+2.11%) มูลค่าซื้อขาย 9.19 หมื่นล้านบาท นำโดย DELTA, GULF และหุ้นธนาคาร หลัง ก.ล.ต./ตลาดฯ กลับมาใช้กฎ uptick rule คุมการชอร์ตชั่วคราว 30 พ.ย.–30 ธ.ค. · มีรายงานว่าแบงก์ชาติวางแผนลดเพดานดอกเบี้ยสินเชื่อบางประเภทในปีหน้าเพื่อแก้หนี้ครัวเรือน (รายละเอียดยังไม่ยืนยัน แหล่งข่าวเดียว)",
+   "impacts": [
+    {
+     "target": "main:kkp",
+     "label_th": "KKP เกียรตินาคินภัทร",
+     "direction": "mixed",
+     "strength": "medium",
+     "reason_th": "การคุมชอร์ตและบรรยากาศหุ้นแบงก์ฟื้นช่วยหนุนราคาระยะสั้น แต่ถ้าเพดานดอกเบี้ยสินเชื่อรายย่อย/เช่าซื้อถูกลด อาจกดส่วนต่างดอกเบี้ยของ KKP ที่มีสินเชื่อรถยนต์สัดส่วนสูง"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องเปลี่ยนแผน KKP ยังซื้อตามแผนปกติ ให้ติดตามว่าเพดานดอกเบี้ยใหม่ครอบคลุมสินเชื่อเช่าซื้อรถหรือไม่",
+   "watch_next_th": "รายละเอียดมาตรการเพดานดอกเบี้ยจากแบงก์ชาติ · uptick rule สิ้นสุด 30 ธ.ค.",
+   "caveat_th": "ข่าวเพดานดอกเบี้ยมาจากแหล่งเดียวและยังไม่มีรายละเอียด ถ้าไม่ครอบคลุมสินเชื่อรถ ผลต่อ KKP อาจน้อยมาก และการเด้งจากกฎคุมชอร์ตอาจอยู่ได้ไม่นาน",
+   "sources": [
+    {
+     "label": "Kaohoon International – Market Roundup 30 Nov 2026",
+     "url": "https://www.kaohooninternational.com/markets/595812"
+    },
+    {
+     "label": "Kaohoon International – Thai stocks rise 2.65% (intraday)",
+     "url": "https://www.kaohooninternational.com/markets/595736"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-huang-congress-dec1-3",
+   "date": "2026-11-30",
+   "time_utc": "2026-11-30T11:00:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "sector",
+   "title_th": "Jensen Huang ถูกสภาฯ สหรัฐฯ ซักถาม 1–3 ธ.ค. เรื่องความมั่นคง-ส่งออกชิป",
+   "summary_th": "ซีอีโอ Nvidia ที่เพิ่งกลับมารับตำแหน่ง 23 พ.ย. จะให้ปากคำต่อ 3 คณะกรรมาธิการสภาผู้แทนฯ วันที่ 1 ธ.ค. ที่ปรึกษากฎหมาย Nvidia วันที่ 2 ธ.ค. และต่อกรรมาธิการการธนาคารวุฒิสภา 3 ธ.ค. ประเด็นความสัมพันธ์กับผู้ต้องสงสัยเป็นสายลับจีนและการปฏิบัติตามกฎคุมส่งออกชิป · สัปดาห์ก่อน Nvidia +20% และ Nasdaq +6.7%",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวด AI / ชิป (KLAC, AVGO, ETN)",
+     "direction": "mixed",
+     "strength": "medium",
+     "reason_th": "ถ้าการซักถามนำไปสู่กฎคุมส่งออกชิปที่เข้มขึ้นหรือการสอบสวนขยาย หุ้นชิปอาจผันผวนแรงอีก แต่ถ้าผ่านไปได้โดยไม่มีประเด็นใหม่ ความกังวลอาจลดลง"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ (QQQ)",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "Nvidia เป็นหุ้นน้ำหนักใหญ่ใน NASDAQ-100 ข่าวร้ายจากการซักถามจะกดดัชนีโดยตรง"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องเปลี่ยนแผน หมวด AI ยังซื้อตามปกติ ถ้าหุ้นชิปร่วงจากข่าวนี้แบบทั้งกลุ่ม แผนจะใช้เงินสำรองซื้อเพิ่มเองตามกฎ (บริษัทเดียวไม่เกิน ×1.5)",
+   "watch_next_th": "1 ธ.ค. Huang ให้ปากคำสภาผู้แทนฯ · 3 ธ.ค. วุฒิสภา · 3 ธ.ค. ผลประกอบการ Marvell",
+   "caveat_th": "เป็นการให้ปากคำแบบปิด (transcribed interview) อาจไม่มีข้อมูลใหม่หลุดออกมา และตลาดอาจสนใจตัวเลขจ้างงาน 4 ธ.ค. มากกว่า",
+   "sources": [
+    {
+     "label": "CBS News – Huang still set to testify before Congress",
+     "url": "https://www.cbsnews.com/news/jensen-huang-congress-reinstatement-nvidia/"
+    },
+    {
+     "label": "TipRanks – Markets brace for Huang's testimony and jobs report",
+     "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-premarket-futures-up-oil-hormuz",
+   "date": "2026-11-30",
+   "time_utc": "2026-11-30T13:50:00Z",
+   "run": "evening",
+   "level": "low",
+   "category": "market",
+   "title_th": "ก่อนเปิดตลาด: ฟิวเจอร์ส Nasdaq +1% S&P +0.5% น้ำมันเด้งจากฮอร์มุซ",
+   "summary_th": "เช้า 30 พ.ย. (เวลาสหรัฐฯ) ฟิวเจอร์ส Nasdaq-100 +1.0% S&P 500 +0.5% Dow +0.3% ต่อจากสัปดาห์ก่อนที่ S&P 500 +5.7% · ผลตอบแทนพันธบัตร 10 ปี ~4.94% · Brent +1.3% ที่ ~$96.7 WTI ~$84.3 หลังมีการโจมตีเรือบรรทุกน้ำมันในช่องแคบฮอร์มุซและโรงงานพลังงานซาอุฯ แต่ทั้งเดือน พ.ย. น้ำมันยังลงราว 20% · Kospi +6.2%",
+   "impacts": [
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500 (SPY)",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "แรงซื้อต่อเนื่องจากการฟื้นตัวของหุ้นเทคโนโลยี"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ (QQQ)",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "หุ้น AI นำตลาดขึ้น แต่ยังผันผวนสูงจากความกังวลเรื่องดอกเบี้ยและ Nvidia"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร แผนซื้อตามปกติ ตลาดที่เด้งแรงทำให้ตัวคูณเงินสำรองลดลงเองตามกฎ",
+   "watch_next_th": "อ. 1 ธ.ค. ISM/JOLTS · ศ. 4 ธ.ค. จ้างงาน พ.ย. (คาด ~85,000) · 9 ธ.ค. ประชุม Fed",
+   "caveat_th": "เป็นตัวเลขก่อนเปิดตลาด อาจกลับทิศได้ระหว่างวัน และถ้าการโจมตีในอ่าวเปอร์เซียลุกลาม ราคาน้ำมันและเงินเฟ้ออาจกดตลาดหุ้น",
+   "sources": [
+    {
+     "label": "Yahoo Finance – Stock market today, Nov 30",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+    },
+    {
+     "label": "TipRanks – Stock market today, Nov 30",
+     "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
     }
    ]
   }
