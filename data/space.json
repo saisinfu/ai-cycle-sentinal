@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T01:12:11Z",
+ "updated_at": "2026-12-01T01:07:11Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1235,6 +1235,52 @@
      "key": "gpr",
      "label": "Caldara–Iacoviello GPR",
      "url": "https://www.matteoiacoviello.com/gpr.htm"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-01",
+   "indicators": {
+    "defense_budget_score": 4.5,
+    "geopolitical_risk_index": 115.8,
+    "orbital_launches_ytd_growth_pct": -2.4,
+    "rklb_backlog_growth_yoy_pct": 225.0,
+    "us10y_change_3m_pp": 0.22
+   },
+   "confidence": {
+    "defense_budget": "low",
+    "gpr": "low",
+    "launches": "low",
+    "rklb_backlog": "medium",
+    "rates": "high",
+    "prices": "high"
+   },
+   "notes_th": {
+    "defense_budget": "คงไว้ 4.5/10 สภาฯ กลับมาประชุม 30 พ.ย. งบชั่วคราวหมด 11 ธ.ค. ยังไม่ตกลงทางไป งบชั่วคราวอีกรอบ (อาจถึง ก.พ.) ดูเลี่ยงไม่ได้ ทำเนียบขาวขอเพิ่มเงิน Golden Dome และ NASA Artemis ในงบชั่วคราว · วุฒิสภารีพับลิกันพร้อมคุยเรื่องงบกลาโหม · ยังมีความเสี่ยงรัฐบาลปิด",
+    "gpr": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ใช้ค่าเดิม ≈115.8 ความเชื่อมั่นต่ำ (หน้า GPR อัปเดตรายเดือน 2 พ.ย. แต่ดึงตัวเลขไม่ได้)",
+    "launches": "ไม่มีข้อมูลใหม่ คงค่าเดิม · การปล่อยจรวดสู่วงโคจรทั่วโลกสะสมปี 2026 = 281 ครั้ง (ถึง 29 พ.ย.) เทียบช่วงเดียวกันปี 2025 288 ครั้ง = −2.4% จากเดิม +0.4% (ค่าเดิมน่าจะคลาดเคลื่อน) อีกแหล่ง (KeepTrack) ก็ติดลบ −3.4% ความเชื่อมั่นต่ำ",
+    "rklb_backlog": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Rocket Lab backlog ไตรมาส 3/2026 ≈ $3.57 พันล้าน +225% เทียบปีก่อน · 26 พ.ย. ปล่อย Electron สำเร็จ ครั้งที่ 22 ของปี (สถิติสูงสุดต่อปี)",
+    "rates": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ผลตอบแทนพันธบัตรสหรัฐฯ 10 ปี 4.94% (ปิด 27 พ.ย.) เทียบ 3 เดือนก่อน 4.72% = +0.22 จุด จากเดิม +0.19",
+    "prices": "ราคาปิดล่าสุดในระบบจาก Yahoo Finance ยังเป็นของ ศ. 27 พ.ย. เพราะงานดึงราคาอัตโนมัติรอบเช้านี้ยังไม่ทำงาน: LMT $605.88 (+1.11% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -10.47%) · RKLB $50.88 (+8.21% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -66.13%) · ASTS $26.85 (+3.19% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -79.83%) · คืนวันจันทร์ 30 พ.ย. ตลาดสหรัฐฯ ปิดบวก: Nasdaq +1.45% S&P 500 +0.65% (หุ้น AI ฟื้นต่อ) แต่ทั้งเดือน พ.ย. แย่สุดตั้งแต่ปี 2008"
+   },
+   "prices": {
+    "LMT": 605.88,
+    "RKLB": 50.88,
+    "ASTS": 26.85
+   },
+   "prices_as_of": "2026-11-27",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "defense_budget",
+     "label": "CBS News: Congress returns with short timeline to avoid shutdown",
+     "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/"
     }
    ],
    "created_by": "claude",

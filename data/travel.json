@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T01:12:11Z",
+ "updated_at": "2026-12-01T01:07:11Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1260,6 +1260,62 @@
      "key": "oil",
      "label": "Reuters via BusinessDay: OPEC+ fails to agree on 2027 decisions",
      "url": "https://www.businessday.co.za/world/2026-11-29-opec-fails-to-agree-on-key-2027-decisions-as-rifts-emerge/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-01",
+   "indicators": {
+    "tsa_throughput_yoy_pct": -0.8,
+    "us_hotel_revpar_yoy_pct": 12.9,
+    "wti_usd": 83.08,
+    "real_disposable_income_yoy_pct": 1.61,
+    "bkng_room_nights_growth_yoy_pct": 6.7
+   },
+   "confidence": {
+    "tsa": "low",
+    "hotel": "medium",
+    "oil": "high",
+    "income": "high",
+    "bookings": "medium",
+    "prices": "high"
+   },
+   "notes_th": {
+    "tsa": "ผู้โดยสาร TSA ช่วงวันขอบคุณพระเจ้า อ.–อา. (24–29 พ.ย.) รวม 15.09 ล้านคน เทียบวันเดียวกันปีก่อน 15.21 ล้าน = −0.8% (ใช้ 6 วัน เพราะยังไม่ได้ตัวเลขวันจันทร์) จากเดิม −0.1% · อา. 29 พ.ย. 3.04 ล้านคน สูงสุดของปีแต่ต่ำกว่าสถิติปีก่อน 2.9% · ความเชื่อมั่นต่ำ: ตัวเลขมาจากสื่อที่อ้างข้อมูล TSA",
+    "hotel": "ไม่มีข้อมูลใหม่ คงค่าเดิม · RevPAR โรงแรมสหรัฐฯ สัปดาห์ 8–14 พ.ย. 2026 +12.9% เทียบปีก่อน (ฐานปีก่อนต่ำเพราะรัฐบาลปิด) ยังไม่พบรายงานสัปดาห์ถัดไป",
+    "oil": "น้ำมัน WTI $83.08/บาร์เรล (ปิด 27 พ.ย. Yahoo Finance ระบบยังไม่อัปเดต) · คืนวันจันทร์ 30 พ.ย. ปิดราว $82.7 ทรงตัว · OPEC+ เลื่อนตัดสินใจโควตา · ยังต่ำกว่าเกณฑ์กังวล $95",
+    "income": "ไม่มีข้อมูลใหม่ คงค่าเดิม · รายได้หลังหักภาษีที่แท้จริง ต.ค. 2026 +1.61% เทียบปีก่อน (FRED อัปเดต 25 พ.ย.: 18,460 vs 18,168 พันล้านดอลลาร์) จากเดิม +0.95% (ก.ย.) ดีขึ้น",
+    "bookings": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Booking Holdings คืนห้องพักไตรมาส 3/2026 +6.7%",
+    "prices": "ราคาปิดล่าสุดในระบบจาก Yahoo Finance ยังเป็นของ ศ. 27 พ.ย. เพราะงานดึงราคาอัตโนมัติรอบเช้านี้ยังไม่ทำงาน: BKNG $150.39 (+0.60% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -31.54%) · MAR $421.01 (+1.26% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -1.90%) · ABNB $179.16 (+4.07% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -5.95%) · คืนวันจันทร์ 30 พ.ย. ตลาดสหรัฐฯ ปิดบวก: Nasdaq +1.45% S&P 500 +0.65% (หุ้น AI ฟื้นต่อ) แต่ทั้งเดือน พ.ย. แย่สุดตั้งแต่ปี 2008"
+   },
+   "prices": {
+    "BKNG": 150.39,
+    "MAR": 421.01,
+    "ABNB": 179.16
+   },
+   "prices_as_of": "2026-11-27",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "tsa",
+     "label": "Loungefrog: TSA Sunday after Thanksgiving 2026",
+     "url": "https://www.loungefrog.com/news/tsa-sunday-after-thanksgiving-2026-3043874-busiest-day-short-of-record"
+    },
+    {
+     "key": "tsa",
+     "label": "The Contrail: TSA numbers Thanksgiving 2026",
+     "url": "https://www.thecontrail.org/tsa-record-sunday-after-thanksgiving-2026/"
+    },
+    {
+     "key": "hotel",
+     "label": "Hotel Management: US hotel RevPAR up nearly 13%",
+     "url": "https://www.hotelmanagement.net/data-trends/us-hotel-revpar-nearly-13-year-over-year"
     }
    ],
    "created_by": "claude",

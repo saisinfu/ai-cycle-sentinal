@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T01:12:11Z",
+ "updated_at": "2026-12-01T01:07:11Z",
  "readings": [
   {
    "date": "2026-11-20",
@@ -715,6 +715,65 @@
      "key": "gold_thai",
      "label": "PPTV: ราคาทองวันนี้",
      "url": "https://www.pptvhd36.com/wealth/information/gold-price"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-01",
+   "indicators": {
+    "real_yield_10y_pct": 2.79,
+    "usd_index_change_3m_pct": 4.3,
+    "central_bank_gold_tonnes_q": 321.2,
+    "gold_etf_flows_tonnes_1m": 19,
+    "breakeven_inflation_10y_pct": 2.15,
+    "gold_usd_oz": 3668.5,
+    "usd_thb": 34.02,
+    "thai_gold_bar_sell_thb": 58650
+   },
+   "confidence": {
+    "real_yield": "high",
+    "dollar": "high",
+    "central_banks": "high",
+    "etf_flows": "medium",
+    "inflation_expect": "high",
+    "prices": "high"
+   },
+   "notes_th": {
+    "real_yield": "ดอกเบี้ยแท้จริง 10 ปีสหรัฐฯ (TIPS) 2.79% (FRED 27 พ.ย.) จากเดิม 2.73% (25 พ.ย.) สูงขึ้น 0.06 จุด ยังสูงกว่าเกณฑ์ 2.5% เป็นแรงกดดันหลักต่อทอง",
+    "dollar": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ดัชนีดอลลาร์ (DXY) 104.01 (27 พ.ย.) เทียบ 3 เดือนก่อน 99.70 = +4.3% จากเดิม +4.4% ดอลลาร์ยังแข็ง กดดันทอง",
+    "central_banks": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ธนาคารกลางทั่วโลกซื้อทองสุทธิไตรมาส 3/2026 = 321.2 ตัน (WGC) ยังเป็นแรงหนุนหลัก",
+    "etf_flows": "ไม่มีข้อมูลใหม่ คงค่าเดิม · กองทุนทองทั่วโลก ต.ค. 2026 ถือทองเพิ่ม 19 ตัน ตัวเลข พ.ย. ยังไม่ออก (คาดต้น ธ.ค.)",
+    "inflation_expect": "เงินเฟ้อคาดการณ์ 10 ปีสหรัฐฯ 2.15% (FRED 27 พ.ย.) เท่าค่าเดิม (ค่าเดิมเป็นของ 20 พ.ย.) ทรงตัว",
+    "gold_thai": "ทองโลก (GC=F) $3,668.5/ออนซ์ (ปิด 27 พ.ย. Yahoo ระบบยังไม่อัปเดต) · คืนวันจันทร์ 30 พ.ย. ทองปิดลงเล็กน้อยราว −0.2% ถึง −0.5% แถว $3,651–3,660 · เงินบาท 34.02 บาท/ดอลลาร์ (27 พ.ย.) · ทองแท่งไทย 96.5% ขายออก 58,650 บาท (สมาคมค้าทองคำ 30 พ.ย.) จากเดิม 58,950 บาท (27 พ.ย.) −300 บาท · สำหรับคนถือทองในไทย: ทองโลกเป็นตัวหลัก ถ้าเงินบาทแข็งขึ้น ราคาทองไทยจะขึ้นน้อยกว่าทองโลก",
+    "prices": "ราคาปิดล่าสุดในระบบจาก Yahoo Finance ยังเป็นของ ศ. 27 พ.ย. เพราะงานดึงราคาอัตโนมัติรอบเช้านี้ยังไม่ทำงาน: GLD $334.40 (+2.12% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -32.57%) · GDX $79.18 (+7.16% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -31.65%) · คืนวันจันทร์ 30 พ.ย. ตลาดสหรัฐฯ ปิดบวก: Nasdaq +1.45% S&P 500 +0.65% (หุ้น AI ฟื้นต่อ) แต่ทั้งเดือน พ.ย. แย่สุดตั้งแต่ปี 2008"
+   },
+   "prices": {
+    "GLD": 334.4,
+    "GDX": 79.18
+   },
+   "prices_as_of": "2026-11-27",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "real_yield",
+     "label": "FRED DFII10",
+     "url": "https://fred.stlouisfed.org/data/DFII10"
+    },
+    {
+     "key": "inflation_expect",
+     "label": "FRED T10YIE",
+     "url": "https://fred.stlouisfed.org/data/T10YIE"
+    },
+    {
+     "key": "gold_thai",
+     "label": "สมาคมค้าทองคำ ราคาทองตามประกาศ",
+     "url": "https://www.goldtraders.or.th/dailyprices"
     }
    ],
    "created_by": "claude",

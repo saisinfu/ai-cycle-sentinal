@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T01:12:11Z",
+ "updated_at": "2026-12-01T01:07:11Z",
  "readings": [
   {
    "date": "2026-10-24",
@@ -2158,6 +2158,62 @@
      "key": "fed_policy",
      "label": "Yahoo Finance: Fed rate hike odds (25 Nov)",
      "url": "https://finance.yahoo.com/economy/policy/articles/fed-rate-hike-odds-hit-014347297.html"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-01",
+   "indicators": {
+    "yield_curve_10y2y_pct": 0.19,
+    "hy_oas_pct": 3.77,
+    "loan_growth_pct": 7.2,
+    "cc_delinquency_pct": 2.85,
+    "fed_policy_score": 30
+   },
+   "confidence": {
+    "yield_curve": "high",
+    "credit_spread": "high",
+    "loan_growth": "high",
+    "delinquency": "high",
+    "fed_policy": "medium",
+    "prices": "high"
+   },
+   "notes_th": {
+    "yield_curve": "ส่วนต่าง 10 ปี ลบ 2 ปี +0.19% (FRED 30 พ.ย.) จากเดิม +0.25% (27 พ.ย.) แคบลงต่อ ยังเป็นบวก ไม่กลับหัว",
+    "credit_spread": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ส่วนต่างหุ้นกู้เสี่ยงสูง 3.77% (FRED 26 พ.ย. ตรวจแล้ว 1 ธ.ค. ยังไม่มีค่าใหม่) ยังต่ำกว่าเกณฑ์กังวล 5% มาก",
+    "loan_growth": "ไม่มีข้อมูลใหม่ คงค่าเดิม · สินเชื่อธนาคารสหรัฐฯ โตเฉลี่ย 4 ไตรมาส 7.20% ต่อปี (H.8 ฉบับ 27 พ.ย.: ไตรมาส 4/25 6.1, 1/26 8.3, 2/26 8.1, 3/26 6.3) จากเดิม 7.18%",
+    "delinquency": "ไม่มีข้อมูลใหม่ คงค่าเดิม · หนี้บัตรเครดิตค้างชำระ 2.85% (ไตรมาส 2/2026) ข้อมูลไตรมาส 3 ยังไม่ออก",
+    "fed_policy": "คงไว้ 30/100 · Fed อยู่ช่วงงดให้สัมภาษณ์ ตลาดยังคาดขึ้นดอกเบี้ย 0.25% ในการประชุม 8–9 ธ.ค. เกือบแน่นอน · ตัวเลขจ้างงาน พ.ย. ออก ศ. 4 ธ.ค. (คาดราว +80,000 ตำแหน่ง)",
+    "prices": "ราคาปิดล่าสุดในระบบจาก Yahoo Finance ยังเป็นของ ศ. 27 พ.ย. เพราะงานดึงราคาอัตโนมัติรอบเช้านี้ยังไม่ทำงาน: JPM $322.96 (+1.96% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -11.56%) · V $429.56 (+1.22% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -1.61%) · GS $812.87 (+1.48% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -29.44%) · คืนวันจันทร์ 30 พ.ย. ตลาดสหรัฐฯ ปิดบวก: Nasdaq +1.45% S&P 500 +0.65% (หุ้น AI ฟื้นต่อ) แต่ทั้งเดือน พ.ย. แย่สุดตั้งแต่ปี 2008"
+   },
+   "prices": {
+    "JPM": 322.96,
+    "V": 429.56,
+    "GS": 812.87
+   },
+   "prices_as_of": "2026-11-27",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "yield_curve",
+     "label": "FRED T10Y2Y",
+     "url": "https://fred.stlouisfed.org/data/T10Y2Y"
+    },
+    {
+     "key": "credit_spread",
+     "label": "FRED BAMLH0A0HYM2",
+     "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    {
+     "key": "fed_policy",
+     "label": "Vista Partners: Stocks Rally Into Month End (Nov 30)",
+     "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
     }
    ],
    "created_by": "claude",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T01:12:11Z",
+ "updated_at": "2026-12-01T01:07:11Z",
  "readings": [
   {
    "confidence": {
@@ -2555,6 +2555,69 @@
      "key": "chip_lead_time",
      "label": "Wccftech (citing China Times): B300 lead times up to 40 weeks",
      "url": "https://wccftech.com/nvidia-faces-booming-demand-despite-woes-as-b300-lead-times-reportedly-stretch-to-40-weeks-for-new-orders-gb300-buyers-now-face-14-to-26-weeks-says-report/"
+    },
+    {
+     "key": "enterprise_adoption",
+     "label": "FRED RAMPAIENTERPRISE",
+     "url": "https://fred.stlouisfed.org/data/RAMPAIENTERPRISE"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-01",
+   "indicators": {
+    "capex_to_cloud_revenue_ratio": 1.58,
+    "chip_lead_time_weeks": 24,
+    "gpu_spot_price_usd_hr": 3.2,
+    "gpu_spot_price_change_1m_pct": 5.6,
+    "enterprise_ai_adoption_pct": 66.71,
+    "enterprise_ai_adoption_change_3m_pp": 1.82,
+    "power_grid_stress_level": 8.8
+   },
+   "confidence": {
+    "capex_vs_revenue": "medium",
+    "chip_lead_time": "low",
+    "gpu_spot_price": "medium",
+    "enterprise_adoption": "high",
+    "power_grid": "medium",
+    "prices": "high"
+   },
+   "notes_th": {
+    "capex_vs_revenue": "ไม่มีข้อมูลใหม่ คงค่าเดิม · 1.58 เท่า ตามงบไตรมาส 3/2026 ของ Microsoft, Alphabet, Amazon ตัวเลขใหม่หลังงบไตรมาสถัดไป (ปลาย ม.ค. 2027)",
+    "chip_lead_time": "คงไว้ 24 สัปดาห์ (ความเชื่อมั่นต่ำ) · มีรายงานจาก China Times (25 พ.ย. ผ่าน Wccftech แหล่งข่าวซัพพลายเชนไม่ระบุชื่อ) ว่าคำสั่งซื้อใหม่ B300 รอ 26–40 สัปดาห์ GB300 รอ 14–26 สัปดาห์ ช่วงนี้ครอบค่าเดิม จึงยังไม่ขยับจนกว่าจะมีแหล่งยืนยัน",
+    "gpu_spot_price": "ราคาเช่า H100 (Ornn OCPI) $3.20/ชม. (ปิด 29 พ.ย.) เพิ่ม +5.6% ใน 30 วัน (จาก $3.03) จากเดิม $2.89 / −7.4% (ค่าเก่าจาก 21 พ.ย.) ความต้องการเช่า GPU กลับมาแข็งขึ้น หน้าเว็บแสดงตัวเลข 1 เดือนต่างกันเล็กน้อย (+5.6% ถึง +6.7%) จึงให้ความเชื่อมั่นปานกลาง",
+    "enterprise_adoption": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Ramp AI Index ธุรกิจใหญ่ ต.ค. 2026 = 66.7% เทียบ ก.ค. 64.9% = +1.8 จุดใน 3 เดือน (ตรวจ FRED 1 ธ.ค. แล้ว ตัวเลข พ.ย. ยังไม่ออก)",
+    "power_grid": "คงไว้ 8.8/10 · ใหม่: หน่วยงานคุ้มครองผู้บริโภค 5 รัฐ (แมริแลนด์ โอไฮโอ เพนซิลเวเนีย เดลาแวร์ อิลลินอยส์) ยื่น FERC ขอเลื่อนการประมูลกำลังผลิต PJM เดือน ธ.ค. จนกว่าจะคำนวณความต้องการไฟของดาต้าเซ็นเตอร์ใหม่ (Reuters 30 พ.ย.) PJM ค้าน · การประมูลสำรองฉุกเฉินเลื่อนไป มี.ค. 2027 · กระแสต้านดาต้าเซ็นเตอร์ในท้องถิ่นยังแรง",
+    "prices": "ราคาปิดล่าสุดในระบบจาก Yahoo Finance ยังเป็นของ ศ. 27 พ.ย. เพราะงานดึงราคาอัตโนมัติรอบเช้านี้ยังไม่ทำงาน: KLAC $140.86 (+4.96% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -53.31%) · AVGO $312.34 (+3.82% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -35.14%) · ETN $325.92 (+2.55% วันที่ 27/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -29.14%) · คืนวันจันทร์ 30 พ.ย. ตลาดสหรัฐฯ ปิดบวก: Nasdaq +1.45% S&P 500 +0.65% (หุ้น AI ฟื้นต่อ) แต่ทั้งเดือน พ.ย. แย่สุดตั้งแต่ปี 2008"
+   },
+   "prices": {
+    "KLAC": 140.86,
+    "AVGO": 312.34,
+    "ETN": 325.92
+   },
+   "prices_as_of": "2026-11-27",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "prices",
+     "label": "Motley Fool: Stock Market Today Nov 30, 2026",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+    },
+    {
+     "key": "gpu_spot_price",
+     "label": "Ornn OCPI H100 SXM",
+     "url": "https://data.ornn.com/markets/h100-sxm"
+    },
+    {
+     "key": "power_grid",
+     "label": "Reuters via WTVB: Consumer advocates ask US to delay PJM capacity auction",
+     "url": "https://wtvbam.com/2026/11/30/consumer-advocates-ask-us-to-delay-pjm-capacity-auction-over-data-center-demand/"
     },
     {
      "key": "enterprise_adoption",

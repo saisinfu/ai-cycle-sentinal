@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T13:55:00Z",
+ "updated_at": "2026-12-01T01:07:54Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -4276,6 +4276,126 @@
     {
      "label": "TipRanks – Stock market today, Nov 30",
      "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-shutdown-deadline-dec11",
+   "date": "2026-12-01",
+   "time_utc": "2026-11-30T14:33:00Z",
+   "run": "morning",
+   "level": "low",
+   "category": "policy",
+   "title_th": "สภาฯ สหรัฐฯ กลับมาประชุม เหลือเวลาถึง 11 ธ.ค. ก่อนงบรัฐบาลหมด",
+   "summary_th": "สภาคองเกรสกลับมาประชุม 30 พ.ย. งบชั่วคราวหมดหลัง 11 ธ.ค. ยังไม่ตกลงทางไป CBS รายงานว่าน่าจะต้องออกงบชั่วคราวอีกรอบ (ฝั่งเดโมแครตบางส่วนอยากถึง ก.พ.) และทำเนียบขาวขอใส่เงิน Golden Dome และ NASA Artemis เพิ่ม ส่วนข้อเสนอใช้เส้นตายกดดันงบสงครามอิหร่านยังไม่ได้รับเสียงหนุนกว้าง",
+   "impacts": [
+    {
+     "target": "space",
+     "label_th": "หมวดอวกาศ/กลาโหม",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "งบชั่วคราวทำให้โครงการใหม่ล่าช้า แต่การขอเงิน Golden Dome/Artemis เป็นบวกถ้าผ่าน"
+    },
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ถ้ารัฐบาลปิดอีก ข้อมูลเศรษฐกิจจะล่าช้าและเพิ่มความไม่แน่นอนระยะสั้น"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร หมวดอวกาศ/กลาโหมดูอย่างเดียว ไม่ต้องทำอะไร ส่วนพอร์ตหลักซื้อตามแผนปกติ",
+   "watch_next_th": "เส้นตายงบ 11 ธ.ค.",
+   "caveat_th": "ถ้าสภาฯ ผ่านงบชั่วคราวได้เร็ว ความเสี่ยงรัฐบาลปิดจะหายไปและข่าวนี้จะไม่มีผล",
+   "sources": [
+    {
+     "label": "CBS News",
+     "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-pjm-auction-delay-complaint",
+   "date": "2026-12-01",
+   "time_utc": "2026-11-30T15:00:00Z",
+   "run": "morning",
+   "level": "low",
+   "category": "sector",
+   "title_th": "5 รัฐยื่น FERC ขอเลื่อนประมูลไฟ PJM 9 ธ.ค. เหตุตัวเลขดาต้าเซ็นเตอร์",
+   "summary_th": "Reuters (30 พ.ย.) รายงานว่าหน่วยงานคุ้มครองผู้บริโภคของแมริแลนด์ โอไฮโอ เพนซิลเวเนีย เดลาแวร์ และอิลลินอยส์ ยื่นคำร้องต่อ FERC ขอเลื่อนการประมูลกำลังผลิตไฟฟ้าของ PJM เดือน ธ.ค. (กำหนด 9 ธ.ค.) จนกว่าจะทบทวนตัวเลขคาดการณ์ความต้องการไฟของดาต้าเซ็นเตอร์ที่มองว่าเก่าและเกินจริง PJM ค้านว่าการเลื่อนไม่ช่วยแก้ไฟไม่พอ และมีเพดานราคาอยู่แล้ว",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ความขัดแย้งเรื่องค่าไฟและไฟไม่พอสะท้อนคอขวดไฟฟ้าที่อาจชะลอการสร้างดาต้าเซ็นเตอร์"
+    },
+    {
+     "target": "ETN",
+     "label_th": "Eaton",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "ไฟฟ้าตึงตัวยืนยันความต้องการอุปกรณ์ระบบไฟของ Eaton ในระยะยาว"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร เป็นข่าวเชิงโครงสร้างที่ติดตามอยู่แล้ว ซื้อตามแผนปกติ",
+   "watch_next_th": "FERC จะตอบคำร้องหรือไม่ก่อนประมูล 9 ธ.ค.",
+   "caveat_th": "ถ้า FERC ปฏิเสธคำร้องและประมูลเดินหน้าตามกำหนด ข่าวนี้จะแทบไม่มีผล",
+   "sources": [
+    {
+     "label": "Reuters via WTVB",
+     "url": "https://wtvbam.com/2026/11/30/consumer-advocates-ask-us-to-delay-pjm-capacity-auction-over-data-center-demand/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-ai-rebound-worst-november",
+   "date": "2026-12-01",
+   "time_utc": "2026-11-30T21:30:00Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "market",
+   "title_th": "หุ้น AI ฟื้นต่อ Nasdaq +1.45% แต่ พ.ย. แย่สุดตั้งแต่ปี 2008",
+   "summary_th": "จ. 30 พ.ย. Nasdaq ปิด 24,479 (+1.45%) S&P 500 ปิด 7,345 (+0.65%) Dow +0.10% จากแรงซื้อหุ้น AI/ชิปต่อจากสัปดาห์ก่อน แต่ทั้งเดือน พ.ย. S&P 500 ลงราว 3.1% และ Nasdaq ราว 3.8% แย่สุดสำหรับเดือน พ.ย. ตั้งแต่ปี 2008 · Morgan Stanley เลือก Broadcom (AVGO) เป็นหุ้นชิปตัวเด่นแทน Nvidia · VIX ลดลงราว 9% เหลือ ~21.7",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI",
+     "direction": "positive",
+     "strength": "medium",
+     "reason_th": "แรงซื้อหุ้น AI กลับมาต่อเนื่อง และราคาเช่า GPU H100 เพิ่มขึ้น +5.6% ใน 30 วัน สะท้อนความต้องการยังดี"
+    },
+    {
+     "target": "AVGO",
+     "label_th": "Broadcom",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "นักวิเคราะห์ Morgan Stanley ยก AVGO เป็นหุ้นชิปตัวเลือกหลัก แต่เป็นความเห็นนักวิเคราะห์ ไม่ใช่ข้อมูลพื้นฐานใหม่"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "Nasdaq ฟื้นแต่ยังต่ำกว่าจุดสูงสุดราว 14% (ณ 27 พ.ย.)"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไรเพิ่ม ซื้อตามแผนปกติ ราคาหุ้น AI ยังต่ำกว่าจุดสูงสุดมาก แผนงบยืดหยุ่นจะใช้เงินสำรองตามระดับที่ตั้งไว้เอง",
+   "watch_next_th": "ISM ภาคการผลิต + JOLTS อ. 1 ธ.ค. · Jensen Huang ให้ปากคำสภาฯ 1–3 ธ.ค. · จ้างงาน พ.ย. ศ. 4 ธ.ค. · ประชุม Fed 8–9 ธ.ค.",
+   "caveat_th": "การฟื้นช่วงสั้นอาจกลับทิศได้ ถ้าตัวเลขจ้างงานแรงจนตลาดคาดว่า Fed จะขึ้นดอกเบี้ยมากกว่าหนึ่งครั้ง",
+   "sources": [
+    {
+     "label": "Motley Fool: Stock Market Today Nov 30",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+    },
+    {
+     "label": "STL News: Nasdaq leads November 30 rally (อ้าง Reuters)",
+     "url": "https://www.stl.news/stock-market-today-november-30-2026/"
+    },
+    {
+     "label": "Vista Partners: Stocks rally into month end",
+     "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
     }
    ]
   }
