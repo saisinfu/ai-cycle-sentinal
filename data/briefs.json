@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T01:07:54Z",
+ "updated_at": "2026-12-01T14:05:00Z",
  "items": [
   {
    "id": "2026-10-28-morning",
@@ -712,6 +712,19 @@
     "2026-12-01-ai-rebound-worst-november",
     "2026-12-01-pjm-auction-delay-complaint",
     "2026-12-01-shutdown-deadline-dec11"
+   ]
+  },
+  {
+   "id": "2026-12-01-evening",
+   "date": "2026-12-01",
+   "run": "evening",
+   "time_utc": "2026-12-01T14:05:00Z",
+   "headline_th": "ช่วงค่ำไม่มีข่าวที่ต้องทำอะไร",
+   "level": "medium",
+   "text_th": "ช่วงค่ำไม่มีข่าวที่ต้องทำอะไร\nติดตาม: Jensen Huang ให้การแบบปิดต่อสภาฯ วันนี้ และคืนนี้ 22:00 น. มีตัวเลข ISM/JOLTS หุ้นชิปในหมวด AI อาจผันผวน แผนยังซื้อตามปกติ\nดูรายละเอียดในแอป AI Sentinel · ข้อมูลตามกฎ ไม่ใช่คำแนะนำการลงทุน",
+   "news_ids": [
+    "2026-11-30-huang-congress-dec1-3",
+    "2026-12-01-premarket-oil-houthi-ism"
    ]
   }
  ]

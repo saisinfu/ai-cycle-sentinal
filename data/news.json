@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T01:07:54Z",
+ "updated_at": "2026-12-01T14:05:00Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -4209,7 +4209,7 @@
    "level": "medium",
    "category": "sector",
    "title_th": "Jensen Huang ถูกสภาฯ สหรัฐฯ ซักถาม 1–3 ธ.ค. เรื่องความมั่นคง-ส่งออกชิป",
-   "summary_th": "ซีอีโอ Nvidia ที่เพิ่งกลับมารับตำแหน่ง 23 พ.ย. จะให้ปากคำต่อ 3 คณะกรรมาธิการสภาผู้แทนฯ วันที่ 1 ธ.ค. ที่ปรึกษากฎหมาย Nvidia วันที่ 2 ธ.ค. และต่อกรรมาธิการการธนาคารวุฒิสภา 3 ธ.ค. ประเด็นความสัมพันธ์กับผู้ต้องสงสัยเป็นสายลับจีนและการปฏิบัติตามกฎคุมส่งออกชิป · สัปดาห์ก่อน Nvidia +20% และ Nasdaq +6.7%",
+   "summary_th": "ซีอีโอ Nvidia ที่เพิ่งกลับมารับตำแหน่ง 23 พ.ย. เข้าให้สัมภาษณ์แบบปิดต่อประธานและกรรมาธิการฝ่ายค้านของคณะกรรมาธิการการต่างประเทศและคณะกรรมาธิการด้านจีนของสภาผู้แทนฯ เช้า อ. 1 ธ.ค. (นานได้ถึง 6 ชม. พร้อมที่ปรึกษากฎหมาย Nvidia) ส่วนคณะกรรมาธิการข่าวกรองถอนตัวเมื่อ 30 พ.ย. ประเด็นคือความสัมพันธ์กับผู้ต้องสงสัยเป็นสายลับจีนและการส่งชิปไปจีน (สภาฯ ระบุว่ามีการอนุมัติส่งชิป AI ของ Nvidia/AMD ราว 900,000 ตัวไปจีน ธ.ค. 68–พ.ค. 69) · ยังไม่มีผลออกมา ณ เย็นวันนี้ · Huang จะให้การแบบเปิดต่อวุฒิสภา พฤ. 3 ธ.ค.",
    "impacts": [
     {
      "target": "ai",
@@ -4227,8 +4227,8 @@
     }
    ],
    "what_to_do_th": "ไม่ต้องเปลี่ยนแผน หมวด AI ยังซื้อตามปกติ ถ้าหุ้นชิปร่วงจากข่าวนี้แบบทั้งกลุ่ม แผนจะใช้เงินสำรองซื้อเพิ่มเองตามกฎ (บริษัทเดียวไม่เกิน ×1.5)",
-   "watch_next_th": "1 ธ.ค. Huang ให้ปากคำสภาผู้แทนฯ · 3 ธ.ค. วุฒิสภา · 3 ธ.ค. ผลประกอบการ Marvell",
-   "caveat_th": "เป็นการให้ปากคำแบบปิด (transcribed interview) อาจไม่มีข้อมูลใหม่หลุดออกมา และตลาดอาจสนใจตัวเลขจ้างงาน 4 ธ.ค. มากกว่า",
+   "watch_next_th": "สิ่งที่ประธานกรรมาธิการพูดหลังออกจากห้อง (คืน 1 ธ.ค. เวลาไทย) · 3 ธ.ค. ให้การแบบเปิดต่อวุฒิสภา · 3 ธ.ค. ผลประกอบการ Marvell",
+   "caveat_th": "เป็นการสัมภาษณ์แบบปิด บันทึกอาจยังไม่เปิดเผยเร็ว ๆ นี้ และตลาดอาจสนใจตัวเลขจ้างงาน 4 ธ.ค. กับ Fed 9 ธ.ค. มากกว่า",
    "sources": [
     {
      "label": "CBS News – Huang still set to testify before Congress",
@@ -4237,6 +4237,14 @@
     {
      "label": "TipRanks – Markets brace for Huang's testimony and jobs report",
      "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
+    },
+    {
+     "label": "Reuters via WSAU – Huang to face Congress (1 ธ.ค.)",
+     "url": "https://wsau.com/2026/12/01/nvidias-huang-to-face-congress-after-spy-scandal-triggered-leadership-crisis/"
+    },
+    {
+     "label": "ABC News – Bickering precedes Huang's interview (1 ธ.ค.)",
+     "url": "https://abcnews.com/Politics/cross-party-bickering-precedes-nvidia-ceo-jensen-huangs/story?id=138536744"
     }
    ]
   },
@@ -4396,6 +4404,56 @@
     {
      "label": "Vista Partners: Stocks rally into month end",
      "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-premarket-oil-houthi-ism",
+   "date": "2026-12-01",
+   "time_utc": "2026-12-01T13:45:00Z",
+   "run": "evening",
+   "level": "low",
+   "category": "market",
+   "title_th": "ก่อนเปิดตลาด 1 ธ.ค.: ฟิวเจอร์สบวกเล็กน้อย น้ำมัน +2.7% หลังฮูตีโจมตีซาอุฯ",
+   "summary_th": "เช้า 1 ธ.ค. (เวลาสหรัฐฯ) ฟิวเจอร์ส S&P 500 ราว +0.3 ถึง +0.4% Nasdaq-100 ราว +0.3 ถึง +0.5% ต่อจากวันจันทร์ที่ Nasdaq +1.45% · น้ำมัน WTI +2.7% ที่ ~$84.7 หลังกลุ่มฮูตีอ้างโจมตีท่าเรือเจดดาห์และโรงงานก๊าซของซาอุฯ (เกิดไฟไหม้จำกัด) และการโจมตีเรือในฮอร์มุซยังต่อเนื่อง · ทอง ~$3,684 (+0.5%) พันธบัตร 10 ปี ~4.92% · คืนนี้ 22:00 น. เวลาไทย มี ISM ภาคการผลิต (คาด 54.9) และตำแหน่งงานว่าง JOLTS (คาด 7.33 ล้าน) · ตลาดหุ้นไทยวันนี้ SET ปิด −3.16 จุด",
+   "impacts": [
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500 (SPY)",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "หุ้นเทคยังมีแรงซื้อ แต่น้ำมันที่ขึ้นเพิ่มแรงกดดันเงินเฟ้อก่อนประชุม Fed"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ (GLD)",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ความตึงเครียดตะวันออกกลางหนุนทองเล็กน้อย แต่ดอกเบี้ยสูงและดอลลาร์แข็งยังกดอยู่"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ (QQQ)",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ถ้า ISM/JOLTS คืนนี้แข็งแรงเกินคาด ตลาดอาจคาดว่า Fed ต้องขึ้นดอกเบี้ยต่อ กดหุ้นเติบโต"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร แผนซื้อตามปกติ ความเคลื่อนไหวก่อนเปิดตลาดยังเล็ก",
+   "watch_next_th": "คืนนี้ 22:00 น. ISM/JOLTS · 3 ธ.ค. Huang ให้การต่อวุฒิสภา · 4 ธ.ค. จ้างงาน พ.ย. · 9 ธ.ค. Fed",
+   "caveat_th": "แหล่งข่าวให้ตัวเลขฟิวเจอร์สไม่ตรงกัน และถ้าการโจมตีโรงงานพลังงานซาอุฯ ลุกลาม ราคาน้ำมันอาจพุ่งแรงจนกดตลาดหุ้นได้",
+   "sources": [
+    {
+     "label": "Yahoo Finance – Stock market today, Dec 1",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
+    },
+    {
+     "label": "PreMarket Daily – Dec 1",
+     "url": "https://premarketdaily.com/2026/12/01/senate-hearing-puts-huang-under-the-spotlight-as-oil-surges/"
+    },
+    {
+     "label": "มิติหุ้น – SET ปิดลบ 3.16 จุด",
+     "url": "https://www.mitihoon.com/2026/12/01/701519/"
     }
    ]
   }
