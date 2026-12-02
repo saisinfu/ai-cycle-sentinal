@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T01:07:11Z",
+ "updated_at": "2026-12-02T01:07:55Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1281,6 +1281,57 @@
      "key": "defense_budget",
      "label": "CBS News: Congress returns with short timeline to avoid shutdown",
      "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-02",
+   "indicators": {
+    "defense_budget_score": 4.5,
+    "geopolitical_risk_index": 115.8,
+    "orbital_launches_ytd_growth_pct": -2.4,
+    "rklb_backlog_growth_yoy_pct": 225.0,
+    "us10y_change_3m_pp": 0.16
+   },
+   "confidence": {
+    "defense_budget": "low",
+    "gpr": "low",
+    "launches": "low",
+    "rklb_backlog": "medium",
+    "rates": "high",
+    "prices": "high"
+   },
+   "notes_th": {
+    "defense_budget": "คงไว้ 4.5/10 · ไม่พบความคืบหน้าใหม่ งบชั่วคราวหมด 11 ธ.ค. ยังเสี่ยงรัฐบาลปิด",
+    "gpr": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ใช้ค่าเดิม ≈115.8 ความเชื่อมั่นต่ำ (หน้า GPR อัปเดตรายเดือน 2 พ.ย. แต่ดึงตัวเลขไม่ได้)",
+    "launches": "ไม่มีข้อมูลใหม่ คงค่าเดิม · การปล่อยจรวดสู่วงโคจรทั่วโลกสะสมปี 2026 = 281 ครั้ง (ถึง 29 พ.ย.) เทียบช่วงเดียวกันปี 2025 288 ครั้ง = −2.4% จากเดิม +0.4% (ค่าเดิมน่าจะคลาดเคลื่อน) อีกแหล่ง (KeepTrack) ก็ติดลบ −3.4% ความเชื่อมั่นต่ำ",
+    "rklb_backlog": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Rocket Lab backlog ไตรมาส 3/2026 ≈ $3.57 พันล้าน +225% เทียบปีก่อน · 26 พ.ย. ปล่อย Electron สำเร็จ ครั้งที่ 22 ของปี (สถิติสูงสุดต่อปี)",
+    "rates": "ผลตอบแทนพันธบัตรสหรัฐฯ 10 ปี 4.92% (ปิด 30 พ.ย.) เทียบ 3 เดือนก่อน 4.76% = +0.16 จุด จากเดิม +0.22 · คืน 1 ธ.ค. แหล่งข่าวรายงานไม่ตรงกัน (4.93% ถึง 5.05%)",
+    "prices": "ราคาปิดล่าสุดในระบบ (Yahoo Finance, 30 พ.ย.): LMT $610.65 (+0.79% วันที่ 30/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -9.76%) · RKLB $54.27 (+6.66% วันที่ 30/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -63.88%) · ASTS $28.59 (+6.48% วันที่ 30/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -78.52%) · คืนวันอังคาร 1 ธ.ค. ตลาดสหรัฐฯ ปิดบวกต่อ: Nasdaq +1.31% S&P 500 +0.81% Dow +0.22% นำโดยหุ้นชิป/AI (ราคาของคืนนี้จะเข้าระบบรอบถัดไป)"
+   },
+   "prices": {
+    "LMT": 610.65,
+    "RKLB": 54.27,
+    "ASTS": 28.59
+   },
+   "prices_as_of": "2026-11-30",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (ราคาปิด 30 พ.ย.)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "market",
+     "label": "Motley Fool – Stock market today, Dec 1",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+    },
+    {
+     "key": "market",
+     "label": "Vista Partners – Wall Street opens December higher (1 ธ.ค.)",
+     "url": "https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/"
     }
    ],
    "created_by": "claude",

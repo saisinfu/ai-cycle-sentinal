@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T01:07:11Z",
+ "updated_at": "2026-12-02T01:07:55Z",
  "readings": [
   {
    "date": "2026-10-24",
@@ -2214,6 +2214,67 @@
      "key": "fed_policy",
      "label": "Vista Partners: Stocks Rally Into Month End (Nov 30)",
      "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-02",
+   "indicators": {
+    "yield_curve_10y2y_pct": 0.19,
+    "hy_oas_pct": 3.68,
+    "loan_growth_pct": 7.2,
+    "cc_delinquency_pct": 2.85,
+    "fed_policy_score": 30
+   },
+   "confidence": {
+    "yield_curve": "high",
+    "credit_spread": "high",
+    "loan_growth": "high",
+    "delinquency": "high",
+    "fed_policy": "medium",
+    "prices": "high"
+   },
+   "notes_th": {
+    "yield_curve": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ส่วนต่าง 10 ปี ลบ 2 ปี +0.19% (FRED 30 พ.ย. ค่า 1 ธ.ค. ยังไม่ออก) ยังเป็นบวก ไม่กลับหัว",
+    "credit_spread": "ส่วนต่างหุ้นกู้เสี่ยงสูง 3.68% (FRED 27 พ.ย.) จากเดิม 3.77% (26 พ.ย.) แคบลง 0.09 จุด ยังต่ำกว่าเกณฑ์กังวล 5% มาก",
+    "loan_growth": "ไม่มีข้อมูลใหม่ คงค่าเดิม · สินเชื่อธนาคารสหรัฐฯ โตเฉลี่ย 4 ไตรมาส 7.20% ต่อปี (H.8 ฉบับ 27 พ.ย.: ไตรมาส 4/25 6.1, 1/26 8.3, 2/26 8.1, 3/26 6.3) จากเดิม 7.18%",
+    "delinquency": "ไม่มีข้อมูลใหม่ คงค่าเดิม · หนี้บัตรเครดิตค้างชำระ 2.85% (ไตรมาส 2/2026) ข้อมูลไตรมาส 3 ยังไม่ออก",
+    "fed_policy": "คงไว้ 30/100 · ตัวเลข 1 ธ.ค. แข็งแรง: ISM ภาคการผลิต พ.ย. 55.4 (สูงกว่าคาดเล็กน้อย) ตำแหน่งงานว่าง ต.ค. 7.74 ล้าน (สูงสุดตั้งแต่ พ.ค. 2024) · ตลาดคาดขึ้นดอกเบี้ย 0.25% ในวันที่ 9 ธ.ค. เกือบเต็มที่ (Reuters/LSEG ผ่านรายงานตลาด) · จ้างงาน พ.ย. ออก ศ. 4 ธ.ค. (คาด ~90,000)",
+    "prices": "ราคาปิดล่าสุดในระบบ (Yahoo Finance, 30 พ.ย.): JPM $322.31 (-0.20% วันที่ 30/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -11.74%) · V $428.75 (-0.19% วันที่ 30/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -1.79%) · GS $830.53 (+2.17% วันที่ 30/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -27.91%) · คืนวันอังคาร 1 ธ.ค. ตลาดสหรัฐฯ ปิดบวกต่อ: Nasdaq +1.31% S&P 500 +0.81% Dow +0.22% นำโดยหุ้นชิป/AI (ราคาของคืนนี้จะเข้าระบบรอบถัดไป)"
+   },
+   "prices": {
+    "JPM": 322.31,
+    "V": 428.75,
+    "GS": 830.53
+   },
+   "prices_as_of": "2026-11-30",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (ราคาปิด 30 พ.ย.)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "yield_curve",
+     "label": "FRED T10Y2Y",
+     "url": "https://fred.stlouisfed.org/series/T10Y2Y"
+    },
+    {
+     "key": "credit_spread",
+     "label": "ALFRED BAMLH0A0HYM2",
+     "url": "https://alfred.stlouisfed.org/series?seid=BAMLH0A0HYM2"
+    },
+    {
+     "key": "market",
+     "label": "Motley Fool – Stock market today, Dec 1",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+    },
+    {
+     "key": "market",
+     "label": "US Markets closing report (1 ธ.ค.)",
+     "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
     }
    ],
    "created_by": "claude",

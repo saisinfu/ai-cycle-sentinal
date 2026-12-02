@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T01:07:11Z",
+ "updated_at": "2026-12-02T01:07:55Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1316,6 +1316,52 @@
      "key": "hotel",
      "label": "Hotel Management: US hotel RevPAR up nearly 13%",
      "url": "https://www.hotelmanagement.net/data-trends/us-hotel-revpar-nearly-13-year-over-year"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-02",
+   "indicators": {
+    "tsa_throughput_yoy_pct": -0.8,
+    "us_hotel_revpar_yoy_pct": 12.9,
+    "wti_usd": 82.4,
+    "real_disposable_income_yoy_pct": 1.61,
+    "bkng_room_nights_growth_yoy_pct": 6.7
+   },
+   "confidence": {
+    "tsa": "low",
+    "hotel": "medium",
+    "oil": "high",
+    "income": "high",
+    "bookings": "medium",
+    "prices": "high"
+   },
+   "notes_th": {
+    "tsa": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ผู้โดยสาร TSA ช่วงวันขอบคุณพระเจ้า (24–29 พ.ย.) −0.8% เทียบปีก่อน · รอบนี้เปิดหน้า TSA ไม่ได้ ความเชื่อมั่นต่ำ",
+    "hotel": "ไม่มีข้อมูลใหม่ คงค่าเดิม · RevPAR โรงแรมสหรัฐฯ สัปดาห์ 8–14 พ.ย. 2026 +12.9% เทียบปีก่อน (ฐานปีก่อนต่ำเพราะรัฐบาลปิด) ยังไม่พบรายงานสัปดาห์ถัดไป",
+    "oil": "น้ำมัน WTI $82.4/บาร์เรล (ปิด 30 พ.ย. Yahoo) จากเดิม $83.08 (27 พ.ย.) · คืน 1 ธ.ค. น้ำมันพุ่งราว +4.5–5% แถว $86 จากความกังวลช่องแคบฮอร์มุซ/ฮูตีโจมตีซาอุฯ (จะเข้าระบบรอบถัดไป) ยังต่ำกว่าเกณฑ์กังวล $95",
+    "income": "ไม่มีข้อมูลใหม่ คงค่าเดิม · รายได้หลังหักภาษีที่แท้จริง ต.ค. 2026 +1.61% เทียบปีก่อน (FRED อัปเดต 25 พ.ย.: 18,460 vs 18,168 พันล้านดอลลาร์) จากเดิม +0.95% (ก.ย.) ดีขึ้น",
+    "bookings": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Booking Holdings คืนห้องพักไตรมาส 3/2026 +6.7%",
+    "prices": "ราคาปิดล่าสุดในระบบ (Yahoo Finance, 30 พ.ย.): BKNG $149.90 (-0.33% วันที่ 30/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -31.77%) · MAR $420.95 (-0.01% วันที่ 30/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -1.92%) · ABNB $178.11 (-0.59% วันที่ 30/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -6.50%) · คืนวันอังคาร 1 ธ.ค. ตลาดสหรัฐฯ ปิดบวกต่อ: Nasdaq +1.31% S&P 500 +0.81% Dow +0.22% นำโดยหุ้นชิป/AI (ราคาของคืนนี้จะเข้าระบบรอบถัดไป)"
+   },
+   "prices": {
+    "BKNG": 149.9,
+    "MAR": 420.95,
+    "ABNB": 178.11
+   },
+   "prices_as_of": "2026-11-30",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (ราคาปิด 30 พ.ย.)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "market",
+     "label": "US Markets closing report (1 ธ.ค.)",
+     "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
     }
    ],
    "created_by": "claude",

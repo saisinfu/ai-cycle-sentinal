@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T01:07:11Z",
+ "updated_at": "2026-12-02T01:07:55Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1146,6 +1146,52 @@
      "key": "prices",
      "label": "Yahoo Finance (data/market.json)",
      "url": "https://finance.yahoo.com/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-02",
+   "indicators": {
+    "lly_revenue_growth_yoy_pct": 39.0,
+    "unh_medical_care_ratio_pct": 88.4,
+    "isrg_procedure_growth_yoy_pct": 14.0,
+    "hc_policy_risk": 7.5,
+    "healthcare_jobs_growth_yoy_pct": 2.21
+   },
+   "confidence": {
+    "glp1_demand": "high",
+    "insurer_cost": "medium",
+    "surgery_volume": "high",
+    "policy_risk": "low",
+    "hc_jobs": "high",
+    "prices": "high"
+   },
+   "notes_th": {
+    "glp1_demand": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Eli Lilly รายได้ไตรมาส 3/2026 +39% เทียบปีก่อน (ประกาศ 29 ต.ค.)",
+    "insurer_cost": "ไม่มีข้อมูลใหม่ คงค่าเดิม · UnitedHealth สัดส่วนค่ารักษาไตรมาส 3/2026 = 88.4%",
+    "surgery_volume": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Intuitive Surgical ผ่าตัด da Vinci ไตรมาส 3/2026 โตราว 14%",
+    "policy_risk": "คงไว้ 7.5/10 (ความเชื่อมั่นต่ำ) รอบนี้ไม่พบนโยบายใหม่ ยังค้าง: ข้อเสนอ CMS ปรับดาว Medicare Advantage คดี UnitedHealth ฟ้อง CMS ราคายาเจรจารอบ 3 และเส้นตายงบรัฐบาล 11 ธ.ค. · 1 ธ.ค. หุ้นประกัน/โรงพยาบาลบางตัวลง (Elevance −3.7%, HCA −4.7%)",
+    "hc_jobs": "ไม่มีข้อมูลใหม่ คงค่าเดิม · การจ้างงานสาธารณสุข ต.ค. 2026 +2.21% เทียบปีก่อน (ตรวจ FRED แล้ว) ตัวเลข พ.ย. ออก 4 ธ.ค.",
+    "prices": "ราคาปิดล่าสุดในระบบ (Yahoo Finance, 30 พ.ย.): LLY $1,394.32 (+0.14% วันที่ 30/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -3.41%) · ISRG $428.83 (-0.31% วันที่ 30/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -27.67%) · UNH $355.13 (+1.06% วันที่ 30/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -18.61%) · คืนวันอังคาร 1 ธ.ค. ตลาดสหรัฐฯ ปิดบวกต่อ: Nasdaq +1.31% S&P 500 +0.81% Dow +0.22% นำโดยหุ้นชิป/AI (ราคาของคืนนี้จะเข้าระบบรอบถัดไป)"
+   },
+   "prices": {
+    "LLY": 1394.32,
+    "ISRG": 428.83,
+    "UNH": 355.13
+   },
+   "prices_as_of": "2026-11-30",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (ราคาปิด 30 พ.ย.)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "market",
+     "label": "US Markets closing report (1 ธ.ค.)",
+     "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
     }
    ],
    "created_by": "claude",

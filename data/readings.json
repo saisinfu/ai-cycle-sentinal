@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T01:07:11Z",
+ "updated_at": "2026-12-02T01:07:55Z",
  "readings": [
   {
    "confidence": {
@@ -2623,6 +2623,64 @@
      "key": "enterprise_adoption",
      "label": "FRED RAMPAIENTERPRISE",
      "url": "https://fred.stlouisfed.org/data/RAMPAIENTERPRISE"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-02",
+   "indicators": {
+    "capex_to_cloud_revenue_ratio": 1.58,
+    "chip_lead_time_weeks": 24,
+    "gpu_spot_price_usd_hr": 3.2,
+    "gpu_spot_price_change_1m_pct": 5.6,
+    "enterprise_ai_adoption_pct": 66.71,
+    "enterprise_ai_adoption_change_3m_pp": 1.82,
+    "power_grid_stress_level": 8.8
+   },
+   "confidence": {
+    "capex_vs_revenue": "medium",
+    "chip_lead_time": "low",
+    "gpu_spot_price": "low",
+    "enterprise_adoption": "high",
+    "power_grid": "medium",
+    "prices": "high"
+   },
+   "notes_th": {
+    "capex_vs_revenue": "ไม่มีข้อมูลใหม่ คงค่าเดิม · 1.58 เท่า ตามงบไตรมาส 3/2026 ของ Microsoft, Alphabet, Amazon ตัวเลขใหม่หลังงบไตรมาสถัดไป (ปลาย ม.ค. 2027)",
+    "chip_lead_time": "คงไว้ 24 สัปดาห์ (ความเชื่อมั่นต่ำ) · ไม่พบรายงานช่องทางจำหน่ายใหม่ · 1 ธ.ค. Nvidia กับ Cerebras ประกาศความร่วมมือหลายปีที่งาน GTC วอชิงตัน (ไม่กระทบระยะรอชิปโดยตรง)",
+    "gpu_spot_price": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ราคาเช่า H100 (Ornn OCPI) $3.20/ชม. (ปิด 29 พ.ย.) +5.6% ใน 30 วัน · รอบนี้เปิดหน้าเว็บ Ornn ไม่ได้ จึงลดความเชื่อมั่นเป็นต่ำ",
+    "enterprise_adoption": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Ramp AI Index ธุรกิจใหญ่ ต.ค. 2026 = 66.7% เทียบ ก.ค. 64.9% = +1.8 จุดใน 3 เดือน (รอบนี้เปิดหน้า FRED ไม่ได้ ตัวเลข พ.ย. น่าจะออกกลางเดือน)",
+    "power_grid": "คงไว้ 8.8/10 · ไม่พบข่าวใหม่ที่เปลี่ยนภาพ: การประมูลกำลังผลิต PJM ยังกำหนด 9 ธ.ค. ขณะที่ 5 รัฐยื่น FERC ขอเลื่อน (30 พ.ย.) และการประมูลสำรองฉุกเฉินเลื่อนไป มี.ค. 2027 · 1 ธ.ค. หุ้นอุปกรณ์ไฟฟ้า/ดาต้าเซ็นเตอร์ขึ้นแรง (Vertiv +7.5%, Quanta +6.5%) สะท้อนความต้องการไฟฟ้ายังสูง",
+    "prices": "ราคาปิดล่าสุดในระบบ (Yahoo Finance, 30 พ.ย.): KLAC $145.97 (+3.63% วันที่ 30/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -51.62%) · AVGO $324.30 (+3.83% วันที่ 30/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -32.66%) · ETN $330.46 (+1.39% วันที่ 30/11, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -28.15%) · คืนวันอังคาร 1 ธ.ค. ตลาดสหรัฐฯ ปิดบวกต่อ: Nasdaq +1.31% S&P 500 +0.81% Dow +0.22% นำโดยหุ้นชิป/AI (ราคาของคืนนี้จะเข้าระบบรอบถัดไป)"
+   },
+   "prices": {
+    "KLAC": 145.97,
+    "AVGO": 324.3,
+    "ETN": 330.46
+   },
+   "prices_as_of": "2026-11-30",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (ราคาปิด 30 พ.ย.)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "market",
+     "label": "Motley Fool – Stock market today, Dec 1",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+    },
+    {
+     "key": "market",
+     "label": "Vista Partners – Wall Street opens December higher (1 ธ.ค.)",
+     "url": "https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/"
+    },
+    {
+     "key": "market",
+     "label": "US Markets closing report (1 ธ.ค.)",
+     "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
     }
    ],
    "created_by": "claude",
