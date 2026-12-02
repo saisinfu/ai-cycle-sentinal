@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T01:08:46Z",
+ "updated_at": "2026-12-02T14:00:00Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -4493,6 +4493,155 @@
     {
      "label": "US Markets closing report – Dec 1",
      "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-set-falls-kkp-oil",
+   "date": "2026-12-02",
+   "time_utc": "2026-12-02T11:00:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "thailand",
+   "title_th": "SET −0.71% ปิด 1,457 กังวลน้ำมัน · KKP −3.7% ปิด 105.5 บาท",
+   "summary_th": "พ. 2 ธ.ค. SET ปิด 1,457.04 จุด ลดลง 10.47 จุด (−0.71%) มูลค่าซื้อขาย 71,190 ล้านบาท หลุดแนวรับ 1,460 จากความกังวลราคาน้ำมันและตะวันออกกลาง · หุ้น KKP ปิด 105.5 บาท −3.65% ต่ำกว่าจุดสูงสุด 52 สัปดาห์ราว 12.8% ยังไม่พบข่าวเฉพาะบริษัทที่อธิบายการลดลง (ยังไม่ยืนยันสาเหตุ)",
+   "impacts": [
+    {
+     "target": "main:kkp",
+     "label_th": "KKP เกียรตินาคินภัทร",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "แรงขายหุ้นไทยทั้งตลาดและความเสี่ยงที่ ธปท. อาจลดเพดานดอกเบี้ยเงินกู้ ซึ่งกระทบรายได้ธนาคารที่เน้นสินเชื่อรายย่อยอย่าง KKP"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องเปลี่ยนแผน ถ้า KKP ลงลึกขึ้นจากจุดสูงสุด แผนจะใช้เงินสำรองซื้อเพิ่มเองตามกฎ แต่ถ้ามีข่าวร้ายเฉพาะบริษัทตามมา เป็นเหตุให้ทบทวนว่ายังมีเหตุผลที่จะถืออยู่ไหม",
+   "watch_next_th": "ประกาศเรื่องเพดานดอกเบี้ยเงินกู้จาก ธปท. · ราคาน้ำมัน · 9 ธ.ค. Fed",
+   "caveat_th": "การลดลงวันเดียวอาจเป็นเพียงแรงขายทั่วไปหรือการปรับพอร์ตของกองทุน ไม่ได้สะท้อนปัญหาของบริษัท",
+   "sources": [
+    {
+     "label": "Kaohoon International – Market Roundup 2 December 2026",
+     "url": "https://www.kaohooninternational.com/markets/595966"
+    },
+    {
+     "label": "Yahoo Finance – KKP.BK quote",
+     "url": "https://finance.yahoo.com/quote/KKP.BK/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-buffett-dies-96",
+   "date": "2026-12-02",
+   "time_utc": "2026-12-02T13:00:00Z",
+   "run": "evening",
+   "level": "low",
+   "category": "market",
+   "title_th": "Warren Buffett เสียชีวิตอายุ 96 ปี หุ้น Berkshire −1% ก่อนเปิดตลาด",
+   "summary_th": "อ. 1 ธ.ค. Berkshire Hathaway ยืนยันว่า Warren Buffett เสียชีวิตอย่างสงบในวัย 96 ปี บริษัทมี Greg Abel เป็นซีอีโอ (Buffett ลงจากประธานบอร์ดตั้งแต่ ก.ย. 2026) · หุ้น Berkshire ลงราว 1% ก่อนเปิดตลาด 2 ธ.ค.",
+   "impacts": [
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500 (SPY)",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "Berkshire เป็นหุ้นใหญ่ในดัชนี แต่การส่งต่อผู้บริหารวางไว้นานแล้ว ผลต่อดัชนีน่าจะจำกัด"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร เป็นข่าวสำคัญเชิงสัญลักษณ์ ไม่เปลี่ยนแผน",
+   "watch_next_th": "",
+   "caveat_th": "ถ้าตลาดกังวลว่า Berkshire จะขายหุ้นที่ถืออยู่จำนวนมาก (เช่น Apple) อาจกระทบหุ้นเหล่านั้นมากกว่าที่คาด",
+   "sources": [
+    {
+     "label": "ABC News – Warren Buffett dies at 96",
+     "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"
+    },
+    {
+     "label": "Al Jazeera – Warren Buffett dies at 96",
+     "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-adp-november-76k",
+   "date": "2026-12-02",
+   "time_utc": "2026-12-02T13:15:00Z",
+   "run": "evening",
+   "level": "low",
+   "category": "jobs",
+   "title_th": "ADP: เอกชนสหรัฐฯ จ้างงานเพิ่ม 76,000 ตำแหน่งใน พ.ย. ใกล้คาด",
+   "summary_th": "พ. 2 ธ.ค. ADP รายงานว่าบริษัทเอกชนสหรัฐฯ จ้างงานเพิ่ม 76,000 ตำแหน่งใน พ.ย. ใกล้กับที่ตลาดคาด (~75,000–80,000) ส่วนตัวเลข ต.ค. ถูกปรับลดจาก 86,000 เหลือ 67,000 · ค่าจ้างของคนที่อยู่งานเดิมโต 3.0% ต่อปี คนเปลี่ยนงานโต 4.8%",
+   "impacts": [
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500 (SPY)",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ตัวเลขไม่แรงไม่อ่อนเกินไป จึงยังไม่เปลี่ยนการคาดว่า Fed จะขึ้นดอกเบี้ย 9 ธ.ค."
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ (GLD)",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ทองขึ้นกับการคาดดอกเบี้ย ซึ่งตัวเลขนี้แทบไม่เปลี่ยน"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร ตัวเลขที่สำคัญกว่าคือรายงานจ้างงานทางการวันศุกร์นี้",
+   "watch_next_th": "ศ. 4 ธ.ค. จ้างงานทางการ (BLS) พ.ย. · 9 ธ.ค. Fed · 10 ธ.ค. CPI",
+   "caveat_th": "ADP กับตัวเลขทางการมักต่างกันมาก ถ้าตัวเลขวันศุกร์อ่อนกว่าคาดชัด ตลาดอาจลดการคาดขึ้นดอกเบี้ย",
+   "sources": [
+    {
+     "label": "ADP (PR Newswire) – November National Employment Report",
+     "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
+    },
+    {
+     "label": "CNBC – Private companies added 76,000 jobs in November",
+     "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-premarket-chips-teter-hormuz",
+   "date": "2026-12-02",
+   "time_utc": "2026-12-02T14:00:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "market",
+   "title_th": "ก่อนเปิดตลาด: ฟิวเจอร์ส Nasdaq −1% Nvidia −2% ทนายใหญ่ Nvidia พบสภาฯ",
+   "summary_th": "เช้า พ. 2 ธ.ค. (เวลาสหรัฐฯ) ฟิวเจอร์ส Nasdaq-100 ลดลงราว 1% และ S&P 500 −0.3% หุ้น Nvidia ลงราว 2% ก่อนเปิดตลาด ขณะที่ Tim Teter ที่ปรึกษากฎหมายใหญ่ของ Nvidia ให้การแบบปิดต่อ 3 คณะกรรมาธิการสภาผู้แทนฯ เรื่องชิป AI หลุดไปจีนหรือไม่ · น้ำมันเบรนต์ +1.5% แถว $96 หลังอิหร่านเพิ่มการโจมตีเรือในช่องแคบฮอร์มุซ · หุ้นกลุ่ม AI ของเราปิดวันก่อนบวกแรง (AVGO +5.4%, ETN +6.3%, KLAC +4.6%) จึงอาจย่อลงบ้าง",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวด AI / ชิป (KLAC, AVGO, ETN)",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "การสอบสวนเรื่องชิปหลุดไปจีนอาจนำไปสู่กฎคุมส่งออกที่เข้มขึ้น ทำให้นักลงทุนขายทำกำไรหุ้นชิปหลังขึ้นมา 3–4 วันติด"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ (QQQ)",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "Nvidia และหุ้นชิปมีน้ำหนักมากในดัชนี ฟิวเจอร์สชี้ว่าจะเปิดลบราว 1%"
+    },
+    {
+     "target": "travel",
+     "label_th": "หมวดท่องเที่ยว (BKNG, MAR, ABNB)",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "น้ำมันเบรนต์ราว $96 เพิ่มต้นทุนการเดินทาง"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องเปลี่ยนแผน หมวด AI ยังซื้อตามปกติ ถ้าหุ้นชิปลงทั้งกลุ่ม แผนจะใช้เงินสำรองซื้อเพิ่มเองตามกฎ (บริษัทเดียวไม่เกิน ×1.5) หมวดท่องเที่ยวดูอย่างเดียว ไม่ต้องทำอะไร",
+   "watch_next_th": "พฤ. 3 ธ.ค. Huang ให้การเปิดต่อวุฒิสภา (คืน 3 ธ.ค. เวลาไทย) · ศ. 4 ธ.ค. จ้างงาน พ.ย. · 9 ธ.ค. Fed",
+   "caveat_th": "ตัวเลขฟิวเจอร์สเป็นภาพก่อนเปิดตลาด ราคาจริงระหว่างวันอาจต่างไปได้มาก และถ้าการให้การไม่มีประเด็นใหม่ หุ้นชิปอาจฟื้นกลับเร็ว",
+   "sources": [
+    {
+     "label": "AP via BNN Bloomberg – US futures mixed, tech falls ahead of Nvidia counsel",
+     "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/"
+    },
+    {
+     "label": "CTV News (AP) – same report",
+     "url": "https://www.ctvnews.ca/business/article/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/"
     }
    ]
   }
