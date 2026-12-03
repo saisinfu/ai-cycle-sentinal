@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T01:10:00Z",
+ "updated_at": "2026-12-03T14:00:00Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -4657,7 +4657,7 @@
    "level": "medium",
    "category": "market",
    "title_th": "Nvidia −3% ถูก DOJ เรียกเป็นพยานคดีชิปหลุดจีน หุ้นชิปลง >2%",
-   "summary_th": "คืน 2 ธ.ค. Nasdaq −0.45% S&P 500 −0.04% แต่ Dow +0.63% บวก 7 วันติด · Nvidia ปิด −3.0% ที่ $151.72 หลังถูกกระทรวงยุติธรรมสหรัฐฯ เรียกเอกสารในฐานะพยาน (ไม่ใช่ผู้ถูกกล่าวหา) ในคดีลักลอบส่งชิปไปจีน และ ส.ส. บางคนบอกว่าไม่เชื่อคำชี้แจงของ Jensen Huang · ดัชนีหุ้นชิป SOX ลงกว่า 2% ตัดสถิติบวก 3 วัน ส่วน VIX ลดเหลือ 18.4 ต่ำสุดตั้งแต่ 11 พ.ย.",
+   "summary_th": "คืน 2 ธ.ค. Nasdaq −0.45% S&P 500 −0.04% แต่ Dow +0.63% บวก 7 วันติด · Nvidia ปิด −3.0% ที่ $151.72 หลังถูกกระทรวงยุติธรรมสหรัฐฯ เรียกเอกสารในฐานะพยาน (ไม่ใช่ผู้ถูกกล่าวหา) ในคดีลักลอบส่งชิปไปจีน และ ส.ส. บางคนบอกว่าไม่เชื่อคำชี้แจงของ Jensen Huang · ดัชนีหุ้นชิป SOX ลงกว่า 2% ตัดสถิติบวก 3 วัน ส่วน VIX ลดเหลือ 18.4 ต่ำสุดตั้งแต่ 11 พ.ย. · อัปเดตค่ำ 3 ธ.ค.: Nvidia ลงต่อราว 1.3% ก่อนเปิดตลาด รอ Jensen Huang ให้การเปิดต่อคณะกรรมาธิการการธนาคารวุฒิสภาคืนนี้ (เวลาไทย) เรื่องการส่งออกชิปไปจีน ตามคำแถลงที่เตรียมไว้ เขาจะยืนยันว่าไม่เชื่อว่า Nvidia ปล่อยชิปหลุดไปจีน และจะร่วมหยุดการลักลอบ",
    "impacts": [
     {
      "target": "ai",
@@ -4682,7 +4682,7 @@
     }
    ],
    "what_to_do_th": "ไม่ต้องขาย หมวด AI ยังซื้อตามแผนปกติ ถ้าหุ้นชิปลงทั้งกลุ่มต่อ แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเองตามกฎ",
-   "watch_next_th": "คืน พฤ. 3 ธ.ค. (เวลาไทย) Huang ให้การเปิดต่อวุฒิสภา · ศ. 4 ธ.ค. ตัวเลขจ้างงาน พ.ย.",
+   "watch_next_th": "คืน พฤ. 3 ธ.ค. (เวลาไทย) ผลการให้การของ Huang · ศ. 4 ธ.ค. ตัวเลขจ้างงาน พ.ย.",
    "caveat_th": "Nvidia ไม่ได้อยู่ในพอร์ตโดยตรง ถ้าการให้การวันพฤหัสไม่มีประเด็นใหม่ หุ้นชิปอาจฟื้นเร็ว แต่ถ้ามีมาตรการคุมส่งออกใหม่ ผลกระทบอาจลามถึง AVGO และ KLAC",
    "sources": [
     {
@@ -4692,6 +4692,14 @@
     {
      "label": "Reuters via Kitco – Wall Street mixed; Nvidia weighs on Nasdaq",
      "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq"
+    },
+    {
+     "label": "Yahoo Finance live – Stock market today, Thursday Dec 3",
+     "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+    },
+    {
+     "label": "Reuters via Yahoo Finance – Wall St futures fall as investors await Nvidia CEO Huang's Senate hearing",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html"
     }
    ]
   },
@@ -4742,6 +4750,56 @@
     {
      "label": "TMGM/FXStreet – TD Securities: Fed three hikes expected",
      "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/fed-three-rate-hikes-expected-as-inflation-stays-in-focus-td-securities-202612021439"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-premarket-quantum-encryption-alarm",
+   "date": "2026-12-03",
+   "time_utc": "2026-12-03T14:00:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "market",
+   "title_th": "ก่อนเปิดตลาด: ฟิวเจอร์สลง ~0.5% บิ๊กเทคเตือนเร่งเปลี่ยนระบบเข้ารหัส",
+   "summary_th": "เช้า พฤ. 3 ธ.ค. (เวลาสหรัฐฯ) ราว 05:30 น. ฟิวเจอร์ส S&P 500 −0.54% Nasdaq-100 −0.41% Dow −0.55% หลังกลุ่มบริษัทเทค (OpenAI, Anthropic, Google, Cloudflare, Microsoft, Apple) ออกแถลงการณ์ดึกคืน 2 ธ.ค. เรียกร้องให้องค์กรเปลี่ยนไปใช้การเข้ารหัสแบบทนควอนตัม (post-quantum) 'โดยเร็วที่สุด' และ NSA บอกว่าการค้นพบของบริษัท AI เป็น 'ภัยร้ายแรง' ต่อระบบเข้ารหัส แต่อีกแถลงการณ์ของรัฐบาลสหรัฐฯ บอกว่ายังไม่ใช่ภัยเร่งด่วนในวงกว้าง · บิตคอยน์ร่วงกว่า 10% ต่ำสุดในรอบราว 2 ปี (~$53,000) ขณะที่หุ้นไซเบอร์ (Palo Alto, CrowdStrike, Zscaler) บวก 6.7–8.2% · Salesforce −10% จากคาดการณ์รายได้ต่ำกว่าคาด",
+   "impacts": [
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ (QQQ)",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ความไม่แน่นอนเรื่องความปลอดภัยของระบบเข้ารหัสและหุ้นซอฟต์แวร์อย่าง Salesforce ร่วง กดหุ้นเทคก่อนเปิดตลาด แต่หุ้นไซเบอร์ที่ขึ้นช่วยถ่วงบางส่วน"
+    },
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500 (SPY)",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "นักลงทุนลดความเสี่ยงทั้งตลาด บวกกับความกังวลว่า Fed จะขึ้นดอกเบี้ยสัปดาห์หน้า"
+    },
+    {
+     "target": "finance",
+     "label_th": "หมวดการเงิน (JPM, V, GS)",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ธนาคารและระบบชำระเงินพึ่งพาการเข้ารหัส อาจต้องลงทุนอัปเกรดระบบ แต่ยังไม่มีรายงานความเสียหายจริง"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องเปลี่ยนแผน กองทุนหลักซื้อตามปกติ ถ้าตลาดลงต่อแผนจะใช้เงินสำรองซื้อเพิ่มเองตามกฎ · หมวดการเงินดูอย่างเดียว ไม่ต้องทำอะไร",
+   "watch_next_th": "คืนนี้ Huang ให้การต่อวุฒิสภา · ศ. 4 ธ.ค. จ้างงาน พ.ย. · พ. 9 ธ.ค. ประชุม Fed",
+   "caveat_th": "ยังไม่มีใครเปิดเผยรายละเอียดการค้นพบ และรัฐบาลสหรัฐฯ เองให้ข้อมูลขัดกัน ถ้าชี้แจงแล้วว่าไม่ใช่ภัยเร่งด่วน ตลาดอาจฟื้นเร็ว",
+   "sources": [
+    {
+     "label": "Reuters via Yahoo Finance – Wall St futures fall as investors await Nvidia CEO Huang's Senate hearing",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html"
+    },
+    {
+     "label": "Reuters via Dawn – Crypto prices sink as US tech companies sound quantum-security alarm",
+     "url": "https://www.dawn.com/news/2048740/crypto-prices-sink-as-us-tech-companies-sound-quantum-security-alarm"
+    },
+    {
+     "label": "The National – Bitcoin hits 34-month low after AI encryption call",
+     "url": "https://www.thenationalnews.com/future/technology/2026/12/03/bitcoin-hits-34-month-low-after-ai-encryption-call/"
     }
    ]
   }

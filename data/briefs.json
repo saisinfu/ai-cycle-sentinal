@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T01:12:00Z",
+ "updated_at": "2026-12-03T14:00:00Z",
  "items": [
   {
    "id": "2026-10-28-morning",
@@ -768,6 +768,19 @@
     "2026-12-03-nvidia-doj-chips-fall",
     "2026-12-03-fed-hike-priced-10y-5pct",
     "2026-12-01-pjm-auction-delay-complaint"
+   ]
+  },
+  {
+   "id": "2026-12-03-evening",
+   "date": "2026-12-03",
+   "run": "evening",
+   "time_utc": "2026-12-03T14:00:00Z",
+   "headline_th": "ช่วงค่ำไม่มีข่าวที่ต้องทำอะไร",
+   "level": "medium",
+   "text_th": "ช่วงค่ำไม่มีข่าวที่ต้องทำอะไร\nดูรายละเอียดในแอป AI Sentinel · ข้อมูลตามกฎ ไม่ใช่คำแนะนำการลงทุน",
+   "news_ids": [
+    "2026-12-03-premarket-quantum-encryption-alarm",
+    "2026-12-03-nvidia-doj-chips-fall"
    ]
   }
  ]
