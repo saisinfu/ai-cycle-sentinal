@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T01:07:55Z",
+ "updated_at": "2026-12-03T01:08:02Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1192,6 +1192,57 @@
      "key": "market",
      "label": "US Markets closing report (1 ธ.ค.)",
      "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-03",
+   "indicators": {
+    "lly_revenue_growth_yoy_pct": 39.0,
+    "unh_medical_care_ratio_pct": 88.4,
+    "isrg_procedure_growth_yoy_pct": 14.0,
+    "hc_policy_risk": 7.5,
+    "healthcare_jobs_growth_yoy_pct": 2.21
+   },
+   "confidence": {
+    "glp1_demand": "high",
+    "insurer_cost": "medium",
+    "surgery_volume": "high",
+    "policy_risk": "low",
+    "hc_jobs": "high",
+    "prices": "high"
+   },
+   "notes_th": {
+    "glp1_demand": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Eli Lilly รายได้ไตรมาส 3/2026 +39% เทียบปีก่อน (ประกาศ 29 ต.ค.)",
+    "insurer_cost": "ไม่มีข้อมูลใหม่ คงค่าเดิม · UnitedHealth สัดส่วนค่ารักษาไตรมาส 3/2026 = 88.4%",
+    "surgery_volume": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Intuitive Surgical ผ่าตัด da Vinci ไตรมาส 3/2026 โตราว 14%",
+    "policy_risk": "คงไว้ 7.5/10 (ความเชื่อมั่นต่ำ) รอบนี้ไม่พบนโยบายใหม่ ยังค้าง: ข้อเสนอ CMS ปรับดาว Medicare Advantage คดี UnitedHealth ฟ้อง CMS ราคายาเจรจารอบ 3 และเส้นตายงบรัฐบาล 11 ธ.ค. · 1 ธ.ค. หุ้นประกัน/โรงพยาบาลบางตัวลง (Elevance −3.7%, HCA −4.7%)",
+    "hc_jobs": "ไม่มีข้อมูลใหม่ คงค่าเดิม · การจ้างงานสาธารณสุข ต.ค. 2026 +2.21% เทียบปีก่อน (ตรวจ FRED แล้ว) ตัวเลข พ.ย. ออก 4 ธ.ค.",
+    "prices": "ราคาปิดล่าสุดในระบบ (Yahoo Finance, 1 ธ.ค.): LLY $1,376.94 (-1.25% วันที่ 1/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -4.61%) · ISRG $416.49 (-2.88% วันที่ 1/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -29.75%) · UNH $350.60 (-1.28% วันที่ 1/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -19.65%) · คืนวันพุธ 2 ธ.ค. ตลาดสหรัฐฯ ปิดผสม: Dow +0.63% (บวก 7 วันติด) S&P 500 −0.04% Nasdaq −0.45% หุ้นชิปลงกว่า 2% ตาม Nvidia −3% (ราคาของคืนนี้จะเข้าระบบรอบถัดไป)"
+   },
+   "prices": {
+    "LLY": 1376.94,
+    "ISRG": 416.49,
+    "UNH": 350.6
+   },
+   "prices_as_of": "2026-12-01",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (ราคาปิด 1 ธ.ค.)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "market",
+     "label": "Yahoo Finance live – Stock market today (2 ธ.ค.)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    },
+    {
+     "key": "market",
+     "label": "Reuters via Kitco – Wall Street mixed; Nvidia weighs on Nasdaq (2 ธ.ค.)",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq"
     }
    ],
    "created_by": "claude",

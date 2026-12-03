@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T01:07:55Z",
+ "updated_at": "2026-12-03T01:08:02Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1217,6 +1217,57 @@
      "key": "prices",
      "label": "Yahoo Finance (ราคาปิด 30 พ.ย.)",
      "url": "https://finance.yahoo.com/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-03",
+   "indicators": {
+    "consumer_sentiment": 51.5,
+    "food_services_sales_yoy_pct": 7.0,
+    "food_at_home_cpi_yoy_pct": 1.77,
+    "fao_food_price_yoy_pct": 5.9,
+    "costco_us_comp_sales_pct": 8.1
+   },
+   "confidence": {
+    "sentiment": "medium",
+    "restaurant_sales": "medium",
+    "food_inflation": "high",
+    "input_cost": "high",
+    "costco_comps": "high",
+    "prices": "high"
+   },
+   "notes_th": {
+    "sentiment": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ความเชื่อมั่นผู้บริโภค ม.มิชิแกน พ.ย. 2026 ค่าสุดท้าย 51.5 (ต่ำกว่าเกณฑ์กังวล 55) ค่าเบื้องต้น ธ.ค. ออกกลางเดือน",
+    "restaurant_sales": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ยอดขายร้านอาหาร ต.ค. 2026 +7.0% เทียบปีก่อน ยังไม่มีเดือนใหม่",
+    "food_inflation": "คงไว้ +1.77% (ก.ย. 2026) · CPI ต.ค. ออกแล้วแต่คำนวณเทียบปีก่อนไม่ได้ เพราะ CPI ต.ค. 2025 ถูกยกเลิกช่วงรัฐบาลปิด · CPI พ.ย. ออก 10 ธ.ค.",
+    "input_cost": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ดัชนีราคาอาหารโลก FAO ต.ค. 2026 +5.9% เทียบปีก่อน ตัวเลขใหม่ออก 4 ธ.ค.",
+    "costco_comps": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Costco ยอดขายสาขาเดิมในสหรัฐฯ ต.ค. 2026 +8.1% · ตัวเลข พ.ย. ออกต้น ธ.ค. · Adobe: ยอดช้อปออนไลน์ Black Friday สหรัฐฯ สูงสุดเป็นประวัติการณ์ $13.1 พันล้าน +11.1%",
+    "prices": "ราคาปิดล่าสุดในระบบ (Yahoo Finance, 1 ธ.ค.): COST $1,077.06 (-0.25% วันที่ 1/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -3.29%) · PEP $141.28 (-0.64% วันที่ 1/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -17.13%) · MCD $271.82 (-2.37% วันที่ 1/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -20.30%) · คืนวันพุธ 2 ธ.ค. ตลาดสหรัฐฯ ปิดผสม: Dow +0.63% (บวก 7 วันติด) S&P 500 −0.04% Nasdaq −0.45% หุ้นชิปลงกว่า 2% ตาม Nvidia −3% (ราคาของคืนนี้จะเข้าระบบรอบถัดไป)"
+   },
+   "prices": {
+    "COST": 1077.06,
+    "PEP": 141.28,
+    "MCD": 271.82
+   },
+   "prices_as_of": "2026-12-01",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (ราคาปิด 1 ธ.ค.)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "market",
+     "label": "Yahoo Finance live – Stock market today (2 ธ.ค.)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    },
+    {
+     "key": "market",
+     "label": "Reuters via Kitco – Wall Street mixed; Nvidia weighs on Nasdaq (2 ธ.ค.)",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq"
     }
    ],
    "created_by": "claude",

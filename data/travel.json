@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T01:07:55Z",
+ "updated_at": "2026-12-03T01:08:02Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1362,6 +1362,57 @@
      "key": "market",
      "label": "US Markets closing report (1 ธ.ค.)",
      "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-03",
+   "indicators": {
+    "tsa_throughput_yoy_pct": -0.8,
+    "us_hotel_revpar_yoy_pct": 12.9,
+    "wti_usd": 86.4,
+    "real_disposable_income_yoy_pct": 1.61,
+    "bkng_room_nights_growth_yoy_pct": 6.7
+   },
+   "confidence": {
+    "tsa": "low",
+    "hotel": "medium",
+    "oil": "high",
+    "income": "high",
+    "bookings": "medium",
+    "prices": "high"
+   },
+   "notes_th": {
+    "tsa": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ผู้โดยสาร TSA ช่วงวันขอบคุณพระเจ้า (24–29 พ.ย.) −0.8% เทียบปีก่อน · รอบนี้เปิดหน้า TSA ไม่ได้ ความเชื่อมั่นต่ำ",
+    "hotel": "ไม่มีข้อมูลใหม่ คงค่าเดิม · RevPAR โรงแรมสหรัฐฯ สัปดาห์ 8–14 พ.ย. 2026 +12.9% เทียบปีก่อน (ฐานปีก่อนต่ำเพราะรัฐบาลปิด) ยังไม่พบรายงานสัปดาห์ถัดไป",
+    "oil": "น้ำมัน WTI $86.4/บาร์เรล (ปิด 1 ธ.ค. Yahoo) จากเดิม $82.4 (30 พ.ย.) เพิ่มขึ้นราว +4.9% จากความกังวลช่องแคบฮอร์มุซ · คืน 2 ธ.ค. ทรงตัวแถว $87 · ยังต่ำกว่าเกณฑ์กังวล $95",
+    "income": "ไม่มีข้อมูลใหม่ คงค่าเดิม · รายได้หลังหักภาษีที่แท้จริง ต.ค. 2026 +1.61% เทียบปีก่อน (FRED อัปเดต 25 พ.ย.: 18,460 vs 18,168 พันล้านดอลลาร์) จากเดิม +0.95% (ก.ย.) ดีขึ้น",
+    "bookings": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Booking Holdings คืนห้องพักไตรมาส 3/2026 +6.7%",
+    "prices": "ราคาปิดล่าสุดในระบบ (Yahoo Finance, 1 ธ.ค.): BKNG $150.78 (+0.59% วันที่ 1/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -31.37%) · MAR $427.64 (+1.59% วันที่ 1/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -0.36%) · ABNB $184.54 (+3.61% วันที่ 1/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -3.13%) · คืนวันพุธ 2 ธ.ค. ตลาดสหรัฐฯ ปิดผสม: Dow +0.63% (บวก 7 วันติด) S&P 500 −0.04% Nasdaq −0.45% หุ้นชิปลงกว่า 2% ตาม Nvidia −3% (ราคาของคืนนี้จะเข้าระบบรอบถัดไป)"
+   },
+   "prices": {
+    "BKNG": 150.78,
+    "MAR": 427.64,
+    "ABNB": 184.54
+   },
+   "prices_as_of": "2026-12-01",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (ราคาปิด 1 ธ.ค.)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "market",
+     "label": "Yahoo Finance live – Stock market today (2 ธ.ค.)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    },
+    {
+     "key": "market",
+     "label": "Reuters via Kitco – Wall Street mixed; Nvidia weighs on Nasdaq (2 ธ.ค.)",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq"
     }
    ],
    "created_by": "claude",

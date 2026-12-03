@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T01:07:55Z",
+ "updated_at": "2026-12-03T01:08:02Z",
  "readings": [
   {
    "date": "2026-11-20",
@@ -833,6 +833,76 @@
      "key": "market",
      "label": "Vista Partners – Wall Street opens December higher (1 ธ.ค.)",
      "url": "https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-03",
+   "indicators": {
+    "real_yield_10y_pct": 2.78,
+    "usd_index_change_3m_pct": 5.3,
+    "central_bank_gold_tonnes_q": 321.2,
+    "gold_etf_flows_tonnes_1m": 19,
+    "breakeven_inflation_10y_pct": 2.15,
+    "gold_usd_oz": 3627.7,
+    "usd_thb": 34.01,
+    "thai_gold_bar_sell_thb": 58450
+   },
+   "confidence": {
+    "real_yield": "high",
+    "dollar": "high",
+    "central_banks": "high",
+    "etf_flows": "medium",
+    "inflation_expect": "high",
+    "prices": "high",
+    "gold_thai": "medium"
+   },
+   "notes_th": {
+    "real_yield": "ดอกเบี้ยแท้จริง 10 ปีสหรัฐฯ 2.78% (FRED 30 พ.ย.) จากเดิม 2.79% (27 พ.ย.) ทรงตัว ยังสูงกว่าเกณฑ์ 2.5% เป็นแรงกดดันหลักต่อทอง",
+    "dollar": "ดัชนีดอลลาร์ (DXY) 104.88 (2 ธ.ค.) เทียบ 3 เดือนก่อน 99.56 = +5.3% จากเดิม +4.5% ดอลลาร์แข็งขึ้นอีก กดดันทอง",
+    "central_banks": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ธนาคารกลางทั่วโลกซื้อทองสุทธิไตรมาส 3/2026 = 321.2 ตัน (WGC) ยังเป็นแรงหนุนหลัก",
+    "etf_flows": "ไม่มีข้อมูลใหม่ คงค่าเดิม · กองทุนทองทั่วโลก ต.ค. 2026 ถือทองเพิ่ม 19 ตัน ตัวเลข พ.ย. ยังไม่ออก (คาดต้น ธ.ค.)",
+    "inflation_expect": "เงินเฟ้อคาดการณ์ 10 ปีสหรัฐฯ 2.15% (FRED 30 พ.ย.) เท่าค่าเดิม ทรงตัว",
+    "gold_thai": "ทองโลก (GC=F) $3,627.7/ออนซ์ (ปิด 1 ธ.ค. Yahoo) จากเดิม $3,665.8 ลง −1.0% · คืน 2 ธ.ค. ทรงตัวแถว $3,670 · เงินบาท 34.01 บาท/ดอลลาร์ (2 ธ.ค.) อ่อนลงจาก 33.82 · ทองแท่งไทย 96.5% ขายออก 58,450 บาท (สมาคมค้าทองคำ 2 ธ.ค. ครั้งที่ 31) จากเดิม 58,650 ลด 200 บาท · สำหรับคนถือทองในไทย: ทองโลกลงแต่บาทอ่อนช่วยพยุง ราคาทองไทยจึงลดน้อยกว่าทองโลก",
+    "prices": "ราคาปิดล่าสุดในระบบ (Yahoo Finance, 1 ธ.ค.): GLD $330.62 (-0.46% วันที่ 1/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -33.33%) · GDX $78.14 (+0.19% วันที่ 1/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -32.54%) · คืนวันพุธ 2 ธ.ค. ตลาดสหรัฐฯ ปิดผสม: Dow +0.63% (บวก 7 วันติด) S&P 500 −0.04% Nasdaq −0.45% หุ้นชิปลงกว่า 2% ตาม Nvidia −3% (ราคาของคืนนี้จะเข้าระบบรอบถัดไป)"
+   },
+   "prices": {
+    "GLD": 330.62,
+    "GDX": 78.14
+   },
+   "prices_as_of": "2026-12-01",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (ราคาปิด 1 ธ.ค.)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "real_yield",
+     "label": "FRED DFII10",
+     "url": "https://fred.stlouisfed.org/series/DFII10"
+    },
+    {
+     "key": "inflation_expect",
+     "label": "FRED T10YIE",
+     "url": "https://fred.stlouisfed.org/data/T10YIE"
+    },
+    {
+     "key": "gold_thai",
+     "label": "สมาคมค้าทองคำ – ราคาทองตามประกาศ",
+     "url": "https://www.goldtraders.or.th/dailyprices"
+    },
+    {
+     "key": "market",
+     "label": "Yahoo Finance live – Stock market today (2 ธ.ค.)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    },
+    {
+     "key": "market",
+     "label": "Reuters via Kitco – Wall Street mixed; Nvidia weighs on Nasdaq (2 ธ.ค.)",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq"
     }
    ],
    "created_by": "claude",

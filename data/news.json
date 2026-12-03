@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T14:00:00Z",
+ "updated_at": "2026-12-03T01:10:00Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -4282,8 +4282,8 @@
    "run": "morning",
    "level": "low",
    "category": "sector",
-   "title_th": "5 รัฐยื่น FERC ขอเลื่อนประมูลไฟ PJM 9 ธ.ค. เหตุตัวเลขดาต้าเซ็นเตอร์",
-   "summary_th": "Reuters (30 พ.ย.) รายงานว่าหน่วยงานคุ้มครองผู้บริโภคของแมริแลนด์ โอไฮโอ เพนซิลเวเนีย เดลาแวร์ และอิลลินอยส์ ยื่นคำร้องต่อ FERC ขอเลื่อนการประมูลกำลังผลิตไฟฟ้าของ PJM เดือน ธ.ค. (กำหนด 9 ธ.ค.) จนกว่าจะทบทวนตัวเลขคาดการณ์ความต้องการไฟของดาต้าเซ็นเตอร์ที่มองว่าเก่าและเกินจริง PJM ค้านว่าการเลื่อนไม่ช่วยแก้ไฟไม่พอ และมีเพดานราคาอยู่แล้ว",
+   "title_th": "ผู้แทนผู้บริโภค 6 รัฐขอ FERC เลื่อนประมูลไฟ PJM · PJM ปฏิเสธ",
+   "summary_th": "ผู้แทนผู้บริโภค 8 หน่วยงาน (โอไฮโอ เดลาแวร์ เวสต์เวอร์จิเนีย แมริแลนด์ เพนซิลเวเนีย นิวเจอร์ซีย์ และอิลลินอยส์) ยื่นคำร้องต่อ FERC เมื่อ 27 พ.ย. ขอเลื่อนประมูลกำลังผลิต PJM ปี 2029/30 (9–15 ธ.ค.) เพราะตัวเลขคาดการณ์ดาต้าเซ็นเตอร์อาจทำให้ค่าไฟเพิ่ม 5–10 พันล้านดอลลาร์ · PJM ปฏิเสธเลื่อน (25 พ.ย.) และยอมรับว่ากำลังผลิตขาดเกณฑ์ความมั่นคงใน 2 รอบล่าสุด · FERC ยังไม่ตัดสิน",
    "impacts": [
     {
      "target": "ai",
@@ -4307,6 +4307,10 @@
     {
      "label": "Reuters via WTVB",
      "url": "https://wtvbam.com/2026/11/30/consumer-advocates-ask-us-to-delay-pjm-capacity-auction-over-data-center-demand/"
+    },
+    {
+     "label": "Daily Energy Insider – Consumer advocates ask FERC to delay PJM capacity auction (1 ธ.ค.)",
+     "url": "https://dailyenergyinsider.com/news/54608-consumer-advocates-ask-ferc-to-delay-pjm-capacity-auction-over-data-center-demand-concerns-2/"
     }
    ]
   },
@@ -4642,6 +4646,102 @@
     {
      "label": "CTV News (AP) – same report",
      "url": "https://www.ctvnews.ca/business/article/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-nvidia-doj-chips-fall",
+   "date": "2026-12-03",
+   "time_utc": "2026-12-02T21:10:00Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "market",
+   "title_th": "Nvidia −3% ถูก DOJ เรียกเป็นพยานคดีชิปหลุดจีน หุ้นชิปลง >2%",
+   "summary_th": "คืน 2 ธ.ค. Nasdaq −0.45% S&P 500 −0.04% แต่ Dow +0.63% บวก 7 วันติด · Nvidia ปิด −3.0% ที่ $151.72 หลังถูกกระทรวงยุติธรรมสหรัฐฯ เรียกเอกสารในฐานะพยาน (ไม่ใช่ผู้ถูกกล่าวหา) ในคดีลักลอบส่งชิปไปจีน และ ส.ส. บางคนบอกว่าไม่เชื่อคำชี้แจงของ Jensen Huang · ดัชนีหุ้นชิป SOX ลงกว่า 2% ตัดสถิติบวก 3 วัน ส่วน VIX ลดเหลือ 18.4 ต่ำสุดตั้งแต่ 11 พ.ย.",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวด AI / ชิป (KLAC, AVGO, ETN)",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "แรงกดดันทางการเมืองต่อการส่งออกชิปทำให้นักลงทุนขายทำกำไรหุ้นชิปทั้งกลุ่ม หลังกลุ่มนี้ฟื้นแรงตั้งแต่ 20 พ.ย."
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ (QQQ)",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "Nvidia และหุ้นชิปมีน้ำหนักมากในดัชนี จึงลงมากกว่าตลาดโดยรวม"
+    },
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500 (SPY)",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "หุ้นส่วนใหญ่บวก (ขาขึ้นมากกว่าขาลง 2.4 ต่อ 1) แต่หุ้นเทคใหญ่ถ่วงจน S&P ปิดเกือบทรงตัว"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องขาย หมวด AI ยังซื้อตามแผนปกติ ถ้าหุ้นชิปลงทั้งกลุ่มต่อ แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเองตามกฎ",
+   "watch_next_th": "คืน พฤ. 3 ธ.ค. (เวลาไทย) Huang ให้การเปิดต่อวุฒิสภา · ศ. 4 ธ.ค. ตัวเลขจ้างงาน พ.ย.",
+   "caveat_th": "Nvidia ไม่ได้อยู่ในพอร์ตโดยตรง ถ้าการให้การวันพฤหัสไม่มีประเด็นใหม่ หุ้นชิปอาจฟื้นเร็ว แต่ถ้ามีมาตรการคุมส่งออกใหม่ ผลกระทบอาจลามถึง AVGO และ KLAC",
+   "sources": [
+    {
+     "label": "Yahoo Finance – Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    },
+    {
+     "label": "Reuters via Kitco – Wall Street mixed; Nvidia weighs on Nasdaq",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-fed-hike-priced-10y-5pct",
+   "date": "2026-12-03",
+   "time_utc": "2026-12-02T21:15:00Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "fed",
+   "title_th": "ตลาดคาด Fed ขึ้นดอกเบี้ย 9 ธ.ค. ราว 90% บอนด์ 10 ปีเกิน 5% วันที่สอง",
+   "summary_th": "ณ 2 ธ.ค. ตลาดฟิวเจอร์ส (CME FedWatch) ให้โอกาสราว 90% ที่ Fed จะขึ้นดอกเบี้ย 0.25% จาก 3.75–4.00% ในประชุม 9 ธ.ค. · TD Securities คาดขึ้น 3 ครั้งติดเริ่มเดือนนี้ · ผลตอบแทนพันธบัตร 10 ปีอยู่แถว 5.08% · ADP พ.ย. +76,000 ตำแหน่ง ใกล้คาด",
+   "impacts": [
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ (QQQ)",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ดอกเบี้ยสูงขึ้นกดมูลค่าหุ้นเติบโต แต่ตลาดรับรู้ไปมากแล้วจากราคาฟิวเจอร์ส"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ (GLD)",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ดอกเบี้ยแท้จริงสูง (2.78%) และดอลลาร์แข็ง ลดความน่าสนใจของทองที่ไม่ให้ดอกเบี้ย"
+    },
+    {
+     "target": "main:kkp",
+     "label_th": "KKP",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ดอกเบี้ยสหรัฐฯ สูงกดดันเงินทุนไหลเข้าตลาดไทย แต่ผลต่อกำไรธนาคารไทยโดยตรงมีน้อย"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องเปลี่ยนแผน ระวังความผันผวนช่วงก่อนประชุม Fed 9 ธ.ค. ซื้อตามแผนปกติ",
+   "watch_next_th": "ศ. 4 ธ.ค. จ้างงาน พ.ย. (คาดราว 90,000) · พ. 9 ธ.ค. ผลประชุม Fed + ประมาณการเศรษฐกิจปี 2027 (เช้า พฤ. 10 ธ.ค. เวลาไทย) · 10 ธ.ค. CPI",
+   "caveat_th": "ถ้าตัวเลขจ้างงานออกมาอ่อนมาก หรือ Fed ส่งสัญญาณว่าขึ้นครั้งเดียวพอ ตลาดอาจมองบวกขึ้น ส่วนถ้าขึ้น 0.50% จะเป็นเซอร์ไพรส์เชิงลบ",
+   "sources": [
+    {
+     "label": "Reuters via Kitco – Wall Street mixed; Nvidia weighs on Nasdaq",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq"
+    },
+    {
+     "label": "Yahoo Finance – Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    },
+    {
+     "label": "TMGM/FXStreet – TD Securities: Fed three hikes expected",
+     "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/fed-three-rate-hikes-expected-as-inflation-stays-in-focus-td-securities-202612021439"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T01:07:55Z",
+ "updated_at": "2026-12-03T01:08:02Z",
  "readings": [
   {
    "confidence": {
@@ -2681,6 +2681,64 @@
      "key": "market",
      "label": "US Markets closing report (1 ธ.ค.)",
      "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-03",
+   "indicators": {
+    "capex_to_cloud_revenue_ratio": 1.58,
+    "chip_lead_time_weeks": 24,
+    "gpu_spot_price_usd_hr": 3.2,
+    "gpu_spot_price_change_1m_pct": 5.6,
+    "enterprise_ai_adoption_pct": 66.71,
+    "enterprise_ai_adoption_change_3m_pp": 1.82,
+    "power_grid_stress_level": 8.8
+   },
+   "confidence": {
+    "capex_vs_revenue": "medium",
+    "chip_lead_time": "low",
+    "gpu_spot_price": "low",
+    "enterprise_adoption": "high",
+    "power_grid": "medium",
+    "prices": "high"
+   },
+   "notes_th": {
+    "capex_vs_revenue": "ไม่มีข้อมูลใหม่ คงค่าเดิม · 1.58 เท่า ตามงบไตรมาส 3/2026 ของ Microsoft, Alphabet, Amazon ตัวเลขใหม่หลังงบไตรมาสถัดไป (ปลาย ม.ค. 2027)",
+    "chip_lead_time": "คงไว้ 24 สัปดาห์ (ความเชื่อมั่นต่ำ) · ไม่พบรายงานช่องทางจำหน่ายใหม่ · 2 ธ.ค. Nvidia ถูกกระทรวงยุติธรรมสหรัฐฯ เรียกเอกสารในฐานะพยานคดีลักลอบส่งชิปไปจีน (ไม่ใช่ผู้ถูกกล่าวหา) ไม่กระทบระยะรอชิปโดยตรง",
+    "gpu_spot_price": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ราคาเช่า H100 (Ornn OCPI) $3.20/ชม. (ปิด 29 พ.ย.) +5.6% ใน 30 วัน · รอบนี้เปิดหน้าเว็บ Ornn ไม่ได้อีก ความเชื่อมั่นต่ำ",
+    "enterprise_adoption": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Ramp AI Index ธุรกิจใหญ่ ต.ค. 2026 = 66.7% เทียบ ก.ค. 64.9% = +1.8 จุดใน 3 เดือน (รอบนี้เปิดหน้า FRED ไม่ได้ ตัวเลข พ.ย. น่าจะออกกลางเดือน)",
+    "power_grid": "คงไว้ 8.8/10 · 1 ธ.ค. ผู้แทนผู้บริโภค 8 หน่วยงานจาก 6 รัฐ (ยื่น 27 พ.ย.) ขอ FERC เลื่อนประมูลกำลังผลิต PJM (9–15 ธ.ค.) เพราะตัวเลขคาดการณ์ดาต้าเซ็นเตอร์อาจทำให้ค่าไฟเพิ่ม 5–10 พันล้านดอลลาร์ · PJM ปฏิเสธเลื่อน (25 พ.ย.) และยอมรับว่ากำลังผลิตขาดเกณฑ์ความมั่นคงมา 2 รอบแล้ว · FERC ยังไม่ตัดสิน",
+    "prices": "ราคาปิดล่าสุดในระบบ (Yahoo Finance, 1 ธ.ค.): KLAC $152.66 (+4.58% วันที่ 1/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -49.40%) · AVGO $341.86 (+5.41% วันที่ 1/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -29.01%) · ETN $351.36 (+6.32% วันที่ 1/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -23.61%) · คืนวันพุธ 2 ธ.ค. ตลาดสหรัฐฯ ปิดผสม: Dow +0.63% (บวก 7 วันติด) S&P 500 −0.04% Nasdaq −0.45% หุ้นชิปลงกว่า 2% ตาม Nvidia −3% (ราคาของคืนนี้จะเข้าระบบรอบถัดไป)"
+   },
+   "prices": {
+    "KLAC": 152.66,
+    "AVGO": 341.86,
+    "ETN": 351.36
+   },
+   "prices_as_of": "2026-12-01",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (ราคาปิด 1 ธ.ค.)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "power_grid",
+     "label": "Daily Energy Insider – Consumer advocates ask FERC to delay PJM auction (1 ธ.ค.)",
+     "url": "https://dailyenergyinsider.com/news/54608-consumer-advocates-ask-ferc-to-delay-pjm-capacity-auction-over-data-center-demand-concerns-2/"
+    },
+    {
+     "key": "market",
+     "label": "Yahoo Finance live – Stock market today (2 ธ.ค.)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    },
+    {
+     "key": "market",
+     "label": "Reuters via Kitco – Wall Street mixed; Nvidia weighs on Nasdaq (2 ธ.ค.)",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq"
     }
    ],
    "created_by": "claude",
