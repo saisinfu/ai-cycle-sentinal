@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T01:07:08Z",
+ "updated_at": "2026-12-04T14:10:00Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -4873,6 +4873,106 @@
     {
      "label": "Yahoo Finance: KKP.BK",
      "url": "https://finance.yahoo.com/quote/KKP.BK/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-openai-revenue-ai-chips-fall",
+   "date": "2026-12-04",
+   "time_utc": "2026-12-04T11:46:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "sector",
+   "title_th": "WSJ: รายได้ OpenAI ต่ำกว่าเป้า หุ้นชิป AI ร่วง ฟิวเจอร์ส Nasdaq −1.6%",
+   "summary_th": "4 ธ.ค. Wall Street Journal รายงานว่ารายได้ต่อปีของ OpenAI ณ สิ้น พ.ย. อยู่ราว 50,000 ล้านดอลลาร์ แทบไม่โตจาก 2 เดือนก่อน และต่ำกว่าเป้าภายในของไตรมาสนี้เกือบ 20% ก่อนเปิดตลาด Nvidia ลง 3–4% ร่วมกับ AMD, Micron และ Broadcom ฟิวเจอร์ส Nasdaq ลงราว 1.6% ขณะที่ฟิวเจอร์ส S&P 500 ลงราว 0.5% (ตัวเลข Broadcom/KLA ณ เวลาเขียนยังไม่ยืนยัน)",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวด AI/ชิป (KLAC, AVGO, ETN)",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "ถ้าผู้ใช้ AI รายใหญ่โตช้ากว่าคาด นักลงทุนกังวลว่าการลงทุนศูนย์ข้อมูลและการสั่งชิปจะชะลอ Broadcom ผูกกับ OpenAI โดยตรงผ่านดีลชิปสั่งทำ"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "หุ้นเทคและชิปมีน้ำหนักมากในดัชนี NASDAQ-100 จึงโดนแรงกว่า S&P 500"
+    },
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ได้รับผลบางส่วนผ่านหุ้นเทคใหญ่ แต่หุ้นกลุ่มอื่นช่วยพยุง ฟิวเจอร์ส Dow ยังบวกเล็กน้อย"
+    }
+   ],
+   "what_to_do_th": "เป็นข่าวระดับอุตสาหกรรม ไม่ใช่ข่าวร้ายเฉพาะบริษัทที่เราถือ แผนไม่เปลี่ยน ถ้าหุ้นชิปลงต่อ ระบบจะซื้อเพิ่มจากเงินสำรองตามระยะห่างจากจุดสูงสุด (บริษัทเดี่ยวไม่เกิน ×1.5) ไม่ต้องขายตื่นตระหนก",
+   "watch_next_th": "ราคาปิดคืนนี้ของ AVGO/KLAC · งบ Broadcom ที่มักประกาศกลาง ธ.ค. · การประชุม Fed 9 ธ.ค.",
+   "caveat_th": "เป็นรายงานอ้างแหล่งข่าว ไม่ใช่ตัวเลขทางการของ OpenAI ถ้า OpenAI หรือบริษัทชิปยืนยันคำสั่งซื้อปกติ หุ้นอาจฟื้นเร็ว",
+   "sources": [
+    {
+     "label": "Yahoo Finance: Nvidia shares fall more than 3% on OpenAI revenue concerns",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-fall-more-3-114612563.html"
+    },
+    {
+     "label": "Yahoo Finance live: Stock market today Dec 4",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+    },
+    {
+     "label": "CNBC: Chip stocks plunge as WSJ reports OpenAI Q4 revenue weakness",
+     "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-nfp-november-minus-6k",
+   "date": "2026-12-04",
+   "time_utc": "2026-12-04T13:30:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "jobs",
+   "title_th": "จ้างงานสหรัฐฯ พ.ย. ลดลง 6,000 ตำแหน่ง ต่ำกว่าคาด +86,000 ว่างงาน 4.0%",
+   "summary_th": "4 ธ.ค. รายงานการจ้างงานนอกภาคเกษตรเดือน พ.ย. ลดลง 6,000 ตำแหน่ง จากที่คาดว่าเพิ่มราว 86,000–90,000 และ ต.ค. ถูกปรับลดเป็น +144,000 (จาก +165,000) อัตราว่างงานลดเป็น 4.0% ค่าจ้างเพิ่ม 0.2% ต่อเดือน (3.0% ต่อปี) ต่ำกว่าคาดเล็กน้อย หลังตัวเลขออก ตลาดลดการคาดการณ์ขึ้นดอกเบี้ยลงบ้าง แต่ยังคาดว่า Fed จะขึ้นดอกเบี้ย 9 ธ.ค.",
+   "impacts": [
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ค่าจ้างโตช้าลดแรงกดดันเงินเฟ้อ ทำให้ Fed อาจไม่ต้องขึ้นดอกเบี้ยต่อในปีหน้า แต่การจ้างงานติดลบก็ชี้ว่าเศรษฐกิจเริ่มอ่อน"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ดอกเบี้ยที่อาจขึ้นน้อยลงช่วยหุ้นเติบโต แต่วันนี้ข่าว OpenAI กดดันหุ้นเทคมากกว่า"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ปกติดอกเบี้ยที่ขึ้นน้อยลงช่วยทอง แต่ราคาทองก่อนเปิดตลาดยังลงราว 1–3% สาเหตุยังไม่ชัด"
+    }
+   ],
+   "what_to_do_th": "แผนไม่เปลี่ยน ไม่ต้องทำอะไร ระบบซื้อตามปกติและซื้อเพิ่มจากเงินสำรองเมื่อราคาลง",
+   "watch_next_th": "การประชุม Fed 9 ธ.ค. (ตลาดคาดขึ้น 0.25%) และสิ่งที่ Fed ส่งสัญญาณเรื่องการขึ้นต่อในปี 2027",
+   "caveat_th": "ตัวเลขเดือนเดียวอาจถูกปรับแก้มากในเดือนหน้า และอัตราว่างงานที่ลดลงอาจทำให้ Fed ยังมองว่าตลาดแรงงานตึงตัว",
+   "sources": [
+    {
+     "label": "Reuters via Investing.com: US economy unexpectedly shed jobs in November",
+     "url": "https://www.investing.com/news/economy-news/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-40-5067429"
+    },
+    {
+     "label": "IBTimes: Jobs were expected to climb by 86,000 in November. They fell instead",
+     "url": "https://www.ibtimes.com/us-economy-loses-jobs-november-labor-market-3810516"
+    },
+    {
+     "label": "TokenPost: Short-term rate futures jump as jobs data cuts Fed hike bets",
+     "url": "https://www.tokenpost.com/news/investing/68550"
     }
    ]
   }
