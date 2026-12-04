@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T01:08:02Z",
+ "updated_at": "2026-12-04T01:06:21Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1383,6 +1383,47 @@
      "key": "market",
      "label": "Reuters via Kitco – Wall Street mixed; Nvidia weighs on Nasdaq (2 ธ.ค.)",
      "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-04",
+   "indicators": {
+    "defense_budget_score": 4.5,
+    "geopolitical_risk_index": 115.8,
+    "orbital_launches_ytd_growth_pct": -2.4,
+    "rklb_backlog_growth_yoy_pct": 225.0,
+    "us10y_change_3m_pp": 0.28
+   },
+   "confidence": {
+    "defense_budget": "low",
+    "gpr": "low",
+    "launches": "low",
+    "rklb_backlog": "medium",
+    "rates": "high",
+    "prices": "high"
+   },
+   "notes_th": {
+    "defense_budget": "คงไว้ 4.5/10 · ไม่พบความคืบหน้าใหม่ งบชั่วคราวหมด 11 ธ.ค. ยังเสี่ยงรัฐบาลปิด",
+    "gpr": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ใช้ค่าเดิม ≈115.8 ความเชื่อมั่นต่ำ",
+    "launches": "ไม่มีข้อมูลใหม่ คงค่าเดิม · การปล่อยจรวดทั่วโลกสะสมปี 2026 = 281 ครั้ง (ถึง 29 พ.ย.) เทียบปี 2025 −2.4% ความเชื่อมั่นต่ำ",
+    "rklb_backlog": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Rocket Lab backlog ไตรมาส 3/2026 ≈ $3.57 พันล้าน +225% เทียบปีก่อน",
+    "rates": "ผลตอบแทนพันธบัตรสหรัฐฯ 10 ปี 5.08% (ปิด 2 ธ.ค.) เทียบ 3 เดือนก่อน 4.80% = +0.28 จุด จากเดิม +0.25 ดอกเบี้ยสูงขึ้นกดดันหุ้นเติบโต",
+    "prices": "ราคาปิดล่าสุดในระบบ (Yahoo Finance, 3 ธ.ค.): LMT $618.28 (+1.92% วันที่ 3/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -8.63%) · RKLB $60.13 (+2.68% วันที่ 3/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -59.97%) · ASTS $30.39 (+0.86% วันที่ 3/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -77.17%) · คืนวันพฤหัสฯ 3 ธ.ค. ตลาดสหรัฐฯ ปิดผสม: Dow −0.20% (หยุดบวก 7 วันติด) S&P 500 +0.06% Nasdaq +0.34% · Bitcoin ร่วงราว 11% · ตลาดให้โอกาส Fed ขึ้นดอกเบี้ย 9 ธ.ค. 96% (CME FedWatch)"
+   },
+   "prices": {
+    "LMT": 618.28,
+    "RKLB": 60.13,
+    "ASTS": 30.39
+   },
+   "prices_as_of": "2026-12-03",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (ราคาปิด 3 ธ.ค.)",
+     "url": "https://finance.yahoo.com/"
     }
    ],
    "created_by": "claude",

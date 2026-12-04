@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T14:00:00Z",
+ "updated_at": "2026-12-04T01:07:08Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -4365,49 +4365,6 @@
    ]
   },
   {
-   "id": "2026-11-30-huang-congress-dec1-3",
-   "date": "2026-12-02",
-   "time_utc": "2026-12-02T01:08:46Z",
-   "run": "morning",
-   "level": "medium",
-   "category": "sector",
-   "title_th": "Huang ให้การแบบปิดต่อสภาฯ แล้ว ยืนยันทำตามกฎส่งออก Nvidia +3%",
-   "summary_th": "อ. 1 ธ.ค. Jensen Huang เข้าให้การแบบปิดต่อคณะกรรมาธิการสภาผู้แทนฯ ในคำแถลงที่เตรียมไว้ระบุว่าไม่เชื่อว่าผู้บริหาร Megaspeed เป็นสายลับจีน และ Nvidia ปฏิบัติตามกฎคุมการส่งออก หุ้น Nvidia ขึ้นกว่า 3% · พฤ. 3 ธ.ค. จะให้การแบบเปิดต่อคณะกรรมาธิการการธนาคารวุฒิสภา · วันเดียวกัน Nvidia กับ Cerebras ประกาศความร่วมมือหลายปี",
-   "impacts": [
-    {
-     "target": "ai",
-     "label_th": "หมวด AI / ชิป (KLAC, AVGO, ETN)",
-     "direction": "mixed",
-     "strength": "medium",
-     "reason_th": "ถ้าการซักถามนำไปสู่กฎคุมส่งออกชิปที่เข้มขึ้นหรือการสอบสวนขยาย หุ้นชิปอาจผันผวนแรงอีก แต่ถ้าผ่านไปได้โดยไม่มีประเด็นใหม่ ความกังวลอาจลดลง"
-    },
-    {
-     "target": "main:nasdaq",
-     "label_th": "กองทุน NASDAQ (QQQ)",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "Nvidia เป็นหุ้นน้ำหนักใหญ่ใน NASDAQ-100 ข่าวร้ายจากการซักถามจะกดดัชนีโดยตรง"
-    }
-   ],
-   "what_to_do_th": "ไม่ต้องเปลี่ยนแผน หมวด AI ยังซื้อตามปกติ ถ้าหุ้นชิปร่วงจากข่าวนี้แบบทั้งกลุ่ม แผนจะใช้เงินสำรองซื้อเพิ่มเองตามกฎ (บริษัทเดียวไม่เกิน ×1.5)",
-   "watch_next_th": "พฤ. 3 ธ.ค. ให้การเปิดต่อวุฒิสภา (คืน 3 ธ.ค. เวลาไทย) · 3 ธ.ค. ผลประกอบการ Marvell",
-   "caveat_th": "ยังไม่เห็นบันทึกการสอบถามแบบปิด และคำถามในเวทีเปิดวันพฤหัสอาจนำประเด็นใหม่ขึ้นมากดดันหุ้นชิปได้",
-   "sources": [
-    {
-     "label": "CBS News – Huang still set to testify before Congress",
-     "url": "https://www.cbsnews.com/news/jensen-huang-congress-reinstatement-nvidia/"
-    },
-    {
-     "label": "TipRanks – Markets brace for Huang's testimony and jobs report",
-     "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
-    },
-    {
-     "label": "Vista Partners – Wall Street opens December higher",
-     "url": "https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/"
-    }
-   ]
-  },
-  {
    "id": "2026-12-01-premarket-oil-houthi-ism",
    "date": "2026-12-02",
    "time_utc": "2026-12-02T01:08:46Z",
@@ -4704,56 +4661,6 @@
    ]
   },
   {
-   "id": "2026-12-03-fed-hike-priced-10y-5pct",
-   "date": "2026-12-03",
-   "time_utc": "2026-12-02T21:15:00Z",
-   "run": "morning",
-   "level": "medium",
-   "category": "fed",
-   "title_th": "ตลาดคาด Fed ขึ้นดอกเบี้ย 9 ธ.ค. ราว 90% บอนด์ 10 ปีเกิน 5% วันที่สอง",
-   "summary_th": "ณ 2 ธ.ค. ตลาดฟิวเจอร์ส (CME FedWatch) ให้โอกาสราว 90% ที่ Fed จะขึ้นดอกเบี้ย 0.25% จาก 3.75–4.00% ในประชุม 9 ธ.ค. · TD Securities คาดขึ้น 3 ครั้งติดเริ่มเดือนนี้ · ผลตอบแทนพันธบัตร 10 ปีอยู่แถว 5.08% · ADP พ.ย. +76,000 ตำแหน่ง ใกล้คาด",
-   "impacts": [
-    {
-     "target": "main:nasdaq",
-     "label_th": "กองทุน NASDAQ (QQQ)",
-     "direction": "negative",
-     "strength": "low",
-     "reason_th": "ดอกเบี้ยสูงขึ้นกดมูลค่าหุ้นเติบโต แต่ตลาดรับรู้ไปมากแล้วจากราคาฟิวเจอร์ส"
-    },
-    {
-     "target": "main:gold",
-     "label_th": "ทองคำ (GLD)",
-     "direction": "negative",
-     "strength": "low",
-     "reason_th": "ดอกเบี้ยแท้จริงสูง (2.78%) และดอลลาร์แข็ง ลดความน่าสนใจของทองที่ไม่ให้ดอกเบี้ย"
-    },
-    {
-     "target": "main:kkp",
-     "label_th": "KKP",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "ดอกเบี้ยสหรัฐฯ สูงกดดันเงินทุนไหลเข้าตลาดไทย แต่ผลต่อกำไรธนาคารไทยโดยตรงมีน้อย"
-    }
-   ],
-   "what_to_do_th": "ไม่ต้องเปลี่ยนแผน ระวังความผันผวนช่วงก่อนประชุม Fed 9 ธ.ค. ซื้อตามแผนปกติ",
-   "watch_next_th": "ศ. 4 ธ.ค. จ้างงาน พ.ย. (คาดราว 90,000) · พ. 9 ธ.ค. ผลประชุม Fed + ประมาณการเศรษฐกิจปี 2027 (เช้า พฤ. 10 ธ.ค. เวลาไทย) · 10 ธ.ค. CPI",
-   "caveat_th": "ถ้าตัวเลขจ้างงานออกมาอ่อนมาก หรือ Fed ส่งสัญญาณว่าขึ้นครั้งเดียวพอ ตลาดอาจมองบวกขึ้น ส่วนถ้าขึ้น 0.50% จะเป็นเซอร์ไพรส์เชิงลบ",
-   "sources": [
-    {
-     "label": "Reuters via Kitco – Wall Street mixed; Nvidia weighs on Nasdaq",
-     "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq"
-    },
-    {
-     "label": "Yahoo Finance – Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
-    },
-    {
-     "label": "TMGM/FXStreet – TD Securities: Fed three hikes expected",
-     "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/fed-three-rate-hikes-expected-as-inflation-stays-in-focus-td-securities-202612021439"
-    }
-   ]
-  },
-  {
    "id": "2026-12-03-premarket-quantum-encryption-alarm",
    "date": "2026-12-03",
    "time_utc": "2026-12-03T14:00:00Z",
@@ -4800,6 +4707,172 @@
     {
      "label": "The National – Bitcoin hits 34-month low after AI encryption call",
      "url": "https://www.thenationalnews.com/future/technology/2026/12/03/bitcoin-hits-34-month-low-after-ai-encryption-call/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-huang-congress-dec1-3",
+   "date": "2026-12-04",
+   "time_utc": "2026-12-04T01:07:08Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "sector",
+   "title_th": "Huang ให้การต่อวุฒิสภา ยอมรับชิปถูกลักลอบไปจีน Nvidia −0.8%",
+   "summary_th": "3 ธ.ค. Jensen Huang ให้การต่อกรรมาธิการการธนาคารวุฒิสภา ยอมรับว่ามีคอมพิวเตอร์ที่ใส่ชิป Nvidia ถูกลักลอบไปจีน แต่บอกว่ารู้จากข่าวเหมือนคนอื่น และ \"ควรระวังกว่านี้\" กรรมาธิการจะขยายการสอบสวนรวมถึงเรียกกรรมการบริษัท Nvidia ปิด −0.8% ขณะที่ Broadcom บวกราว 1%",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "การสอบสวนยืดเยื้ออาจนำไปสู่กฎส่งออกชิปที่เข้มขึ้น แต่ยังไม่กระทบความต้องการชิปในสหรัฐฯ โดยตรง"
+    },
+    {
+     "target": "AVGO",
+     "label_th": "Broadcom",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ข่าวเจาะจงที่ Nvidia ไม่ใช่ Broadcom หุ้นชิปอื่นเคลื่อนไหวปกติ"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "Nvidia มีน้ำหนักมากในดัชนี ข่าวลบต่อเนื่องกดดันดัชนีได้เล็กน้อย"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร ถือ AVGO/KLAC/ETN และกองทุน NASDAQ ตามแผนต่อ",
+   "watch_next_th": "ผลการสอบสวนขยายผลของวุฒิสภา · กฎส่งออกชิปใหม่ (ถ้ามี)",
+   "caveat_th": "ถ้าการสอบสวนนำไปสู่การจำกัดการขายชิปทั่วทั้งอุตสาหกรรม ผลกระทบต่อหุ้นชิปอาจมากกว่าที่ประเมิน",
+   "sources": [
+    {
+     "label": "Yahoo Finance: Stock market today 3 ธ.ค. 2026",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+    },
+    {
+     "label": "Kiplinger: Dow Snaps Win Streak as Salesforce, Nvidia Drop",
+     "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-fed-hike-priced-10y-5pct",
+   "date": "2026-12-04",
+   "time_utc": "2026-12-04T01:07:08Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "fed",
+   "title_th": "ตลาดให้โอกาส Fed ขึ้นดอกเบี้ย 9 ธ.ค. 96% และคาดขึ้นอีกใน ม.ค.",
+   "summary_th": "ตาม CME FedWatch (3 ธ.ค.) ตลาดให้โอกาส Fed ขึ้นดอกเบี้ย 0.25% ในการประชุม 9 ธ.ค. 96% จากราว 90% เมื่อวันก่อน และให้โอกาสขึ้นอีกครั้งใน ม.ค. ราว 68–71% บอนด์ 10 ปีอยู่แถว 5.08% ตัวเลขจ้างงาน พ.ย. ออกคืนนี้ (คาด +90,000 ว่างงาน 4.1%)",
+   "impacts": [
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "ดอกเบี้ยสูงขึ้นทำให้มูลค่าหุ้นถูกกดดัน แต่ตลาดรับรู้การขึ้นครั้งนี้เกือบเต็มที่แล้ว"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "หุ้นเทคโนโลยีไวต่อดอกเบี้ยระยะยาวมากกว่าหุ้นทั่วไป"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "ดอกเบี้ยแท้จริงและดอลลาร์ที่สูงขึ้นทำให้การถือทองมีต้นทุนสูงขึ้น"
+    },
+    {
+     "target": "main:kkp",
+     "label_th": "KKP",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ดอกเบี้ยสหรัฐฯ สูงกดดันเงินบาทและหุ้นไทย แต่ธนาคารได้ส่วนต่างดอกเบี้ยดีขึ้นถ้าดอกเบี้ยไทยไม่ลด"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องขาย ระวังความผันผวนช่วงก่อนและหลังประชุม Fed แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเมื่อราคาย่อ",
+   "watch_next_th": "ศ. 4 ธ.ค. (คืนนี้เวลาไทย) จ้างงาน พ.ย. · พ. 9 ธ.ค. ผลประชุม Fed (เช้า พฤ. 10 ธ.ค. เวลาไทย) · 10 ธ.ค. CPI พ.ย.",
+   "caveat_th": "ถ้าตัวเลขจ้างงานคืนนี้อ่อนกว่าคาดมาก ตลาดอาจลดการคาดการณ์ขึ้นดอกเบี้ยรอบ ม.ค. ลง",
+   "sources": [
+    {
+     "label": "Kiplinger: Dow Snaps Win Streak as Salesforce, Nvidia Drop",
+     "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+    },
+    {
+     "label": "Reuters (ผ่าน WHBL): Wall St futures fall as investors await Huang's Senate hearing",
+     "url": "https://whbl.com/2026/12/03/wall-st-futures-fall-as-investors-await-huangs-senate-hearing/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-dow-streak-ends-bitcoin-crash",
+   "date": "2026-12-04",
+   "time_utc": "2026-12-04T01:07:08Z",
+   "run": "morning",
+   "level": "low",
+   "category": "market",
+   "title_th": "3 ธ.ค. ตลาดสหรัฐฯ ทรงตัว Dow หยุดบวก 7 วัน Bitcoin ร่วง 11%",
+   "summary_th": "คืน 3 ธ.ค. Dow −0.20% (หยุดบวก 7 วันติด) S&P 500 +0.06% Nasdaq +0.34% Bitcoin ร่วงราว 11% แถว $52,000 ต่ำสุดในรอบราว 2 ปี หลัง NSA และบริษัทเทคใหญ่เตือนเร่งเปลี่ยนระบบเข้ารหัสรับยุคควอนตัม หุ้นความปลอดภัยไซเบอร์พุ่ง ส่วน Salesforce −4.9% จากคาดการณ์ไตรมาสหน้าต่ำกว่าคาด",
+   "impacts": [
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ดัชนีแทบไม่เปลี่ยน แรงขายหุ้นคริปโตถูกชดเชยด้วยหุ้นไซเบอร์"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "Nasdaq บวกเล็กน้อย ยังต่ำกว่าจุดสูงสุดราว 11.5%"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร ผู้ลงทุนไม่ได้ถือคริปโต ถือกองทุนตามแผนต่อ",
+   "watch_next_th": "ศ. 4 ธ.ค. จ้างงาน พ.ย.",
+   "caveat_th": "ถ้าการเทขายคริปโตลามเป็นการลดความเสี่ยงทั้งตลาด หุ้นเทคโนโลยีอาจถูกขายตามได้",
+   "sources": [
+    {
+     "label": "Yahoo Finance: Stock market today 3 ธ.ค. 2026",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+    },
+    {
+     "label": "Kiplinger: Dow Snaps Win Streak as Salesforce, Nvidia Drop",
+     "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-kkp-below-10pct-tier",
+   "date": "2026-12-04",
+   "time_utc": "2026-12-04T01:07:08Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "thailand",
+   "title_th": "KKP ต่ำกว่าจุดสูงสุด 52 สัปดาห์เกิน 10% เข้าขั้นงบยืดหยุ่น ×1.5",
+   "summary_th": "KKP ปิด 3 ธ.ค. ที่ 108.00 บาท (+2.37%) หลังลง 3.7% เมื่อ 2 ธ.ค. จากความกังวลราคาน้ำมัน แต่ยังต่ำกว่าจุดสูงสุด 52 สัปดาห์ 10.7% (รอบก่อน −9.5%) จึงข้ามเกณฑ์ −10% ของแผนงบยืดหยุ่น เป็นการย่อพร้อมตลาดหุ้นไทย ไม่ใช่ข่าวร้ายเฉพาะบริษัท",
+   "impacts": [
+    {
+     "target": "main:kkp",
+     "label_th": "KKP",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "ราคาที่ย่อทำให้แผนซื้อได้ในราคาเฉลี่ยต่ำลง (ในโหมดซื้อเพิ่มเมื่อย่อ งบ KKP เดือนนี้เป็น ×1.5 ซึ่งเป็นเพดานของหุ้นรายตัว)"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องขาย แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อ KKP เพิ่มเป็น ×1.5 ในรอบซื้อเดือนนี้ (ไม่เกิน 15% ของงบเดือน) ซื้อตามแผนตามปกติ",
+   "watch_next_th": "ประกาศจาก ธปท. เรื่องดอกเบี้ย/เพดานดอกเบี้ยเงินกู้ · ราคาน้ำมัน · 9 ธ.ค. Fed",
+   "caveat_th": "ถ้า KKP เด้งกลับเหนือ −10% ก่อนวันซื้อ งบจะกลับเป็นระดับปกติ และถ้ามีข่าวลบเฉพาะธนาคารควรทบทวนเหตุผลการถือแทนการซื้อเพิ่ม",
+   "sources": [
+    {
+     "label": "Yahoo Finance: KKP.BK",
+     "url": "https://finance.yahoo.com/quote/KKP.BK/"
     }
    ]
   }
