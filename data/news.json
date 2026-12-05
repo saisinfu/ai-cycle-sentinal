@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T01:06:37Z",
+ "updated_at": "2026-12-05T13:53:51Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -4973,6 +4973,52 @@
     {
      "label": "TokenPost: Short-term rate futures jump as jobs data cuts Fed hike bets",
      "url": "https://www.tokenpost.com/news/investing/68550"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-nvidia-nt10q-material-weakness",
+   "date": "2026-12-05",
+   "time_utc": "2026-12-04T22:27:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "sector",
+   "title_th": "Nvidia ยื่นงบ 10-Q ไม่ทัน พบจุดอ่อนการควบคุมภายใน ระหว่างสอบสวน Huang",
+   "summary_th": "4 ธ.ค. (เวลาสหรัฐฯ) Nvidia ยื่นแบบ NT 10-Q แจ้งว่ายื่นงบไตรมาสสิ้นสุด 25 ต.ค. ไม่ทันกำหนด เพราะคณะกรรมการอิสระกำลังสอบสวน (เริ่ม 8 พ.ย.) เรื่องความสัมพันธ์ของ Jensen Huang และอดีตผู้บริหาร Ajay Puri กับคนในบริษัทลูกค้า รวมถึงตรวจการส่งสินค้าในไต้หวันว่าผิดกฎส่งออกหรือไม่ บริษัทยอมรับว่ามี 'จุดอ่อนที่มีนัยสำคัญ' ในการควบคุมภายในด้านรายงานการเงิน และแจ้งว่าข้อสรุปเรื่องการควบคุมภายในในงบปี 2026 และ 2 ไตรมาสก่อนหน้าไม่ควรใช้อ้างอิงอีก ข่าวนี้ทำให้ Nvidia ที่ปิดลบ 7.8% วันศุกร์ ลงต่อราว 2% หลังตลาดปิด",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวด AI/ชิป (KLAC, AVGO, ETN)",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "Nvidia เป็นผู้นำวงจรชิป AI ความไม่แน่นอนด้านธรรมาภิบาลและงบการเงินซ้ำเติมความกังวลเรื่องรายได้ OpenAI อาจกดดันความเชื่อมั่นทั้งกลุ่มต่อในวันจันทร์ แม้ไม่ใช่ปัญหาของบริษัทที่เราถือโดยตรง"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "Nvidia เป็นหุ้นน้ำหนักใหญ่ที่สุดตัวหนึ่งในดัชนี NASDAQ-100 ถ้าราคาลงต่อจะดึงดัชนีลง"
+    },
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ได้รับผลผ่านน้ำหนักของ Nvidia ในดัชนี แต่หุ้นกลุ่มอื่นช่วยกระจายความเสี่ยง"
+    }
+   ],
+   "what_to_do_th": "เราไม่ได้ถือ Nvidia โดยตรง จึงเป็นข่าวที่กระทบความรู้สึกตลาด ไม่ใช่เรื่องที่ทำให้เหตุผลในการถือ KLAC, AVGO, ETN เปลี่ยน แผนไม่เปลี่ยน ถ้าหุ้นชิปหรือ NASDAQ ลงต่อ ระบบซื้อเพิ่มจากเงินสำรองตามกฎ (บริษัทเดี่ยวไม่เกิน ×1.5 กองทุนไม่เกิน ×2.5)",
+   "watch_next_th": "ราคาเปิดวันจันทร์ 7 ธ.ค. · Nvidia ยื่น 10-Q ภายในระยะผ่อนผัน (ราว 5 วันทำการ) · ประชุม Fed 9 ธ.ค. · CPI 10 ธ.ค. · งบ Broadcom กลาง ธ.ค.",
+   "caveat_th": "ถ้าผลสอบสวนไม่พบปัญหาต่อตัวเลขรายได้ และ Nvidia ยื่นงบได้เร็ว ตลาดอาจมองข้ามข่าวนี้ แต่ถ้าพบการผิดกฎส่งออกหรือต้องแก้งบย้อนหลัง หุ้นชิปอาจลงแรงกว่าที่คาด",
+   "sources": [
+    {
+     "label": "CNBC: Nvidia delays 10-Q report, investigates ex-sales chief",
+     "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+    },
+    {
+     "label": "Investing.com via Yahoo Finance: NVIDIA delays quarterly filing amid Huang probe and control failures",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-quarterly-filing-amid-222736785.html"
     }
    ]
   },
