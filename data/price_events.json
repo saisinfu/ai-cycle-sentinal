@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T21:11:33+00:00",
+ "updated_at": "2026-12-05T03:41:22+00:00",
  "rules": {
   "day_drop_pct": -7.0,
   "drawdown_pct": -20.0,
@@ -283,6 +283,28 @@
    "drawdown_pct": -69.39,
    "title_th": "RKLB ร่วง 7.3% ในวันเดียว",
    "detail_th": "ปิดที่ 45.98 (ก่อนหน้า 49.63) ต่ำกว่าจุดสูงสุด 52 สัปดาห์ 69.4%"
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "ASTS",
+   "name": "AST SpaceMobile",
+   "kind": "day_drop",
+   "value": -8.06,
+   "price": 27.94,
+   "drawdown_pct": -79.01,
+   "title_th": "ASTS ร่วง 8.1% ในวันเดียว",
+   "detail_th": "ปิดที่ 27.94 (ก่อนหน้า 30.39) ต่ำกว่าจุดสูงสุด 52 สัปดาห์ 79.0%"
+  },
+  {
+   "date": "2026-12-04",
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "kind": "day_drop",
+   "value": -7.82,
+   "price": 317.18,
+   "drawdown_pct": -34.14,
+   "title_th": "AVGO ร่วง 7.8% ในวันเดียว",
+   "detail_th": "ปิดที่ 317.18 (ก่อนหน้า 344.08) ต่ำกว่าจุดสูงสุด 52 สัปดาห์ 34.1%"
   }
  ]
 }
