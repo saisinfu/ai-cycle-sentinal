@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T01:06:21Z",
+ "updated_at": "2026-12-05T01:06:07Z",
  "readings": [
   {
    "confidence": {
@@ -2792,6 +2792,64 @@
      "key": "market2",
      "label": "Kiplinger: Dow Snaps Win Streak (3 ธ.ค.)",
      "url": "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-05",
+   "indicators": {
+    "capex_to_cloud_revenue_ratio": 1.58,
+    "chip_lead_time_weeks": 24,
+    "gpu_spot_price_usd_hr": 3.2,
+    "gpu_spot_price_change_1m_pct": 5.6,
+    "enterprise_ai_adoption_pct": 66.71,
+    "enterprise_ai_adoption_change_3m_pp": 1.82,
+    "power_grid_stress_level": 8.8
+   },
+   "confidence": {
+    "capex_vs_revenue": "medium",
+    "chip_lead_time": "low",
+    "gpu_spot_price": "low",
+    "enterprise_adoption": "low",
+    "power_grid": "medium",
+    "prices": "high"
+   },
+   "notes_th": {
+    "capex_vs_revenue": "ไม่มีข้อมูลใหม่ คงค่าเดิม · 1.58 เท่า ตามงบไตรมาส 3/2026 ของ Microsoft, Alphabet, Amazon ตัวเลขใหม่หลังงบไตรมาสถัดไป (ปลาย ม.ค. 2027)",
+    "chip_lead_time": "คงไว้ 24 สัปดาห์ (ความเชื่อมั่นต่ำ) · ไม่พบรายงานช่องทางจำหน่ายใหม่ · 4 ธ.ค. มีรายงานว่า Nvidia ยื่นงบไตรมาส (10-Q) ล่าช้า ยังไม่มีคำชี้แจงทางการ ไม่กระทบระยะรอชิปโดยตรง",
+    "gpu_spot_price": "ไม่มีข้อมูลใหม่ คงค่าเดิม · ราคาเช่า H100 (Ornn OCPI) $3.20/ชม. (ปิด 29 พ.ย.) +5.6% ใน 30 วัน · รอบนี้เปิดหน้าเว็บแหล่งข้อมูลไม่ได้ จึงคงค่าเดิม ความเชื่อมั่นต่ำ",
+    "enterprise_adoption": "ไม่มีข้อมูลใหม่ คงค่าเดิม · Ramp AI Index ธุรกิจใหญ่ ต.ค. 2026 = 66.7% เทียบ ก.ค. 64.9% = +1.8 จุดใน 3 เดือน · รอบนี้เปิดหน้า FRED ไม่ได้ ความเชื่อมั่นต่ำ (ตัวเลข พ.ย. น่าจะออกกลางเดือน)",
+    "power_grid": "คงไว้ 8.8/10 · ไม่พบความคืบหน้าใหม่ · PJM เลื่อนการจัดหากำลังผลิตสำรอง (backstop) ไปเริ่ม 1 มี.ค. 2027 ประกาศผล 10 พ.ค. หลัง FERC ตีกลับแผนเดิมเมื่อ 29 ก.ย. · ยังรอผลคำร้องเลื่อนประมูลกำลังผลิต PJM (9–15 ธ.ค.)",
+    "prices": "ราคาปิดล่าสุดในระบบ (Yahoo Finance, 3 ธ.ค.): KLAC $154.29 (+4.99% วันที่ 3/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -48.86%) · AVGO $344.08 (+1.09% วันที่ 3/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -28.55%) · ETN $356.01 (+1.11% วันที่ 3/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -22.60%) · คืนวันศุกร์ 4 ธ.ค. (ยังไม่อยู่ในระบบราคา): S&P 500 −1.47% ปิด 7,297 · Nasdaq −2.37% ปิด 24,187 · Dow −0.77% · VIX 21.67 (+17%) · หุ้นชิป/AI ร่วงหลังข่าวรายได้ OpenAI ต่ำกว่าเป้า Nvidia −7.8% Broadcom −7.8%"
+   },
+   "prices": {
+    "KLAC": 154.29,
+    "AVGO": 344.08,
+    "ETN": 356.01
+   },
+   "prices_as_of": "2026-12-03",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (ราคาปิด 3 ธ.ค.)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "market",
+     "label": "Kiplinger: Nasdaq Drops 586 Points (4 ธ.ค.)",
+     "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+    },
+    {
+     "key": "market2",
+     "label": "Reuters via MarketScreener: Wall St slides as Nvidia, OpenAI fuel fresh AI jitters",
+     "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624"
+    },
+    {
+     "key": "power_grid",
+     "label": "Utility Dive: PJM revised backstop procurement (3 พ.ย.)",
+     "url": "https://www.utilitydive.com/news/pjm-revised-data-center-backstop-procurement-ferc/873551/"
     }
    ],
    "created_by": "claude",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T14:10:00Z",
+ "updated_at": "2026-12-05T01:06:37Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -4973,6 +4973,70 @@
     {
      "label": "TokenPost: Short-term rate futures jump as jobs data cuts Fed hike bets",
      "url": "https://www.tokenpost.com/news/investing/68550"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-ai-selloff-friday-close",
+   "date": "2026-12-05",
+   "time_utc": "2026-12-05T01:06:37Z",
+   "run": "morning",
+   "level": "high",
+   "category": "market",
+   "title_th": "ศุกร์ 4 ธ.ค. หุ้นชิป AI ร่วงแรง Broadcom −7.8% Nasdaq −2.4% VIX 21.7",
+   "summary_th": "คืนวันศุกร์ 4 ธ.ค. ตลาดสหรัฐฯ ปิดลบหลังรายงาน WSJ ว่ารายได้ต่อปีของ OpenAI ณ สิ้น พ.ย. ราว 50,000 ล้านดอลลาร์ แทบไม่โตและต่ำกว่าเป้าภายในเกือบ 20%: S&P 500 −1.47% (7,297) Nasdaq −2.37% (24,187) Dow −0.77% ดัชนีความกลัว VIX ขึ้น 17% เป็น 21.67 · Nvidia −7.8% Broadcom −7.8% AMD −8.0% Oracle −9.4% ส่วน Nvidia ยังถูกกดดันจากรายงาน (ยังไม่ยืนยันทางการ) ว่ายื่นงบไตรมาส 10-Q ล่าช้า · ตัวเลข KLAC และ ETN ยังไม่มีในแหล่งที่เปิดได้ ระบบราคาจะอัปเดตรอบถัดไป",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวด AI/ชิป (KLAC, AVGO, ETN)",
+     "direction": "negative",
+     "strength": "high",
+     "reason_th": "นักลงทุนกังวลว่าถ้าผู้ใช้ AI รายใหญ่อย่าง OpenAI โตช้า การสั่งชิปและสร้างศูนย์ข้อมูลจะชะลอ Broadcom ผูกกับ OpenAI โดยตรงผ่านดีลชิปสั่งทำ"
+    },
+    {
+     "target": "AVGO",
+     "label_th": "Broadcom",
+     "direction": "negative",
+     "strength": "high",
+     "reason_th": "ลงราว 7.8% ในวันเดียว ทำให้ราคาต่ำกว่าจุดสูงสุด 52 สัปดาห์ราว 34% (ประมาณจากราคาปิด 3 ธ.ค.) ยังอยู่ในขั้นซื้อเพิ่มเดิมของแผนงบยืดหยุ่น"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "Nasdaq-100 ลงราว 2.6% เพราะหุ้นเทคและชิปมีน้ำหนักมาก ราคาอยู่ต่ำกว่าจุดสูงสุดเกิน 10% อยู่แล้ว จึงยังอยู่ในขั้นซื้อเพิ่มเดิม"
+    },
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ลง 1.5% น้อยกว่า Nasdaq เพราะหุ้นสุขภาพและสินค้าจำเป็นมีแรงซื้อ ยังห่างจุดสูงสุดไม่ถึง 10%"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "ทองโลกขึ้นราว 1.3% เป็น $3,820 ขณะที่ผลตอบแทนพันธบัตร 10 ปีลดลงเป็นราว 5.02% หลังตัวเลขจ้างงานอ่อน"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องขาย เป็นการลงทั้งอุตสาหกรรม ไม่ใช่ข่าวร้ายเฉพาะบริษัทที่เราถือ แผนงบยืดหยุ่นซื้อตามรอบปกติและใช้เงินสำรองซื้อเพิ่มตามระยะห่างจากจุดสูงสุด (บริษัทเดี่ยวไม่เกิน ×1.5 กองทุนไม่เกิน ×2.5)",
+   "watch_next_th": "ราคาเปิดวันจันทร์ 7 ธ.ค. · Nvidia ชี้แจงเรื่องงบ 10-Q · ประชุม Fed 9 ธ.ค. · งบ Broadcom กลาง ธ.ค. · CPI 10 ธ.ค.",
+   "caveat_th": "ตัวเลขรายได้ OpenAI มาจากรายงานอ้างแหล่งข่าว ถ้า OpenAI หรือ Broadcom ยืนยันคำสั่งซื้อปกติในงบกลาง ธ.ค. หุ้นอาจฟื้นเร็ว แต่ถ้ายืนยันว่าชะลอจริง แรงขายอาจต่อเนื่อง",
+   "sources": [
+    {
+     "label": "Kiplinger: Nasdaq Drops 586 Points as Tech Stocks Sink (4 ธ.ค.)",
+     "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+    },
+    {
+     "label": "Reuters via MarketScreener: Wall St slides as Nvidia, OpenAI fuel fresh AI jitters",
+     "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624"
+    },
+    {
+     "label": "Yahoo Finance live: Stock market today Dec 4",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
     }
    ]
   }
