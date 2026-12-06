@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T01:06:07Z",
+ "updated_at": "2026-12-06T01:05:11Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1324,6 +1324,47 @@
     {
      "key": "prices",
      "label": "Yahoo Finance (ราคาปิด 3 ธ.ค.)",
+     "url": "https://finance.yahoo.com/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-06",
+   "indicators": {
+    "lly_revenue_growth_yoy_pct": 39.0,
+    "unh_medical_care_ratio_pct": 88.4,
+    "isrg_procedure_growth_yoy_pct": 14.0,
+    "hc_policy_risk": 7.5,
+    "healthcare_jobs_growth_yoy_pct": 2.21
+   },
+   "confidence": {
+    "glp1_demand": "low",
+    "insurer_cost": "low",
+    "surgery_volume": "low",
+    "policy_risk": "low",
+    "hc_jobs": "low",
+    "prices": "high"
+   },
+   "notes_th": {
+    "glp1_demand": "วันอาทิตย์ 6 ธ.ค. เปิดหน้าแหล่งข้อมูลไม่ได้ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · Eli Lilly รายได้ไตรมาส 3/2026 +39% เทียบปีก่อน (ประกาศ 29 ต.ค.)",
+    "insurer_cost": "วันอาทิตย์ 6 ธ.ค. เปิดหน้าแหล่งข้อมูลไม่ได้ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · UnitedHealth สัดส่วนค่ารักษาไตรมาส 3/2026 = 88.4%",
+    "surgery_volume": "วันอาทิตย์ 6 ธ.ค. เปิดหน้าแหล่งข้อมูลไม่ได้ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · Intuitive Surgical ผ่าตัด da Vinci ไตรมาส 3/2026 โตราว 14%",
+    "policy_risk": "วันอาทิตย์ 6 ธ.ค. เปิดหน้าแหล่งข้อมูลไม่ได้ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · คงไว้ 7.5/10 (ความเชื่อมั่นต่ำ) ไม่พบนโยบายใหม่ ยังค้าง: ข้อเสนอ CMS ปรับดาว Medicare Advantage คดี UnitedHealth ฟ้อง CMS ราคายาเจรจารอบ 3 และเส้นตายงบรัฐบาล 11 ธ.ค.",
+    "hc_jobs": "วันอาทิตย์ 6 ธ.ค. เปิดหน้าแหล่งข้อมูลไม่ได้ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · การจ้างงานสาธารณสุข ต.ค. 2026 +2.21% เทียบปีก่อน",
+    "prices": "ราคาปิดล่าสุดในระบบ (Yahoo Finance, ศุกร์ 4 ธ.ค.): LLY $1,424.07 (+2.38% วันที่ 4/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -1.35%) · ISRG $421.63 (+0.63% วันที่ 4/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -28.88%) · UNH $362.16 (-0.22% วันที่ 4/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -17.00%)"
+   },
+   "prices": {
+    "LLY": 1424.07,
+    "ISRG": 421.63,
+    "UNH": 362.16
+   },
+   "prices_as_of": "2026-12-04",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (ราคาปิด 4 ธ.ค.)",
      "url": "https://finance.yahoo.com/"
     }
    ],
