@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T13:53:51Z",
+ "updated_at": "2026-12-06T13:54:25Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -5083,6 +5083,109 @@
     {
      "label": "Yahoo Finance live: Stock market today Dec 4",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06-irgc-five-tankers-fire-hormuz",
+   "date": "2026-12-06",
+   "time_utc": "2026-12-06T00:01:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "war",
+   "title_th": "อิหร่านอ้างเรือน้ำมัน 5 ลำไฟไหม้ในฮอร์มุซ UKMTO ยืนยันเหตุใกล้ฟูไจราห์",
+   "summary_th": "เสาร์ 5 ธ.ค. กองทัพเรือ IRGC แถลงผ่านทีวีรัฐว่าเรือน้ำมัน 5 ลำที่ปิดระบบระบุตำแหน่งและลอบขนถ่ายน้ำมันกลางทะเลทางตะวันออกของช่องแคบฮอร์มุซ ถูกระเบิดและไฟไหม้ (Al Jazeera รายงานตัวเลข 6 ลำ) ขณะที่ UKMTO ยืนยันแยกกันว่ามีเรือถูก 'วัตถุไม่ทราบชนิด' ยิงในอ่าวโอมานราว 18 ไมล์ทะเลทางตะวันออกของฟูไจราห์ ไฟดับแล้ว ลูกเรือปลอดภัย และเมื่อศุกร์ 4 ธ.ค. ก็มีเรือน้ำมันถูกโจมตีอีกอย่างน้อย 2 ลำ จำนวนเรือ 5 ลำตามที่อิหร่านอ้างยังไม่ได้รับการยืนยันจากแหล่งอิสระ ตลาดน้ำมันปิดช่วงสุดสัปดาห์ (WTI ปิดศุกร์ราว $83)",
+   "impacts": [
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ถ้าน้ำมันเด้งแรงตอนตลาดเปิด จะเพิ่มแรงกดดันเงินเฟ้อก่อนประชุม Fed 9 ธ.ค. แต่การโจมตีเรือเกิดต่อเนื่องมาหลายสัปดาห์ ตลาดจึงมักตอบสนองไม่มาก"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ความตึงเครียดอาจหนุนทองบ้าง แต่ถ้าน้ำมันแพงทำให้ตลาดคาดดอกเบี้ยสูงขึ้น ก็กดดันทองได้"
+    },
+    {
+     "target": "space",
+     "label_th": "หมวดอวกาศ/กลาโหม",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "สงครามที่ยืดเยื้อหนุนความต้องการอาวุธ เช่น LMT แต่เป็นหมวดดูอย่างเดียว"
+    }
+   ],
+   "what_to_do_th": "แผนไม่เปลี่ยน ไม่ต้องขายเพราะข่าวสงคราม ถ้าตลาดลงระบบจะซื้อเพิ่มจากเงินสำรองตามกฎ ส่วนหมวดกลาโหมเป็นหมวดดูอย่างเดียว ไม่ต้องทำอะไร",
+   "watch_next_th": "ราคาน้ำมันตอนตลาดเปิดคืน 6 ธ.ค. (เวลาสหรัฐฯ) · ประชุม Fed 9 ธ.ค.",
+   "caveat_th": "ตัวเลข 5 ลำมาจากอิหร่านฝ่ายเดียว ถ้าความเสียหายจริงน้อยกว่าที่อ้าง ตลาดน้ำมันอาจแทบไม่ขยับเหมือนเหตุการณ์ 24 พ.ย.",
+   "sources": [
+    {
+     "label": "Middle East Eye (AFP) – IRGC says five tankers catch fire in Hormuz",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz"
+    },
+    {
+     "label": "Al Jazeera – Iran war live, 6 Dec 2026",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06-week-ahead-fed-avgo-cpi",
+   "date": "2026-12-06",
+   "time_utc": "2026-12-06T11:08:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "fed",
+   "title_th": "สัปดาห์นี้: Fed คาดขึ้นดอกเบี้ย 9 ธ.ค. · งบ Broadcom · CPI 10 ธ.ค.",
+   "summary_th": "สัปดาห์ 7–11 ธ.ค. มีเหตุการณ์สำคัญติดกัน: พ. 9 ธ.ค. Fed ประกาศผลประชุม (ตี 2 วันพฤหัสเวลาไทย) ตลาดให้โอกาสขึ้นดอกเบี้ย 0.25% ราว 95% · คืนเดียวกัน Broadcom (AVGO หุ้นที่เราถือ) ประกาศงบหลังตลาดปิด หลังหุ้นร่วง 7.8% เมื่อศุกร์ และ Nvidia ตั้งใจยื่นงบ 10-Q ที่ล่าช้าภายใน 9 ธ.ค. · พฤ. 10 ธ.ค. ตัวเลขเงินเฟ้อ CPI เดือน พ.ย. (คาดเงินเฟ้อพื้นฐาน +0.2% ต่อเดือน) และงบ Costco · นอกจากนี้ตั้งแต่คืนอาทิตย์ 6 ธ.ค. (21:00 เวลานิวยอร์ก) หุ้นสหรัฐฯ เริ่มซื้อขายได้ 23 ชั่วโมงต่อวัน 5 วันต่อสัปดาห์ ราคาจึงอาจขยับในช่วงกลางวันของไทยด้วย",
+   "impacts": [
+    {
+     "target": "AVGO",
+     "label_th": "Broadcom",
+     "direction": "mixed",
+     "strength": "medium",
+     "reason_th": "งบและคาดการณ์รายได้ชิป AI จะชี้ว่าความกังวลเรื่อง OpenAI กระทบยอดสั่งซื้อจริงหรือไม่ หุ้นอาจขยับแรงได้ทั้งสองทาง"
+    },
+    {
+     "target": "ai",
+     "label_th": "หมวด AI/ชิป (KLAC, AVGO, ETN)",
+     "direction": "mixed",
+     "strength": "medium",
+     "reason_th": "งบ Broadcom และงบ 10-Q ของ Nvidia เป็นตัวกำหนดอารมณ์ตลาดชิปทั้งกลุ่มสัปดาห์นี้"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "mixed",
+     "strength": "medium",
+     "reason_th": "การขึ้นดอกเบี้ยถูกคาดไว้แล้ว แต่ถ้า Fed ส่งสัญญาณขึ้นต่อในปีหน้าหรือ CPI สูงกว่าคาด หุ้นเติบโตจะถูกกดดัน"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ดอกเบี้ยที่สูงขึ้นมักกดดันทอง แต่ถ้า Fed ส่งสัญญาณหยุดขึ้น ทองอาจได้ประโยชน์"
+    }
+   ],
+   "what_to_do_th": "แผนไม่เปลี่ยน ไม่ต้องจับจังหวะก่อนประกาศ ถ้าราคาลงหลังงบหรือหลัง Fed ระบบจะซื้อเพิ่มจากเงินสำรองตามกฎ (บริษัทเดียวไม่เกิน ×1.5) ส่วน Costco อยู่ในหมวดดูอย่างเดียว ไม่ต้องทำอะไร",
+   "watch_next_th": "9 ธ.ค. Fed + งบ Broadcom + Nvidia 10-Q · 10 ธ.ค. CPI + งบ Costco · 11 ธ.ค. เส้นตายงบรัฐบาลสหรัฐฯ",
+   "caveat_th": "ถ้า Broadcom รายงานยอดสั่งซื้อชิป AI ลดลงชัดเจน นั่นจะเป็นเรื่องเฉพาะบริษัทที่ควรทบทวนเหตุผลการถือ ไม่ใช่แค่ความผันผวนของตลาด",
+   "sources": [
+    {
+     "label": "Yahoo Finance – What to watch this week (6 Dec 2026)",
+     "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
+    },
+    {
+     "label": "Massive – US equities move to 23/5 trading on Dec 6, 2026",
+     "url": "https://massive.com/blog/us-equities-move-to-23-5-trading"
+    },
+    {
+     "label": "FinanceFeeds – Futures reopen into Fed hike week",
+     "url": "https://financefeeds.com/dow-jones-50760-sunday-futures-reopen-into-fed-hike-week-bull-51257-bear-50183/"
     }
    ]
   }
