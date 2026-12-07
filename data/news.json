@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T13:54:25Z",
+ "updated_at": "2026-12-07T14:10:00Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -5186,6 +5186,45 @@
     {
      "label": "FinanceFeeds – Futures reopen into Fed hike week",
      "url": "https://financefeeds.com/dow-jones-50760-sunday-futures-reopen-into-fed-hike-week-bull-51257-bear-50183/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-premarket-nasdaq-fed-week",
+   "date": "2026-12-07",
+   "time_utc": "2026-12-07T11:13:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "market",
+   "title_th": "จันทร์ 7 ธ.ค. ก่อนเปิดตลาด: ฟิวเจอร์ส Nasdaq −0.4~0.5% หุ้นชิปยังอ่อน",
+   "summary_th": "ช่วงก่อนเปิดตลาดวันจันทร์ 7 ธ.ค. ฟิวเจอร์ส Nasdaq-100 ลดลงราว 0.4–0.5% ขณะที่ S&P 500 ทรงตัวและ Dow บวกราว 0.2% หลังศุกร์ที่แล้ว Nasdaq ปิด −2.4% จากแรงขายหุ้นชิป AI · น้ำมันดิบ Brent ขึ้นราว 1% ที่ประมาณ 92.7 ดอลลาร์ หลังมีเรือน้ำมันถูกโจมตีใกล้ฟูไจราห์ ส่วน CME FedWatch ชี้ว่าตลาดคาดเกือบเต็มที่ว่า Fed จะขึ้นดอกเบี้ย 0.25% เป็น 4.00–4.25% ในวันพุธ 9 ธ.ค.",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "ชิป / AI",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "แรงขายหุ้นชิปจากความกังวลเรื่อง Nvidia และรายได้ AI ยังต่อเนื่องเล็กน้อย ก่อนงบ Broadcom กลางสัปดาห์"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ฟิวเจอร์สลดลงเล็กน้อยต่อจากวันศุกร์ และดอกเบี้ยที่คาดว่าจะขึ้นกดดันหุ้นเติบโต"
+    }
+   ],
+   "what_to_do_th": "ยังไม่เปลี่ยนแผน ซื้อตามปกติ ถ้าหุ้นชิปหรือ Nasdaq ลงต่อ แผนจะดึงเงินสำรองมาซื้อเพิ่มเองตามระยะห่างจากจุดสูงสุด (หุ้นรายตัวไม่เกิน ×1.5 กองทุนไม่เกิน ×2.5)",
+   "watch_next_th": "ผลประชุม Fed พุธ 9 ธ.ค. (ไทยเช้า 10 ธ.ค.) · งบ Broadcom ในสัปดาห์นี้ · CPI สหรัฐฯ 10 ธ.ค.",
+   "caveat_th": "ตัวเลขฟิวเจอร์สก่อนเปิดตลาดเปลี่ยนได้มากระหว่างวัน และถ้า Fed ส่งสัญญาณไม่ขึ้นต่อในปีหน้า หุ้นเทคอาจฟื้นได้เร็ว",
+   "sources": [
+    {
+     "label": "Yahoo Finance (live, 7 ธ.ค.)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
+    },
+    {
+     "label": "TipRanks (7 ธ.ค.)",
+     "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
     }
    ]
   }
