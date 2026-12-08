@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T01:05:20Z",
+ "updated_at": "2026-12-08T01:06:03Z",
  "readings": [
   {
    "date": "2026-11-20",
@@ -1083,6 +1083,66 @@
      "key": "prices",
      "label": "Yahoo Finance (ราคาปิด 4 ธ.ค.)",
      "url": "https://finance.yahoo.com/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-08",
+   "indicators": {
+    "real_yield_10y_pct": 2.95,
+    "usd_index_change_3m_pct": 5.8,
+    "central_bank_gold_tonnes_q": 321.2,
+    "gold_etf_flows_tonnes_1m": 19,
+    "breakeven_inflation_10y_pct": 2.11,
+    "gold_usd_oz": 3820.1,
+    "usd_thb": 33.81,
+    "thai_gold_bar_sell_thb": 60950
+   },
+   "confidence": {
+    "real_yield": "medium",
+    "dollar": "high",
+    "central_banks": "low",
+    "etf_flows": "low",
+    "inflation_expect": "medium",
+    "prices": "high",
+    "gold_thai": "medium"
+   },
+   "notes_th": {
+    "real_yield": "ดอกเบี้ยแท้จริง 10 ปีสหรัฐฯ 2.95% (FRED 3 ธ.ค.) จากเดิม 2.78% (30 พ.ย.) สูงขึ้นและยังเกินเกณฑ์ 2.5% กดดันราคาทอง",
+    "dollar": "ดัชนีดอลลาร์ (DXY) 104.90 (4 ธ.ค.) เทียบ 3 เดือนก่อน 99.16 = +5.8% เท่าเดิม ดอลลาร์ยังแข็ง กดดันทอง",
+    "central_banks": "อังคาร 8 ธ.ค. ยังไม่พบตัวเลขใหม่ (รอบนี้เปิดแหล่งข้อมูลหลักไม่ได้) จึงคงค่าเดิม ความเชื่อมั่นต่ำ · ธนาคารกลางทั่วโลกซื้อทองสุทธิไตรมาส 3/2026 = 321.2 ตัน (WGC)",
+    "etf_flows": "อังคาร 8 ธ.ค. ยังไม่พบตัวเลขใหม่ (รอบนี้เปิดแหล่งข้อมูลหลักไม่ได้) จึงคงค่าเดิม ความเชื่อมั่นต่ำ · กองทุนทองทั่วโลก ต.ค. 2026 ถือทองเพิ่ม 19 ตัน ตัวเลข พ.ย. ยังไม่ออก",
+    "inflation_expect": "เงินเฟ้อคาดการณ์ 10 ปีสหรัฐฯ 2.11% (FRED 4 ธ.ค.) จากเดิม 2.15%",
+    "gold_thai": "ทองโลก (GC=F) $3,820.1/ออนซ์ (ปิดศุกร์ 4 ธ.ค. Yahoo ยังไม่มีราคาใหม่ในระบบ; ข่าวรายงานวันจันทร์ 7 ธ.ค. ราว $3,800) · เงินบาท 33.81 บาท/ดอลลาร์ · ทองแท่งไทยขายออก 60,950 บาท (สมาคมค้าทองคำ 5 ธ.ค. ผ่าน PPTV) จากเดิม 58,450 (2 ธ.ค.) +2,500 บาท สะท้อนทองโลกที่ฟื้นช่วงต้นเดือน แม้บาทแข็งค่าขึ้นจะลดกำไรในรูปเงินบาทลงบ้าง · ยังไม่ได้ราคา 7–8 ธ.ค.",
+    "prices": "ราคาปิดล่าสุดในระบบยังเป็นของศุกร์ 4 ธ.ค. (ระบบดึงราคาอัตโนมัติยังไม่อัปเดตราคาวันจันทร์ 7 ธ.ค.) (Yahoo Finance): GLD $346.91 (+1.19% วันที่ 4/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -30.04%) · GDX $82.86 (+2.21% วันที่ 4/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -28.47%)"
+   },
+   "prices": {
+    "GLD": 346.91,
+    "GDX": 82.86
+   },
+   "prices_as_of": "2026-12-04",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (ราคาปิด 4 ธ.ค.)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "real_yield",
+     "label": "FRED DFII10",
+     "url": "https://fred.stlouisfed.org/data/DFII10"
+    },
+    {
+     "key": "inflation_expect",
+     "label": "FRED T10YIE",
+     "url": "https://fred.stlouisfed.org/data/T10YIE"
+    },
+    {
+     "key": "gold_thai",
+     "label": "PPTV: ราคาทอง 5 ธ.ค. 2569 (สมาคมค้าทองคำ)",
+     "url": "https://www.pptvhd36.com/news/Wealth/288284"
     }
    ],
    "created_by": "claude",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T14:10:00Z",
+ "updated_at": "2026-12-08T01:06:34Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -5225,6 +5225,94 @@
     {
      "label": "TipRanks (7 ธ.ค.)",
      "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-lilly-retatrutide-trial",
+   "date": "2026-12-08",
+   "time_utc": "2026-12-07T12:49:00Z",
+   "run": "morning",
+   "level": "low",
+   "category": "sector",
+   "title_th": "Eli Lilly หุ้นขึ้น หลังประกาศผลทดลองยาลดน้ำหนัก retatrutide",
+   "summary_th": "วันจันทร์ 7 ธ.ค. Reuters รายงานว่าหุ้น Eli Lilly ปรับขึ้นหลังบริษัทประกาศผลการทดลองยา retatrutide (ยาลดน้ำหนักรุ่นถัดไป) ขณะที่ตลาดโดยรวมลดลง · รายละเอียดตัวเลขผลทดลองยังไม่ได้ตรวจจากแหล่งข่าวรอบนี้",
+   "impacts": [
+    {
+     "target": "LLY",
+     "label_th": "Eli Lilly",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "ผลทดลองที่ดีช่วยต่ออายุการเติบโตของกลุ่มยา GLP-1 ซึ่งเป็นรายได้หลักของ Lilly"
+    },
+    {
+     "target": "health",
+     "label_th": "หมวดสุขภาพ",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "Lilly เป็นหุ้นน้ำหนักมากในหมวดนี้"
+    }
+   ],
+   "what_to_do_th": "หมวดนี้ดูอย่างเดียว ไม่ต้องทำอะไร",
+   "watch_next_th": "รายละเอียดผลทดลองฉบับเต็ม และราคา LLY ซึ่งอยู่ใกล้จุดสูงสุด 52 สัปดาห์",
+   "caveat_th": "ยังเป็นผลทดลองที่ต้องรออนุมัติ และราคาหุ้นที่สูงอยู่แล้วอาจสะท้อนข่าวดีไปมาก",
+   "sources": [
+    {
+     "label": "Yahoo Finance (Reuters): Nasdaq, S&P 500 futures fall on AI concerns before Fed meet (7 ธ.ค.)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-ai-selloff-monday-close",
+   "date": "2026-12-08",
+   "time_utc": "2026-12-07T21:42:00Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "market",
+   "title_th": "จันทร์ 7 ธ.ค. หุ้นเทคลงต่อ Nasdaq −1.5% Nvidia −5.7% VIX 23",
+   "summary_th": "ตลาดสหรัฐฯ ปิดวันจันทร์ 7 ธ.ค. S&P 500 −1.02% (7,222.54) Nasdaq −1.49% (23,826.04) Dow −0.67% จากความกังวลเรื่อง AI ต่อเนื่อง Nvidia −5.7% หลังยื่นงบ 10-Q ไม่ทันและพบจุดอ่อนการควบคุมภายใน ส่วน Broadcom ลงราว 2–3% และ Tesla −10% หลังยกเลิกเจรจาควบรวม SpaceX · ดัชนีความกลัว VIX ขึ้นเป็นราว 23.3 ยังต่ำกว่าระดับตื่นตระหนก (30)",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "ความกังวลเรื่องธรรมาภิบาลของ Nvidia และรายได้ AI ที่อาจต่ำกว่าคาด ทำให้นักลงทุนขายหุ้นชิปทั้งกลุ่ม"
+    },
+    {
+     "target": "AVGO",
+     "label_th": "Broadcom",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "ลงตามกลุ่มชิปก่อนประกาศงบคืนพุธ 9 ธ.ค. ราคาจึงอาจแกว่งแรงทั้งขึ้นและลงหลังงบออก"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "Nasdaq มีน้ำหนักหุ้นเทคและชิปสูง จึงลงมากกว่าตลาดโดยรวม"
+    },
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ลงราว 1% ตามหุ้นเทคขนาดใหญ่ ส่วนหุ้นกลุ่มอื่นลงน้อยกว่า"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องขาย เป็นการย่อตัวทั้งกลุ่มไม่ใช่ข่าวร้ายเฉพาะหุ้นที่เราถือ แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเมื่อราคาต่ำกว่าจุดสูงสุดมาก ตามเพดานที่กำหนด",
+   "watch_next_th": "พุธ 9 ธ.ค. ผลประชุม Fed และงบ Broadcom (ผลออกเช้าพฤหัส 10 ธ.ค. เวลาไทย) · พฤหัส 10 ธ.ค. CPI พ.ย. และ Huang ให้การต่อกรรมาธิการข่าวกรองสภาฯ",
+   "caveat_th": "ถ้างบ Broadcom และแนวทาง Fed ออกมาดีกว่าคาด หุ้นชิปอาจฟื้นเร็ว การลงวันเดียวจึงยังไม่ได้บอกทิศทางระยะยาว",
+   "sources": [
+    {
+     "label": "Yahoo Finance (AFP): AI worries pull down stocks again ahead of Fed meeting (7 ธ.ค.)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-traders-struggle-recover-031250372.html"
+    },
+    {
+     "label": "Yahoo Finance (Reuters): Nasdaq, S&P 500 futures fall on AI concerns before Fed meet (7 ธ.ค.)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html"
     }
    ]
   }
