@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T01:06:34Z",
+ "updated_at": "2026-12-08T13:55:00Z",
  "items": [
   {
    "id": "2026-10-28-morning",
@@ -891,6 +891,18 @@
    "news_ids": [
     "2026-12-08-ai-selloff-monday-close",
     "2026-12-08-lilly-retatrutide-trial"
+   ]
+  },
+  {
+   "id": "2026-12-08-evening",
+   "date": "2026-12-08",
+   "run": "evening",
+   "time_utc": "2026-12-08T13:55:00Z",
+   "headline_th": "ช่วงค่ำไม่มีข่าวที่ต้องทำอะไร",
+   "level": "medium",
+   "text_th": "ช่วงค่ำไม่มีข่าวที่ต้องทำอะไร\nดูรายละเอียดในแอป AI Sentinel · ข้อมูลตามกฎ ไม่ใช่คำแนะนำการลงทุน",
+   "news_ids": [
+    "2026-12-08-premarket-chip-rebound-fed"
    ]
   }
  ]
