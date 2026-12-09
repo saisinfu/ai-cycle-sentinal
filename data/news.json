@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T01:06:36Z",
+ "updated_at": "2026-12-09T13:53:53Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -5467,6 +5467,56 @@
     {
      "label": "Motley Fool: What to Watch When Broadcom Reports on Dec. 9",
      "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-premarket-chips-slide-fed-day",
+   "date": "2026-12-09",
+   "time_utc": "2026-12-09T13:53:53Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "market",
+   "title_th": "9 ธ.ค. ก่อนเปิดตลาด: ฟิวเจอร์ส Nasdaq −0.8~1.1% หุ้นชิปอ่อน รอผล Fed",
+   "summary_th": "เช้าวันพุธ 9 ธ.ค. (เวลาสหรัฐฯ) ฟิวเจอร์ส Nasdaq-100 ลดลง 0.8–1.1% และ S&P 500 ลดลง 0.4–0.6% กองทุนหุ้นชิป SOXX ลดลงเกือบ 2% Nvidia ลงต่อเป็นวันที่ 6 ระหว่างรอยื่นงบ 10-Q ที่ล่าช้า ซึ่งรายงานว่าจะยื่นวันนี้ · ตลาดยังให้โอกาส Fed ขึ้นดอกเบี้ย 0.25% ราว 95% (CME FedWatch) แม้ทรัมป์กดดันให้ลดดอกเบี้ย · ผลตอบแทนพันธบัตร 10 ปีลดลงราว 0.05% มาอยู่แถว 5.0% น้ำมัน WTI ราว $82",
+   "impacts": [
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "แรงขายหุ้นเทคและชิปก่อนผล Fed ทำให้ QQQ อาจเปิดลบ แต่ขนาดยังไม่ถึงขั้นงบยืดหยุ่นใหม่"
+    },
+    {
+     "target": "ai",
+     "label_th": "ชิป / AI",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "หุ้นชิปถูกขายต่อเนื่องจากความกังวลเรื่อง Nvidia และรายได้ AI · Broadcom (AVGO) ราคาก่อนเปิดลดลงเล็กน้อย ก่อนประกาศงบหลังตลาดปิดคืนนี้"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ทองแทบไม่ขยับ (ราว +0.1%) ระหว่างรอว่า Fed จะส่งสัญญาณขึ้นดอกเบี้ยต่อแค่ไหน"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไรเพิ่ม แผนยังซื้อตามปกติ ถ้าหุ้นชิปหรือ Nasdaq ย่อลงต่อ งบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มตามเพดานที่กำหนด (หุ้นรายตัวไม่เกิน ×1.5)",
+   "watch_next_th": "ราว 02:00 น. เช้าพฤหัส 10 ธ.ค. (ไทย) ผล Fed + แถลงของ Warsh · หลังตลาดปิด งบ Broadcom · พฤหัส 10 ธ.ค. CPI พ.ย.",
+   "caveat_th": "ตัวเลขฟิวเจอร์สเป็นภาพก่อนเปิดตลาด ถ้า Fed หรืองบ Broadcom ออกมาดีกว่าคาด หุ้นชิปอาจกลับตัวขึ้นได้เร็ว",
+   "sources": [
+    {
+     "label": "Yahoo Finance live: Stock market today, Wednesday Dec 9",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+    },
+    {
+     "label": "TipRanks: Stock Market Today, Dec. 9: Futures Waver Ahead of Fed's Interest Rate Decision",
+     "url": "https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision"
+    },
+    {
+     "label": "FinancialJuice: Stocks Fall & Treasuries Gain Ahead of Fed – Europe Market Wrap",
+     "url": "https://features.financialjuice.com/2026/12/09/stocks-fall-treasuries-gain-ahead-of-fed-europe-market-wrap/"
     }
    ]
   }
