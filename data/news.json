@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T13:55:00Z",
+ "updated_at": "2026-12-09T01:06:36Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -5087,52 +5087,6 @@
    ]
   },
   {
-   "id": "2026-12-06-irgc-five-tankers-fire-hormuz",
-   "date": "2026-12-06",
-   "time_utc": "2026-12-06T00:01:00Z",
-   "run": "evening",
-   "level": "medium",
-   "category": "war",
-   "title_th": "อิหร่านอ้างเรือน้ำมัน 5 ลำไฟไหม้ในฮอร์มุซ UKMTO ยืนยันเหตุใกล้ฟูไจราห์",
-   "summary_th": "เสาร์ 5 ธ.ค. กองทัพเรือ IRGC แถลงผ่านทีวีรัฐว่าเรือน้ำมัน 5 ลำที่ปิดระบบระบุตำแหน่งและลอบขนถ่ายน้ำมันกลางทะเลทางตะวันออกของช่องแคบฮอร์มุซ ถูกระเบิดและไฟไหม้ (Al Jazeera รายงานตัวเลข 6 ลำ) ขณะที่ UKMTO ยืนยันแยกกันว่ามีเรือถูก 'วัตถุไม่ทราบชนิด' ยิงในอ่าวโอมานราว 18 ไมล์ทะเลทางตะวันออกของฟูไจราห์ ไฟดับแล้ว ลูกเรือปลอดภัย และเมื่อศุกร์ 4 ธ.ค. ก็มีเรือน้ำมันถูกโจมตีอีกอย่างน้อย 2 ลำ จำนวนเรือ 5 ลำตามที่อิหร่านอ้างยังไม่ได้รับการยืนยันจากแหล่งอิสระ ตลาดน้ำมันปิดช่วงสุดสัปดาห์ (WTI ปิดศุกร์ราว $83)",
-   "impacts": [
-    {
-     "target": "main:sp500",
-     "label_th": "กองทุน S&P 500",
-     "direction": "negative",
-     "strength": "low",
-     "reason_th": "ถ้าน้ำมันเด้งแรงตอนตลาดเปิด จะเพิ่มแรงกดดันเงินเฟ้อก่อนประชุม Fed 9 ธ.ค. แต่การโจมตีเรือเกิดต่อเนื่องมาหลายสัปดาห์ ตลาดจึงมักตอบสนองไม่มาก"
-    },
-    {
-     "target": "main:gold",
-     "label_th": "ทองคำ",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "ความตึงเครียดอาจหนุนทองบ้าง แต่ถ้าน้ำมันแพงทำให้ตลาดคาดดอกเบี้ยสูงขึ้น ก็กดดันทองได้"
-    },
-    {
-     "target": "space",
-     "label_th": "หมวดอวกาศ/กลาโหม",
-     "direction": "positive",
-     "strength": "low",
-     "reason_th": "สงครามที่ยืดเยื้อหนุนความต้องการอาวุธ เช่น LMT แต่เป็นหมวดดูอย่างเดียว"
-    }
-   ],
-   "what_to_do_th": "แผนไม่เปลี่ยน ไม่ต้องขายเพราะข่าวสงคราม ถ้าตลาดลงระบบจะซื้อเพิ่มจากเงินสำรองตามกฎ ส่วนหมวดกลาโหมเป็นหมวดดูอย่างเดียว ไม่ต้องทำอะไร",
-   "watch_next_th": "ราคาน้ำมันตอนตลาดเปิดคืน 6 ธ.ค. (เวลาสหรัฐฯ) · ประชุม Fed 9 ธ.ค.",
-   "caveat_th": "ตัวเลข 5 ลำมาจากอิหร่านฝ่ายเดียว ถ้าความเสียหายจริงน้อยกว่าที่อ้าง ตลาดน้ำมันอาจแทบไม่ขยับเหมือนเหตุการณ์ 24 พ.ย.",
-   "sources": [
-    {
-     "label": "Middle East Eye (AFP) – IRGC says five tankers catch fire in Hormuz",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz"
-    },
-    {
-     "label": "Al Jazeera – Iran war live, 6 Dec 2026",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
-    }
-   ]
-  },
-  {
    "id": "2026-12-06-week-ahead-fed-avgo-cpi",
    "date": "2026-12-06",
    "time_utc": "2026-12-06T11:08:00Z",
@@ -5352,6 +5306,167 @@
     {
      "label": "TipRanks: Stock Market Today, Dec. 8",
      "url": "https://www.tipranks.com/news/stock-market-today-dec-8-markets-focus-on-feds-interest-rate-decision"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-tech-rebound-tuesday-close",
+   "date": "2026-12-09",
+   "time_utc": "2026-12-08T21:30:00Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "market",
+   "title_th": "อังคาร 8 ธ.ค. หุ้นเทคเด้ง Nasdaq +0.84% แต่หุ้นชิปยังอ่อน Nvidia −0.8%",
+   "summary_th": "ตลาดสหรัฐฯ ปิดวันอังคาร 8 ธ.ค. S&P 500 +0.48% (7,257.08) Nasdaq +0.84% (24,026.11) Dow +0.63% นำโดยหุ้นซอฟต์แวร์ (Microsoft ราว +4%) ขณะที่ดัชนีหุ้นชิป SOX −0.7% และ Nvidia −0.8% ลงเป็นวันที่ 5 ติด (รวม 4 วันก่อนหน้าลงกว่า 16%) · ในกลุ่มที่เราถือ KLAC −0.3% AVGO +0.6% ETN +0.3% (Yahoo) · ดัชนีความกลัว VIX ลดลงเหลือราว 21.8 ผลตอบแทนพันธบัตร 10 ปีทรงตัว 5.00%",
+   "impacts": [
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "ฟื้นบางส่วนหลังลง 1.5% วันจันทร์ จากแรงซื้อหุ้นซอฟต์แวร์ แต่หุ้นชิปที่มีน้ำหนักมากยังไม่ฟื้น"
+    },
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "หุ้นชิปยังถูกกดดันจากข่าว Nvidia (งบ 10-Q ล่าช้า และคดีลักลอบส่งเซิร์ฟเวอร์ไปจีน) ขณะที่ AVGO และ ETN ทรงตัว รองบ Broadcom คืนพุธ"
+    },
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "บวกเล็กน้อยก่อนผลประชุม Fed ยังห่างจุดสูงสุดราว 7%"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไรเพิ่ม หุ้นชิปที่ถือยังอยู่ในขั้นที่แผนงบยืดหยุ่นซื้อเพิ่มจากเงินสำรองตามเพดานอยู่แล้ว",
+   "watch_next_th": "พุธ 9 ธ.ค. ผล Fed และงบ Broadcom (เช้าพฤหัส 10 ธ.ค. เวลาไทย) · พฤหัส 10 ธ.ค. CPI พ.ย.",
+   "caveat_th": "การเด้งวันเดียวก่อนผล Fed อาจเป็นแค่การปิดสถานะชั่วคราว ถ้า Fed ส่งสัญญาณขึ้นดอกเบี้ยต่อเนื่อง หุ้นเทคอาจกลับมาลงได้",
+   "sources": [
+    {
+     "label": "Reuters ผ่าน Investing.com: Wall Street indexes advance as tech rebounds, investors await Fed decision (8 ธ.ค.)",
+     "url": "https://au.investing.com/news/economy-news/wall-street-indexes-gain-as-tech-rebounds-investors-await-fed-decision-4821586"
+    },
+    {
+     "label": "Yahoo Finance live: Stock market today, Tuesday Dec 8",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06-irgc-five-tankers-fire-hormuz",
+   "date": "2026-12-09",
+   "time_utc": "2026-12-09T01:06:36Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "war",
+   "title_th": "ฮอร์มุซยังตึง: อิหร่านอ้างเรือน้ำมัน 3 ลำโดนทุ่นระเบิด น้ำมันยังไม่พุ่ง",
+   "summary_th": "อัปเดต 9 ธ.ค.: Yahoo Finance รายงานว่า IRGC อ้างว่าเรือน้ำมัน 3 ลำระเบิดหลังชนทุ่นระเบิดในช่องแคบฮอร์มุซเมื่อจันทร์ 7 ธ.ค. ข้อมูลนี้ยังไม่ได้รับการยืนยันจากแหล่งอิสระ ต่อจากเหตุ 5 ธ.ค. ที่อิหร่านอ้างว่าเรือ 5 ลำไฟไหม้ (UKMTO ยืนยันเหตุใกล้ฟูไจราห์) แต่ราคาน้ำมันไม่พุ่ง: WTI ปิด 8 ธ.ค. ราว $82.2 (Yahoo) โดย Reuters ระบุว่าน้ำมันอ่อนลงเพราะอุปทานเพิ่มขึ้น",
+   "impacts": [
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ถ้าน้ำมันเด้งแรงตอนตลาดเปิด จะเพิ่มแรงกดดันเงินเฟ้อก่อนประชุม Fed 9 ธ.ค. แต่การโจมตีเรือเกิดต่อเนื่องมาหลายสัปดาห์ ตลาดจึงมักตอบสนองไม่มาก"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ความตึงเครียดอาจหนุนทองบ้าง แต่ถ้าน้ำมันแพงทำให้ตลาดคาดดอกเบี้ยสูงขึ้น ก็กดดันทองได้"
+    },
+    {
+     "target": "space",
+     "label_th": "หมวดอวกาศ/กลาโหม",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "สงครามที่ยืดเยื้อหนุนความต้องการอาวุธ เช่น LMT แต่เป็นหมวดดูอย่างเดียว"
+    }
+   ],
+   "what_to_do_th": "แผนไม่เปลี่ยน ไม่ต้องขายเพราะข่าวสงคราม ถ้าตลาดลงระบบจะซื้อเพิ่มจากเงินสำรองตามกฎ ส่วนหมวดกลาโหมเป็นหมวดดูอย่างเดียว ไม่ต้องทำอะไร",
+   "watch_next_th": "ราคาน้ำมันและรายงาน UKMTO รอบถัดไป · CPI สหรัฐฯ 10 ธ.ค.",
+   "caveat_th": "ตัวเลขเรือที่เสียหายมาจากอิหร่านฝ่ายเดียว ถ้ามีการปิดช่องแคบจริงจัง น้ำมันอาจพุ่งเร็วและกดดันตลาดหุ้นมากกว่าที่ประเมินไว้",
+   "sources": [
+    {
+     "label": "Middle East Eye (AFP) – IRGC says five tankers catch fire in Hormuz",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz"
+    },
+    {
+     "label": "Al Jazeera – Iran war live, 6 Dec 2026",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+    },
+    {
+     "label": "Yahoo Finance live: Stock market today, Tuesday Dec 8",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+     "label": "Reuters ผ่าน Investing.com: Wall Street indexes advance as tech rebounds, investors await Fed decision (8 ธ.ค.)",
+     "url": "https://au.investing.com/news/economy-news/wall-street-indexes-gain-as-tech-rebounds-investors-await-fed-decision-4821586"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-fed-decision-day-avgo-earnings",
+   "date": "2026-12-09",
+   "time_utc": "2026-12-09T01:06:36Z",
+   "run": "morning",
+   "level": "high",
+   "category": "fed",
+   "title_th": "วันนี้ Fed ตัดสินดอกเบี้ย ตลาดคาดขึ้น 0.25% · งบ Broadcom คืนเดียวกัน",
+   "summary_th": "Fed ประชุมวันที่สอง พุธ 9 ธ.ค. ตลาดคาดกันกว้างขวางว่าจะขึ้นดอกเบี้ย 0.25% (ฟิวเจอร์สให้โอกาสราว 95%) จาก 3.75–4.00% เป็น 4.00–4.25% ซึ่งจะเป็นการขึ้นครั้งที่สองในสี่เดือน ประธาน Kevin Warsh แถลงหลังประชุม และนักลงทุนจับตาแผนภาพดอกเบี้ย (dot plot) · Broadcom ประกาศงบไตรมาส 4 หลังตลาดปิดวันเดียวกัน โดยเคยให้เป้ารายได้ราว $34.8 พันล้าน (รายได้ชิป AI $21.7 พันล้าน) · ผลทั้งสองออกเช้าพฤหัส 10 ธ.ค. เวลาไทย",
+   "impacts": [
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "mixed",
+     "strength": "medium",
+     "reason_th": "ถ้าขึ้นตามคาดแต่ส่งสัญญาณผ่อนลง ตลาดอาจโล่งใจ ถ้าส่งสัญญาณขึ้นต่อในปีหน้า หุ้นเทคที่มูลค่าสูงจะถูกกดดันจากดอกเบี้ยที่สูงขึ้น"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "ดอกเบี้ยสูงขึ้นทำให้ถือทองซึ่งไม่ให้ดอกเบี้ยเสียโอกาสมากขึ้น และมักทำให้ดอลลาร์แข็ง"
+    },
+    {
+     "target": "AVGO",
+     "label_th": "Broadcom",
+     "direction": "mixed",
+     "strength": "high",
+     "reason_th": "ตลาดออปชันคาดราคาแกว่งแรงหลังงบ ปัจจัยหลักคือรายได้ชิป AI และแนวโน้มปี 2027 หลังมีรายงานที่ยังไม่ยืนยันว่า Google ลดคำสั่งซื้อชิปบางรุ่น"
+    },
+    {
+     "target": "main:kkp",
+     "label_th": "KKP เกียรตินาคินภัทร",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ดอกเบี้ยสหรัฐฯ สูงขึ้นกดดันเงินบาทและตลาดหุ้นไทยทางอ้อม แต่ไม่กระทบธุรกิจ KKP โดยตรง"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องขายหรือเปลี่ยนแผนก่อนผลประชุม ราคาอาจแกว่งแรงช่วง 1–2 วันนี้ ถ้าตลาดย่อแผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มตามเพดานที่กำหนด",
+   "watch_next_th": "เช้าพฤหัส 10 ธ.ค. (ไทย) ผล Fed + งบ Broadcom · พฤหัส 10 ธ.ค. CPI พ.ย. · ศุกร์ 11 ธ.ค. งบประมาณชั่วคราวสหรัฐฯ หมด เสี่ยงรัฐบาลปิด",
+   "caveat_th": "ถ้า Fed ตัดสินใจคงดอกเบี้ยผิดคาด หรือส่งสัญญาณว่าเป็นการขึ้นครั้งสุดท้าย ผลกระทบต่อหุ้นและทองอาจกลับเป็นบวก",
+   "sources": [
+    {
+     "label": "Reuters ผ่าน Investing.com: Wall Street indexes advance as tech rebounds, investors await Fed decision (8 ธ.ค.)",
+     "url": "https://au.investing.com/news/economy-news/wall-street-indexes-gain-as-tech-rebounds-investors-await-fed-decision-4821586"
+    },
+    {
+     "label": "Yahoo Finance live: Stock market today, Tuesday Dec 8",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+     "label": "Charles Schwab: Tech Leads Rebound Effort Ahead of Likely Fed Hike (8 ธ.ค.)",
+     "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
+     "label": "Motley Fool: What to Watch When Broadcom Reports on Dec. 9",
+     "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
     }
    ]
   }

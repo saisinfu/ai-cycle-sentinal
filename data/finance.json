@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T01:06:03Z",
+ "updated_at": "2026-12-09T01:05:40Z",
  "readings": [
   {
    "date": "2026-10-24",
@@ -2586,6 +2586,52 @@
      "key": "fed_policy",
      "label": "Kalshi: Fed decision December",
      "url": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-09",
+   "indicators": {
+    "yield_curve_10y2y_pct": 0.22,
+    "hy_oas_pct": 3.48,
+    "loan_growth_pct": 7.2,
+    "cc_delinquency_pct": 2.85,
+    "fed_policy_score": 28
+   },
+   "confidence": {
+    "yield_curve": "low",
+    "credit_spread": "low",
+    "loan_growth": "low",
+    "delinquency": "low",
+    "fed_policy": "medium",
+    "prices": "high"
+   },
+   "notes_th": {
+    "yield_curve": "พุธ 9 ธ.ค. ยังไม่พบตัวเลขใหม่ (รอบนี้เปิดแหล่งข้อมูลหลักไม่ได้) จึงคงค่าเดิม ความเชื่อมั่นต่ำ · ส่วนต่าง 10 ปี ลบ 2 ปี +0.22% (FRED 4 ธ.ค.) จากเดิม +0.19% ยังเป็นบวก ไม่กลับหัว",
+    "credit_spread": "พุธ 9 ธ.ค. ยังไม่พบตัวเลขใหม่ (รอบนี้เปิดแหล่งข้อมูลหลักไม่ได้) จึงคงค่าเดิม ความเชื่อมั่นต่ำ · ส่วนต่างหุ้นกู้เสี่ยงสูง 3.48% (FRED 3 ธ.ค.) จากเดิม 3.51% ยังต่ำกว่าเกณฑ์กังวล 5% มาก",
+    "loan_growth": "พุธ 9 ธ.ค. ยังไม่พบตัวเลขใหม่ (รอบนี้เปิดแหล่งข้อมูลหลักไม่ได้) จึงคงค่าเดิม ความเชื่อมั่นต่ำ · สินเชื่อธนาคารสหรัฐฯ โตเฉลี่ย 4 ไตรมาส 7.20% ต่อปี (H.8 ฉบับ 27 พ.ย.) ฉบับ 4 ธ.ค. ยังไม่ได้ตรวจ",
+    "delinquency": "พุธ 9 ธ.ค. ยังไม่พบตัวเลขใหม่ (รอบนี้เปิดแหล่งข้อมูลหลักไม่ได้) จึงคงค่าเดิม ความเชื่อมั่นต่ำ · หนี้บัตรเครดิตค้างชำระ 2.85% (ไตรมาส 2/2026) ข้อมูลไตรมาส 3 ยังไม่ออก",
+    "fed_policy": "คงไว้ 28/100 · Reuters 8 ธ.ค.: ตลาดคาดกันกว้างขวางว่า Fed จะขึ้นดอกเบี้ย 0.25% ในวันพุธ 9 ธ.ค. (สัญญาฟิวเจอร์สให้โอกาสราว 95%) จาก 3.75–4.00% เป็น 4.00–4.25% · ผลประชุมออกราว 02:00 น. เช้าพฤหัส 10 ธ.ค. เวลาไทย",
+    "prices": "ราคาปิดอังคาร 8 ธ.ค. (Yahoo Finance): JPM $311.53 (-1.03% วันที่ 8/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -14.69%) · V $437.47 (+0.90% วันที่ 8/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ 0.00%) · GS $806.23 (+0.59% วันที่ 8/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -30.02%)"
+   },
+   "prices": {
+    "JPM": 311.53,
+    "V": 437.47,
+    "GS": 806.23
+   },
+   "prices_as_of": "2026-12-08",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (ราคาปิด 8 ธ.ค.)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "fed_policy",
+     "label": "Reuters ผ่าน Investing.com: Wall Street ก่อนผล Fed (8 ธ.ค.)",
+     "url": "https://au.investing.com/news/economy-news/wall-street-indexes-gain-as-tech-rebounds-investors-await-fed-decision-4821586"
     }
    ],
    "created_by": "claude",
