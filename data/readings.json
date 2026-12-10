@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T01:05:40Z",
+ "updated_at": "2026-12-10T01:06:08Z",
  "readings": [
   {
    "confidence": {
@@ -3027,6 +3027,54 @@
      "key": "prices",
      "label": "Yahoo Finance (ราคาปิด 8 ธ.ค.)",
      "url": "https://finance.yahoo.com/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-10",
+   "indicators": {
+    "capex_to_cloud_revenue_ratio": 1.58,
+    "chip_lead_time_weeks": 24,
+    "gpu_spot_price_usd_hr": 3.2,
+    "gpu_spot_price_change_1m_pct": 5.6,
+    "enterprise_ai_adoption_pct": 66.71,
+    "enterprise_ai_adoption_change_3m_pp": 1.82,
+    "power_grid_stress_level": 8.8
+   },
+   "confidence": {
+    "capex_vs_revenue": "low",
+    "chip_lead_time": "low",
+    "gpu_spot_price": "low",
+    "enterprise_adoption": "low",
+    "power_grid": "low",
+    "prices": "high"
+   },
+   "notes_th": {
+    "capex_vs_revenue": "พฤหัส 10 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · 1.58 เท่า ตามงบไตรมาส 3/2026 ของ Microsoft, Alphabet, Amazon ตัวเลขใหม่หลังงบไตรมาสถัดไป (ปลาย ม.ค. 2027)",
+    "chip_lead_time": "พฤหัส 10 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · คงไว้ 24 สัปดาห์ (ความเชื่อมั่นต่ำ) · ไม่พบรายงานช่องทางจำหน่ายใหม่ · 4 ธ.ค. มีรายงานว่า Nvidia ยื่นงบไตรมาส (10-Q) ล่าช้า ยังไม่มีคำชี้แจงทางการ ไม่กระทบระยะรอชิปโดยตรง · 9 ธ.ค. Broadcom รายงานรายได้ชิป AI ไตรมาส 4 = 22.3 พันล้านดอลลาร์ (+245%) และคาดไตรมาสถัดไป 26 พันล้าน สะท้อนความต้องการชิป AI ยังแรง แต่ไม่ใช่ข้อมูลระยะรอชิปโดยตรง",
+    "gpu_spot_price": "พฤหัส 10 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · ราคาเช่า H100 (Ornn OCPI) $3.20/ชม. (ปิด 29 พ.ย.) +5.6% ใน 30 วัน",
+    "enterprise_adoption": "พฤหัส 10 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · Ramp AI Index ธุรกิจใหญ่ ต.ค. 2026 = 66.7% เทียบ ก.ค. 64.9% = +1.8 จุดใน 3 เดือน (ตรวจ FRED แล้ว ตัวเลข พ.ย. ยังไม่ออก) ไม่เปลี่ยนจากเดิม",
+    "power_grid": "พฤหัส 10 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · คงไว้ 8.8/10 · ไม่พบความคืบหน้าใหม่ · PJM เลื่อนการจัดหากำลังผลิตสำรอง (backstop) ไปเริ่ม 1 มี.ค. 2027 ประกาศผล 10 พ.ค. หลัง FERC ตีกลับแผนเดิมเมื่อ 29 ก.ย. · ยังรอผลคำร้องเลื่อนประมูลกำลังผลิต PJM (9–15 ธ.ค.)",
+    "prices": "ราคาปิดอังคาร 8 ธ.ค. (Yahoo Finance) ข้อมูลราคาคืนพุธ 9 ธ.ค. ยังไม่อัปเดตในรอบนี้: KLAC $139.71 (-0.34% วันที่ 8/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -53.69%) · AVGO $312.04 (+0.59% วันที่ 8/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -35.20%) · ETN $329.02 (+0.25% วันที่ 8/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -28.47%)"
+   },
+   "prices": {
+    "KLAC": 139.71,
+    "AVGO": 312.04,
+    "ETN": 329.02
+   },
+   "prices_as_of": "2026-12-08",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "news",
+     "label": "StockAnalysis: Broadcom Q4 FY2026",
+     "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
     }
    ],
    "created_by": "claude",

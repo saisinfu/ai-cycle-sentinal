@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T01:05:40Z",
+ "updated_at": "2026-12-10T01:06:08Z",
  "readings": [
   {
    "date": "2026-11-20",
@@ -1193,6 +1193,71 @@
      "key": "gold_thai",
      "label": "ไทยรัฐ: ราคาทอง 6 ธ.ค. 2569 (สมาคมค้าทองคำ)",
      "url": "https://www.thairath.co.th/news/society/2976605"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-10",
+   "indicators": {
+    "real_yield_10y_pct": 2.89,
+    "usd_index_change_3m_pct": 6.1,
+    "central_bank_gold_tonnes_q": 321.2,
+    "gold_etf_flows_tonnes_1m": 19,
+    "breakeven_inflation_10y_pct": 2.13,
+    "gold_usd_oz": 3797.1,
+    "usd_thb": 33.87,
+    "thai_gold_bar_sell_thb": 60450
+   },
+   "confidence": {
+    "real_yield": "high",
+    "dollar": "high",
+    "central_banks": "low",
+    "etf_flows": "low",
+    "inflation_expect": "high",
+    "prices": "high",
+    "gold_thai": "low"
+   },
+   "notes_th": {
+    "real_yield": "ดอกเบี้ยแท้จริง 10 ปีสหรัฐฯ 2.89% (FRED 7 ธ.ค.) จากเดิม 2.95% ลดลงเล็กน้อย แต่ยังเกินเกณฑ์ 2.5% กดดันราคาทอง",
+    "dollar": "ดัชนีดอลลาร์ (DXY) 104.82 (9 ธ.ค.) เทียบ 3 เดือนก่อน 98.77 = +6.1% จากเดิม +6.0% ดอลลาร์ยังแข็ง กดดันทอง",
+    "central_banks": "พฤหัส 10 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · ธนาคารกลางทั่วโลกซื้อทองสุทธิไตรมาส 3/2026 = 321.2 ตัน (WGC)",
+    "etf_flows": "พฤหัส 10 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · กองทุนทองทั่วโลก ต.ค. 2026 ถือทองเพิ่ม 19 ตัน ตัวเลข พ.ย. ยังไม่ออก",
+    "inflation_expect": "เงินเฟ้อคาดการณ์ 10 ปีสหรัฐฯ 2.13% (FRED 8 ธ.ค.) จากเดิม 2.11%",
+    "gold_thai": "ทองโลก (GC=F) $3,797.1/ออนซ์ (ปิด 8 ธ.ค. Yahoo) · คืน 9 ธ.ค. หลัง Fed ทองขึ้นราว 2% สู่ ~$3,843 สูงสุดในรอบ 3 สัปดาห์ (Reuters) · เงินบาท 33.87 บาท/ดอลลาร์ (แทบไม่เปลี่ยน) · ทองแท่งไทยขายออก 60,450 บาท เป็นราคาสมาคมค้าทองคำ 7 ธ.ค. 10:54 น. (ผ่านไทยรัฐ) จากเดิม 60,950 (6 ธ.ค.) ยังไม่ได้ราคา 8–10 ธ.ค. ความเชื่อมั่นต่ำ · สำหรับคนถือทองในไทย: ทองโลกเด้งขึ้นขณะเงินบาทคงที่ ราคาทองไทยวันนี้จึงน่าจะขยับขึ้นตาม",
+    "prices": "ราคาปิดอังคาร 8 ธ.ค. (Yahoo Finance) ข้อมูลราคาคืนพุธ 9 ธ.ค. ยังไม่อัปเดตในรอบนี้: GLD $344.61 (-0.51% วันที่ 8/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -30.51%) · GDX $81.49 (-0.86% วันที่ 8/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -29.65%)"
+   },
+   "prices": {
+    "GLD": 344.61,
+    "GDX": 81.49
+   },
+   "prices_as_of": "2026-12-08",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "real_yield",
+     "label": "FRED DFII10",
+     "url": "https://fred.stlouisfed.org/series/DFII10"
+    },
+    {
+     "key": "inflation_expect",
+     "label": "FRED T10YIE",
+     "url": "https://fred.stlouisfed.org/series/T10YIE"
+    },
+    {
+     "key": "gold_thai",
+     "label": "ไทยรัฐ ราคาทอง 7 ธ.ค. 2569",
+     "url": "https://www.thairath.co.th/news/society/2976757"
+    },
+    {
+     "key": "gold_thai",
+     "label": "Reuters (Yahoo) Trading Day 9 ธ.ค.",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trading-day-fed-fires-engines-220856171.html"
     }
    ],
    "created_by": "claude",

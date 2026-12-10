@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T13:53:53Z",
+ "updated_at": "2026-12-10T01:06:47Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -5517,6 +5517,116 @@
     {
      "label": "FinancialJuice: Stocks Fall & Treasuries Gain Ahead of Fed – Europe Market Wrap",
      "url": "https://features.financialjuice.com/2026/12/09/stocks-fall-treasuries-gain-ahead-of-fed-europe-market-wrap/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-fed-hikes-to-4-25",
+   "date": "2026-12-10",
+   "time_utc": "2026-12-09T19:00:00Z",
+   "run": "morning",
+   "level": "high",
+   "category": "fed",
+   "title_th": "Fed ขึ้นดอกเบี้ย 0.25% เป็น 4.00–4.25% ส่งสัญญาณขึ้นอีก 2 ครั้งปี 2027",
+   "summary_th": "9 ธ.ค. (เวลาสหรัฐฯ) Fed ขึ้นดอกเบี้ย 0.25% เป็น 4.00–4.25% ด้วยมติ 12–0 ตามที่ตลาดคาดไว้ราว 95% เป็นการขึ้นครั้งที่สองของปี (ครั้งแรก ก.ย.) และ dot plot ชี้ว่าจะขึ้นอีกอย่างน้อย 0.50% ในปี 2027 ประธาน Kevin Warsh บอกว่าเศรษฐกิจไตรมาส 4 ดูแข็งแรงมาก · ตลาดหุ้นปิดเกือบทรงตัว: S&P 500 +0.01% (7,258) Nasdaq +0.16% (24,063) Dow −0.01% ผลตอบแทนพันธบัตร 10 ปีลงราว 6 bp เหลือ ~4.94% และทองขึ้นราว 2% สู่ ~$3,843 สูงสุดในรอบ 3 สัปดาห์",
+   "impacts": [
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ผลออกตามคาด ตลาดจึงแทบไม่ขยับ แต่ดอกเบี้ยสูงนานขึ้นกดมูลค่าหุ้นในระยะยาว"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "หุ้นเทคไวต่อดอกเบี้ยขาขึ้น แม้คืนนี้ Nasdaq ยังปิดบวกเล็กน้อย"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "mixed",
+     "strength": "medium",
+     "reason_th": "ดอกเบี้ยขาขึ้นปกติกดทอง แต่คืนนี้ผลตอบแทนพันธบัตรลดลงหลังประกาศ ทองจึงเด้งขึ้นราว 2%"
+    },
+    {
+     "target": "finance",
+     "label_th": "หมวดการเงิน",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ดอกเบี้ยสูงช่วยส่วนต่างรายได้ธนาคาร แต่เส้นอัตราผลตอบแทนแบนลง (10ปี−2ปี ราว 0.13%) และเสี่ยงหนี้เสียเพิ่ม"
+    },
+    {
+     "target": "main:kkp",
+     "label_th": "KKP",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ดอกเบี้ยสหรัฐฯ สูงทำให้เงินทุนไหลเข้าไทยน้อยลง แต่กระทบ KKP ทางอ้อมเท่านั้น"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องขายหรือเปลี่ยนแผน ซื้อตามแผนเดิม ถ้าตลาดย่อแรงจากดอกเบี้ย แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเอง",
+   "watch_next_th": "พฤหัส 10 ธ.ค. CPI พ.ย. สหรัฐฯ (คืนนี้เวลาไทย) · ศุกร์ 11 ธ.ค. เส้นตายงบรัฐบาลสหรัฐฯ · ประชุม Fed ครั้งถัดไปปลาย ม.ค. 2027",
+   "caveat_th": "ถ้า CPI คืนนี้ออกมาต่ำกว่าคาดหรือเศรษฐกิจชะลอเร็ว Fed อาจไม่ขึ้นดอกเบี้ยตาม dot plot และตลาดอาจกลับมาคาดการณ์ต่างไป",
+   "sources": [
+    {
+     "label": "Reuters (Yahoo Finance): Fed unanimously raises rates",
+     "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
+    },
+    {
+     "label": "Reuters (Yahoo Finance): Trading Day – Fed fires up the engines",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trading-day-fed-fires-engines-220856171.html"
+    },
+    {
+     "label": "Al Jazeera: US Federal Reserve raises interest rates",
+     "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-broadcom-q4-beat",
+   "date": "2026-12-10",
+   "time_utc": "2026-12-09T21:40:00Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "earnings",
+   "title_th": "Broadcom งบไตรมาส 4 ดีกว่าคาด รายได้ชิป AI +245% คาดไตรมาสหน้า $38.7B",
+   "summary_th": "9 ธ.ค. หลังตลาดปิด Broadcom (AVGO) รายงานรายได้ไตรมาส 4 ปีงบ 2026 ราว 35.4 พันล้านดอลลาร์ (+97% เทียบปีก่อน) สูงกว่าคาด ~34.9 พันล้าน กำไรต่อหุ้นปรับปรุง $3.91 (คาดราว $3.81–3.83) รายได้ชิป AI 22.3 พันล้าน (+245%) · คาดรายได้ไตรมาสถัดไป ~38.7 พันล้าน (ตลาดคาด ~37.0–37.2 พันล้าน) โดยเป็นชิป AI ~26 พันล้าน เพิ่มปันผล 11% เป็น $0.72 และอนุมัติซื้อหุ้นคืนสูงสุด 20 พันล้าน · หุ้นปิดวันนั้น +1.4% และหลังตลาดปิดขึ้นราว 0.4–2.9% (แต่ละแหล่งรายงานต่างกัน)",
+   "impacts": [
+    {
+     "target": "AVGO",
+     "label_th": "Broadcom",
+     "direction": "positive",
+     "strength": "medium",
+     "reason_th": "ยอดขายและคาดการณ์ชิป AI สูงกว่าคาด ช่วยคลายความกังวลเรื่องรายได้ OpenAI ที่ทำให้หุ้นร่วง 7.8% เมื่อ 4 ธ.ค."
+    },
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "สะท้อนว่าลูกค้ารายใหญ่ยังลงทุนชิป AI เพิ่ม แต่เป็นข้อมูลจากบริษัทเดียว"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "Broadcom เป็นหุ้นน้ำหนักใหญ่ในดัชนี NASDAQ-100"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไรเพิ่ม ซื้อ AVGO ตามแผนเดิม ไม่ต้องเร่งซื้อเพราะข่าวดี",
+   "watch_next_th": "ราคาเปิดคืนนี้ของ AVGO · CPI พ.ย. 10 ธ.ค.",
+   "caveat_th": "ตัวเลขคาดการณ์ของนักวิเคราะห์ต่างกันตามแหล่ง และหุ้นชิปยังอาจถูกกดดันจากดอกเบี้ยขาขึ้นและข่าว Nvidia แม้งบจะดี",
+   "sources": [
+    {
+     "label": "StockAnalysis: Broadcom forecasts $38.7B quarter",
+     "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+    },
+    {
+     "label": "Investing.com (Yahoo Finance): Broadcom surges as AI chip growth drives outlook",
+     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
     }
    ]
   }
