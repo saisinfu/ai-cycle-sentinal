@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T01:06:47Z",
+ "updated_at": "2026-12-10T13:53:53Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -5627,6 +5627,63 @@
     {
      "label": "Investing.com (Yahoo Finance): Broadcom surges as AI chip growth drives outlook",
      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-cpi-november-in-line",
+   "date": "2026-12-10",
+   "time_utc": "2026-12-10T13:30:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "inflation",
+   "title_th": "CPI พ.ย. สหรัฐฯ ตามคาด 3.7% พื้นฐาน 2.9% ฟิวเจอร์สอ่อนก่อนเปิด",
+   "summary_th": "10 ธ.ค. เงินเฟ้อ CPI สหรัฐฯ เดือน พ.ย. ลดลง 0.1% จากเดือนก่อน (ต.ค. +0.4%) เทียบปีก่อน 3.7% ตามคาด ส่วนเงินเฟ้อพื้นฐาน (ไม่รวมอาหาร/พลังงาน) +0.2% จากเดือนก่อน ชะลอจาก +0.3% ติดกัน 3 เดือน และ 2.9% เทียบปีก่อน ตามคาด ตัวหลักที่กดลงคือน้ำมันเบนซิน −8.6% ในเดือนเดียว แต่ค่าอาหาร (+0.6%) และค่าไฟ (+0.7%) ยังขึ้น · ก่อนเปิดตลาดฟิวเจอร์ส S&P 500 ราว −0.4~0.6% Nasdaq −0.6~0.9% ผลตอบแทนพันธบัตร 10 ปี ~4.95% หลัง Fed ขึ้นดอกเบี้ยเมื่อวาน และนักลงทุนเพิ่มการคาดว่าอาจขึ้นอีกใน ม.ค.",
+   "impacts": [
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ตัวเลขออกตรงคาด จึงไม่เปลี่ยนภาพดอกเบี้ยมาก แต่เงินเฟ้อ 3.7% ยังสูง ทำให้ Fed มีเหตุผลขึ้นดอกเบี้ยต่อ"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "หุ้นเทคไวต่อดอกเบี้ยสูงนาน และฟิวเจอร์ส Nasdaq อ่อนกว่าตลาดรวมก่อนเปิด"
+    },
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ดอกเบี้ยสูงนานกดมูลค่าหุ้นเติบโต และหุ้นชิปยังถูกกดดันจากความกังวลเรื่องการลงทุนศูนย์ข้อมูล AI"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "เงินเฟ้อไม่เร่งขึ้นลดแรงกดดันต่อทอง แต่ดอกเบี้ยแท้จริงที่สูงยังเป็นแรงต้าน ทองช่วงเช้าแกว่งราว ±0.7%"
+    }
+   ],
+   "what_to_do_th": "ไม่เปลี่ยนแผน ซื้อตามปกติ ถ้าตลาดย่อลงจากเรื่องดอกเบี้ย แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเองตามกฎ",
+   "watch_next_th": "ศุกร์ 11 ธ.ค. เส้นตายงบรัฐบาลสหรัฐฯ · ดัชนี PPI และ PCE ช่วงถัดไป · ประชุม Fed ปลาย ม.ค. 2027",
+   "caveat_th": "ตัวเลขเดือน ต.ค. ไม่ได้ประกาศเพราะรัฐบาลปิดทำการ การเทียบแนวโน้มจึงไม่สมบูรณ์ และตลาดหลังเปิดอาจตอบสนองต่างจากฟิวเจอร์สก่อนประกาศ",
+   "sources": [
+    {
+     "label": "Yahoo Finance: November CPI report shows mixed inflation picture",
+     "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-prices-are-still-broadly-rising-133802019.html"
+    },
+    {
+     "label": "Axios: U.S. inflation cools sharply as gasoline prices drop",
+     "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed"
+    },
+    {
+     "label": "Yahoo Finance live: futures slide ahead of CPI report",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html"
     }
    ]
   }
