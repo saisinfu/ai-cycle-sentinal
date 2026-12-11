@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T01:06:08Z",
+ "updated_at": "2026-12-11T01:07:19Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1670,6 +1670,62 @@
      "key": "prices",
      "label": "Yahoo Finance (data/market.json)",
      "url": "https://finance.yahoo.com/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-11",
+   "indicators": {
+    "defense_budget_score": 4.5,
+    "geopolitical_risk_index": 115.8,
+    "orbital_launches_ytd_growth_pct": -2.4,
+    "rklb_backlog_growth_yoy_pct": 225.0,
+    "us10y_change_3m_pp": 0.1
+   },
+   "confidence": {
+    "defense_budget": "low",
+    "gpr": "low",
+    "launches": "low",
+    "rklb_backlog": "low",
+    "rates": "high",
+    "prices": "high"
+   },
+   "notes_th": {
+    "defense_budget": "คงไว้ 4.5/10 · 9 ธ.ค. สภาผู้แทนฯ ผ่านงบชั่วคราวถึง 19 มี.ค. 2027 (344–74) รวมงบเต็มปีของก่อสร้างทางทหารและทหารผ่านศึก ส่วนวุฒิสภาโหวตแพ็กเกจใหญ่ (รวม NDAA) ไม่ผ่าน และนัดโหวตร่างของสภาฯ วันศุกร์ 11 ธ.ค. (เส้นตายเที่ยงคืน) · คำขอเงินเพิ่มกลาโหมกว่า 2 แสนล้านดอลลาร์ (สงครามอิหร่าน) ยังไม่ได้รับ",
+    "gpr": "ศุกร์ 11 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · ใช้ค่าเดิม ≈115.8 ความเชื่อมั่นต่ำ",
+    "launches": "ศุกร์ 11 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · การปล่อยจรวดทั่วโลกสะสมปี 2026 = 281 ครั้ง (ถึง 29 พ.ย.) เทียบปี 2025 −2.4% ความเชื่อมั่นต่ำ",
+    "rklb_backlog": "ศุกร์ 11 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · Rocket Lab backlog ไตรมาส 3/2026 ≈ $3.57 พันล้าน +225% เทียบปีก่อน",
+    "rates": "ผลตอบแทนพันธบัตรสหรัฐฯ 10 ปี 4.94% (ปิด 9 ธ.ค. Yahoo) เทียบ 3 เดือนก่อน 4.84% = +0.10 จุด จากเดิม +0.19 · 10 ธ.ค. ขึ้นไปแตะ 4.99% หลัง CPI แล้วปิดราว 4.92% (AP)",
+    "prices": "ราคาปิดพุธ 9 ธ.ค. (Yahoo Finance) ข้อมูลราคาคืนพฤหัส 10 ธ.ค. ยังไม่อัปเดตในรอบนี้ (คืนนั้นตลาดสหรัฐฯ ลงแรง S&P 500 −2.9% Nasdaq −3.0% ตาม AP): LMT $621.81 (-0.19% วันที่ 9/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -8.11%) · RKLB $58.06 (+1.61% วันที่ 9/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -61.35%) · ASTS $26.92 (-0.96% วันที่ 9/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -79.77%)"
+   },
+   "prices": {
+    "LMT": 621.81,
+    "RKLB": 58.06,
+    "ASTS": 26.92
+   },
+   "prices_as_of": "2026-12-09",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "defense_budget",
+     "label": "GovExec: House passes stopgap spending bill",
+     "url": "https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/417676/"
+    },
+    {
+     "key": "defense_budget",
+     "label": "GV Wire (NYT): Shutdown threat dims as Senate plans vote",
+     "url": "https://gvwire.com/2026/12/10/shutdown-threat-dims-as-senate-plans-vote-on-stopgap-spending-bill/"
+    },
+    {
+     "key": "news",
+     "label": "AP: S&P 500 sinks 2.9% as inflation stays high",
+     "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
     }
    ],
    "created_by": "claude",

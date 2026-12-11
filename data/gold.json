@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T01:06:08Z",
+ "updated_at": "2026-12-11T01:07:19Z",
  "readings": [
   {
    "date": "2026-11-20",
@@ -1258,6 +1258,66 @@
      "key": "gold_thai",
      "label": "Reuters (Yahoo) Trading Day 9 ธ.ค.",
      "url": "https://finance.yahoo.com/economy/policy/articles/trading-day-fed-fires-engines-220856171.html"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-11",
+   "indicators": {
+    "real_yield_10y_pct": 2.88,
+    "usd_index_change_3m_pct": 5.7,
+    "central_bank_gold_tonnes_q": 321.2,
+    "gold_etf_flows_tonnes_1m": 19,
+    "breakeven_inflation_10y_pct": 2.13,
+    "gold_usd_oz": 3801.8,
+    "usd_thb": 33.85,
+    "thai_gold_bar_sell_thb": 60650
+   },
+   "confidence": {
+    "real_yield": "high",
+    "dollar": "high",
+    "central_banks": "low",
+    "etf_flows": "low",
+    "inflation_expect": "low",
+    "prices": "high",
+    "gold_thai": "low"
+   },
+   "notes_th": {
+    "real_yield": "ดอกเบี้ยแท้จริง 10 ปีสหรัฐฯ 2.88% (FRED 8 ธ.ค.) จากเดิม 2.89% แทบไม่เปลี่ยน ยังเกินเกณฑ์ 2.5% กดดันราคาทอง",
+    "dollar": "ดัชนีดอลลาร์ (DXY) 104.77 (10 ธ.ค. Yahoo) เทียบ 3 เดือนก่อน 99.09 = +5.7% จากเดิม +6.1% (ฐาน 3 เดือนก่อนเลื่อน) · คืน 10 ธ.ค. ดอลลาร์แข็งขึ้นอีก ~0.8% (Reuters) ยังกดดันทอง",
+    "central_banks": "ศุกร์ 11 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · ธนาคารกลางทั่วโลกซื้อทองสุทธิไตรมาส 3/2026 = 321.2 ตัน (WGC)",
+    "etf_flows": "ศุกร์ 11 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · กองทุนทองทั่วโลก ต.ค. 2026 ถือทองเพิ่ม 19 ตัน ตัวเลข พ.ย. ยังไม่ออก",
+    "inflation_expect": "ศุกร์ 11 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · เงินเฟ้อคาดการณ์ 10 ปีสหรัฐฯ 2.13% (FRED 8 ธ.ค.) จากเดิม 2.11%",
+    "prices": "ราคาปิดพุธ 9 ธ.ค. (Yahoo Finance) ข้อมูลราคาคืนพฤหัส 10 ธ.ค. ยังไม่อัปเดตในรอบนี้ (คืนนั้นตลาดสหรัฐฯ ลงแรง S&P 500 −2.9% Nasdaq −3.0% ตาม AP): GLD $352.71 (+2.35% วันที่ 9/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -28.87%) · GDX $84.27 (+3.41% วันที่ 9/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -27.25%)",
+    "gold_thai": "ทองโลก (GC=F) $3,801.8/ออนซ์ (ปิด 9 ธ.ค. Yahoo) · คืน 10 ธ.ค. ทองลงราว 2% (Reuters; ราคาฟิวเจอร์สแถว $3,705–3,744) เพราะดอลลาร์แข็งและตลาดคาด Fed ขึ้นดอกเบี้ยต่อ · เงินบาท 33.85 บาท/ดอลลาร์ (10 ธ.ค.) แทบไม่เปลี่ยน · ทองแท่งไทยขายออก 60,650 บาท เป็นราคาปิดตลาด 8 ธ.ค. ของสมาคมค้าทองคำ (ผ่าน PPTV) จากเดิม 60,450 ยังไม่ได้ราคา 9–11 ธ.ค. ความเชื่อมั่นต่ำ · สำหรับคนถือทองในไทย: ทองโลกลงขณะเงินบาทคงที่ ราคาทองไทยวันนี้จึงน่าจะปรับลงตาม"
+   },
+   "prices": {
+    "GLD": 352.71,
+    "GDX": 84.27
+   },
+   "prices_as_of": "2026-12-09",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "real_yield",
+     "label": "FRED DFII10",
+     "url": "https://fred.stlouisfed.org/graph/?id=DFII10"
+    },
+    {
+     "key": "gold_thai",
+     "label": "PPTV: ราคาทองปิดตลาด 8 ธ.ค. 2569",
+     "url": "https://www.pptvhd36.com/news/Wealth/288390"
+    },
+    {
+     "key": "news",
+     "label": "Reuters (Euronext): Stocks fall, dollar rises",
+     "url": "https://live.euronext.com/en/financial-news/stocks-fall-dollar-rises-rate-hike-outlook-focus"
     }
    ],
    "created_by": "claude",

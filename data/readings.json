@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T01:06:08Z",
+ "updated_at": "2026-12-11T01:07:19Z",
  "readings": [
   {
    "confidence": {
@@ -3075,6 +3075,64 @@
      "key": "news",
      "label": "StockAnalysis: Broadcom Q4 FY2026",
      "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-11",
+   "indicators": {
+    "capex_to_cloud_revenue_ratio": 1.58,
+    "chip_lead_time_weeks": 24,
+    "gpu_spot_price_usd_hr": 3.2,
+    "gpu_spot_price_change_1m_pct": 5.6,
+    "enterprise_ai_adoption_pct": 66.71,
+    "enterprise_ai_adoption_change_3m_pp": 1.82,
+    "power_grid_stress_level": 8.8
+   },
+   "confidence": {
+    "capex_vs_revenue": "low",
+    "chip_lead_time": "low",
+    "gpu_spot_price": "low",
+    "enterprise_adoption": "low",
+    "power_grid": "low",
+    "prices": "high"
+   },
+   "notes_th": {
+    "capex_vs_revenue": "ศุกร์ 11 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · 1.58 เท่า ตามงบไตรมาส 3/2026 ของ Microsoft, Alphabet, Amazon ตัวเลขใหม่หลังงบไตรมาสถัดไป (ปลาย ม.ค. 2027)",
+    "chip_lead_time": "คงไว้ 24 สัปดาห์ (ความเชื่อมั่นต่ำ) ไม่พบรายงานช่องทางจำหน่ายใหม่ · 10 ธ.ค. หุ้น Nvidia −5.5% (AP) จากความกังวลการสอบสวนของสภาคองเกรสเรื่องชิปรั่วไหลไปจีนและงบ 10-Q ที่ยื่นล่าช้า ไม่ใช่ข้อมูลระยะรอชิปโดยตรง · Broadcom ขึ้น +2% หลังงบดี",
+    "gpu_spot_price": "ศุกร์ 11 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · ราคาเช่า H100 (Ornn OCPI) $3.20/ชม. (ปิด 29 พ.ย.) +5.6% ใน 30 วัน",
+    "enterprise_adoption": "ศุกร์ 11 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · Ramp AI Index ธุรกิจใหญ่ ต.ค. 2026 = 66.7% เทียบ ก.ค. 64.9% = +1.8 จุดใน 3 เดือน (ตรวจ FRED แล้ว ตัวเลข พ.ย. ยังไม่ออก) ไม่เปลี่ยนจากเดิม",
+    "power_grid": "คงไว้ 8.8/10 (ความเชื่อมั่นต่ำ) · ประมูลกำลังผลิต PJM เริ่ม 9 ธ.ค. ตามกำหนด ขณะที่คำร้องของผู้แทนผู้บริโภคให้ FERC เลื่อนประมูลและตัดความต้องการไฟของดาต้าเซ็นเตอร์ออกยังไม่มีคำตัดสิน (ผู้ตรวจตลาดคาดราคาชนเพดาน เพิ่มต้นทุน 5–10 พันล้านดอลลาร์) · 10 ธ.ค. มีรายงานว่า Nscale พักโครงการดาต้าเซ็นเตอร์ในเวสต์เวอร์จิเนีย · PJM เลื่อนการจัดหากำลังผลิตสำรอง (backstop) ไปเริ่ม 1 มี.ค. 2027",
+    "prices": "ราคาปิดพุธ 9 ธ.ค. (Yahoo Finance) ข้อมูลราคาคืนพฤหัส 10 ธ.ค. ยังไม่อัปเดตในรอบนี้ (คืนนั้นตลาดสหรัฐฯ ลงแรง S&P 500 −2.9% Nasdaq −3.0% ตาม AP): KLAC $143.60 (+2.78% วันที่ 9/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -52.40%) · AVGO $316.37 (+1.39% วันที่ 9/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -34.30%) · ETN $336.56 (+2.29% วันที่ 9/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -26.83%)"
+   },
+   "prices": {
+    "KLAC": 143.6,
+    "AVGO": 316.37,
+    "ETN": 336.56
+   },
+   "prices_as_of": "2026-12-09",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "power_grid",
+     "label": "S&P Global: consumer groups ask FERC to delay PJM capacity auction",
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/113026-consumer-groups-ask-ferc-to-delay-pjm-capacity-auction-to-remove-data-center-demand"
+    },
+    {
+     "key": "news",
+     "label": "Yahoo Finance (NY Post): Dow plummets after inflation report",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plummets-1-100-points-172815623.html"
+    },
+    {
+     "key": "news",
+     "label": "AP: S&P 500 sinks 2.9% as inflation stays high",
+     "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
     }
    ],
    "created_by": "claude",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T01:06:08Z",
+ "updated_at": "2026-12-11T01:07:19Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1700,6 +1700,52 @@
      "key": "prices",
      "label": "Yahoo Finance (data/market.json)",
      "url": "https://finance.yahoo.com/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-11",
+   "indicators": {
+    "tsa_throughput_yoy_pct": -0.8,
+    "us_hotel_revpar_yoy_pct": 12.9,
+    "wti_usd": 82.0,
+    "real_disposable_income_yoy_pct": 1.61,
+    "bkng_room_nights_growth_yoy_pct": 6.7
+   },
+   "confidence": {
+    "tsa": "low",
+    "hotel": "low",
+    "oil": "high",
+    "income": "low",
+    "bookings": "low",
+    "prices": "high"
+   },
+   "notes_th": {
+    "tsa": "ศุกร์ 11 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · ผู้โดยสาร TSA ช่วงวันขอบคุณพระเจ้า (24–29 พ.ย.) −0.8% เทียบปีก่อน",
+    "hotel": "ศุกร์ 11 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · RevPAR โรงแรมสหรัฐฯ สัปดาห์ 8–14 พ.ย. 2026 +12.9% เทียบปีก่อน (ฐานปีก่อนต่ำเพราะรัฐบาลปิด)",
+    "oil": "น้ำมัน WTI $82.0/บาร์เรล (ปิด 9 ธ.ค. Yahoo) จากเดิม $82.3 · 10 ธ.ค. Reuters รายงาน WTI ลงต่อราว 0.3% แถว $81.8 · ยังต่ำกว่าเกณฑ์กังวล $95",
+    "income": "ศุกร์ 11 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · รายได้หลังหักภาษีที่แท้จริง ต.ค. 2026 +1.61% เทียบปีก่อน",
+    "bookings": "ศุกร์ 11 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · Booking Holdings คืนห้องพักไตรมาส 3/2026 +6.7%",
+    "prices": "ราคาปิดพุธ 9 ธ.ค. (Yahoo Finance) ข้อมูลราคาคืนพฤหัส 10 ธ.ค. ยังไม่อัปเดตในรอบนี้ (คืนนั้นตลาดสหรัฐฯ ลงแรง S&P 500 −2.9% Nasdaq −3.0% ตาม AP): BKNG $155.42 (+2.71% วันที่ 9/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -29.25%) · MAR $426.33 (-1.33% วันที่ 9/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -1.33%) · ABNB $189.58 (+2.06% วันที่ 9/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -0.48%)"
+   },
+   "prices": {
+    "BKNG": 155.42,
+    "MAR": 426.33,
+    "ABNB": 189.58
+   },
+   "prices_as_of": "2026-12-09",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "oil",
+     "label": "Reuters (Euronext): Stocks fall, dollar rises",
+     "url": "https://live.euronext.com/en/financial-news/stocks-fall-dollar-rises-rate-hike-outlook-focus"
     }
    ],
    "created_by": "claude",

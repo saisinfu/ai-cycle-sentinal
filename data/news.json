@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T13:53:53Z",
+ "updated_at": "2026-12-11T01:08:00Z",
  "items": [
   {
    "id": "2026-10-28-bot-holds-1pct",
@@ -4241,41 +4241,6 @@
    ]
   },
   {
-   "id": "2026-12-01-shutdown-deadline-dec11",
-   "date": "2026-12-01",
-   "time_utc": "2026-11-30T14:33:00Z",
-   "run": "morning",
-   "level": "low",
-   "category": "policy",
-   "title_th": "สภาฯ สหรัฐฯ กลับมาประชุม เหลือเวลาถึง 11 ธ.ค. ก่อนงบรัฐบาลหมด",
-   "summary_th": "สภาคองเกรสกลับมาประชุม 30 พ.ย. งบชั่วคราวหมดหลัง 11 ธ.ค. ยังไม่ตกลงทางไป CBS รายงานว่าน่าจะต้องออกงบชั่วคราวอีกรอบ (ฝั่งเดโมแครตบางส่วนอยากถึง ก.พ.) และทำเนียบขาวขอใส่เงิน Golden Dome และ NASA Artemis เพิ่ม ส่วนข้อเสนอใช้เส้นตายกดดันงบสงครามอิหร่านยังไม่ได้รับเสียงหนุนกว้าง",
-   "impacts": [
-    {
-     "target": "space",
-     "label_th": "หมวดอวกาศ/กลาโหม",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "งบชั่วคราวทำให้โครงการใหม่ล่าช้า แต่การขอเงิน Golden Dome/Artemis เป็นบวกถ้าผ่าน"
-    },
-    {
-     "target": "main:sp500",
-     "label_th": "กองทุน S&P 500",
-     "direction": "negative",
-     "strength": "low",
-     "reason_th": "ถ้ารัฐบาลปิดอีก ข้อมูลเศรษฐกิจจะล่าช้าและเพิ่มความไม่แน่นอนระยะสั้น"
-    }
-   ],
-   "what_to_do_th": "ไม่ต้องทำอะไร หมวดอวกาศ/กลาโหมดูอย่างเดียว ไม่ต้องทำอะไร ส่วนพอร์ตหลักซื้อตามแผนปกติ",
-   "watch_next_th": "เส้นตายงบ 11 ธ.ค.",
-   "caveat_th": "ถ้าสภาฯ ผ่านงบชั่วคราวได้เร็ว ความเสี่ยงรัฐบาลปิดจะหายไปและข่าวนี้จะไม่มีผล",
-   "sources": [
-    {
-     "label": "CBS News",
-     "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/"
-    }
-   ]
-  },
-  {
    "id": "2026-12-01-pjm-auction-delay-complaint",
    "date": "2026-12-01",
    "time_utc": "2026-11-30T15:00:00Z",
@@ -5684,6 +5649,113 @@
     {
      "label": "Yahoo Finance live: futures slide ahead of CPI report",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-us-stocks-plunge-cpi-rate-fears",
+   "date": "2026-12-11",
+   "time_utc": "2026-12-10T21:30:00Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "market",
+   "title_th": "หุ้นสหรัฐฯ ร่วงแรงหลัง CPI: S&P 500 −2.9% Nasdaq −3% ทอง −2%",
+   "summary_th": "พฤหัส 10 ธ.ค. หลัง CPI พ.ย. ออก 3.7% (พื้นฐาน 2.9%) ตลาดกังวลว่าเงินเฟ้อยังสูงและ Fed จะขึ้นดอกเบี้ยต่อ (โอกาสขึ้นเดือน ม.ค. 78% ตาม CME FedWatch) S&P 500 ปิด −2.9% ที่ 7,046.57 (ต่ำกว่าจุดสูงสุด 9.9%) Dow −3.1% Nasdaq −3.0% หุ้นใน S&P 500 ลงเกือบ 95% และ VIX พุ่งราว 26 · หุ้น AI โดนเพิ่มจากข่าว Nvidia ถูกสภาคองเกรสสอบเรื่องชิปไปจีน (Nvidia −5.5%) แต่ Broadcom +2% หลังงบดี · ทองลงราว 2% ขณะดอลลาร์แข็งขึ้น 0.8%",
+   "impacts": [
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "ลง 2.9% ในวันเดียว ทำให้ S&P 500 ห่างจุดสูงสุดราว 10% ใกล้ระดับที่แผนงบยืดหยุ่นเริ่มซื้อเพิ่ม"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "หุ้นเทคไวต่อดอกเบี้ยขาขึ้นและความกังวลงบลงทุน AI จึงลงแรงกว่าตลาด"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "ดอลลาร์แข็งและตลาดคาดดอกเบี้ยสูงนานขึ้น ทำให้ทองลงราว 2% หลังขึ้นมาวันก่อน"
+    },
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI (KLAC AVGO ETN)",
+     "direction": "mixed",
+     "strength": "medium",
+     "reason_th": "หุ้น AI ส่วนใหญ่ลงตามตลาดและข่าว Nvidia แต่ Broadcom ซึ่งอยู่ในพอร์ตกลับขึ้น เพราะรายได้ชิป AI โต 245%"
+    },
+    {
+     "target": "main:kkp",
+     "label_th": "KKP",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ตลาดโลกผันผวนและดอลลาร์แข็งมักกดตลาดหุ้นไทยในวันถัดไป แต่ผลต่อ KKP เป็นทางอ้อม"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องขาย นี่เป็นการลงทั้งตลาด ไม่ใช่ข่าวร้ายเฉพาะบริษัท ถ้าราคาย่อต่อ แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเอง (ไม่เกิน 1/6 ของเงินสำรองต่อเดือน)",
+   "watch_next_th": "ศุกร์ 11 ธ.ค. เส้นตายงบรัฐบาลสหรัฐฯ (เที่ยงคืนเวลาสหรัฐฯ) · จันทร์ 14 ธ.ค. งบ Oracle (สะท้อนความกังวลหนี้ลงทุน AI) · ประชุม Fed ปลาย ม.ค. 2027",
+   "caveat_th": "ตัวเลข CPI ออกใกล้เคียงคาด การลงแรงอาจเป็นการขายตามอารมณ์ชั่วคราว ถ้าข้อมูลเงินเฟ้อเดือนหน้าชะลอ ตลาดอาจเลิกคาดการขึ้นดอกเบี้ยและเด้งกลับได้เร็ว",
+   "sources": [
+    {
+     "label": "AP (Spectrum News): The S&P 500 sinks 2.9% as inflation stays high",
+     "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+    },
+    {
+     "label": "Reuters (Euronext): Stocks fall, dollar rises as rate-hike outlook in focus",
+     "url": "https://live.euronext.com/en/financial-news/stocks-fall-dollar-rises-rate-hike-outlook-focus"
+    },
+    {
+     "label": "Yahoo Finance (NY Post): Dow plummets after inflation report",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plummets-1-100-points-172815623.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-shutdown-deadline-dec11",
+   "date": "2026-12-11",
+   "time_utc": "2026-12-10T22:00:00Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "policy",
+   "title_th": "งบรัฐบาลสหรัฐฯ หมดคืนนี้: สภาฯ ผ่านงบชั่วคราวแล้ว รอวุฒิสภาโหวต",
+   "summary_th": "9 ธ.ค. สภาผู้แทนฯ ผ่านงบชั่วคราว 344–74 ให้รัฐบาลเปิดถึง 19 มี.ค. 2027 พร้อมงบเต็มปีด้านก่อสร้างทางทหารและทหารผ่านศึก ส่วนแพ็กเกจใหญ่ของวุฒิสภา (รวม NDAA) โหวตไม่ผ่าน วุฒิสภานัดโหวตร่างของสภาฯ วันศุกร์ 11 ธ.ค. ก่อนเส้นตายเที่ยงคืน และมีรายงานว่าพรรคเดโมแครตส่งสัญญาณสนับสนุน · คำขอเงินเพิ่มให้กลาโหมกว่า 2 แสนล้านดอลลาร์สำหรับสงครามอิหร่านยังไม่อยู่ในร่างนี้",
+   "impacts": [
+    {
+     "target": "space",
+     "label_th": "หมวดอวกาศ/กลาโหม",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ถ้าผ่าน งบกลาโหมคงระดับเดิมถึง มี.ค. (ไม่ใช่การเพิ่มจริง) ถ้าไม่ผ่านจะเกิดรัฐบาลปิดที่ชะลอสัญญาจัดซื้อ"
+    },
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "รัฐบาลปิดช่วงสั้นในอดีตกระทบตลาดไม่มาก แต่จะทำให้ข้อมูลเศรษฐกิจออกล่าช้า"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร หมวดอวกาศ/กลาโหมดูอย่างเดียว ส่วนกองทุนหลักซื้อตามแผนเดิม",
+   "watch_next_th": "ผลโหวตวุฒิสภา ศุกร์ 11 ธ.ค. (เช้าวันเสาร์เวลาไทย) · เส้นตายถัดไป 19 มี.ค. 2027 ถ้าผ่าน",
+   "caveat_th": "ข้อมูลล่าสุดถึง 10 ธ.ค. ถ้าวุฒิสภาเพิ่มเงื่อนไขเรื่องอิหร่านหรือโหวตไม่ผ่าน อาจเกิดรัฐบาลปิดตั้งแต่ 12 ธ.ค.",
+   "sources": [
+    {
+     "label": "GovExec: House passes stopgap spending bill",
+     "url": "https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/417676/"
+    },
+    {
+     "label": "GV Wire (New York Times): Shutdown threat dims as Senate plans vote",
+     "url": "https://gvwire.com/2026/12/10/shutdown-threat-dims-as-senate-plans-vote-on-stopgap-spending-bill/"
+    },
+    {
+     "label": "Yahoo News: Government shutdown Dec. 2026 deadline",
+     "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-dec-2026-deadline-135457530.html"
     }
    ]
   }
