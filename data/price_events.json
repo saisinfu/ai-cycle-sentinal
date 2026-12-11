@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T10:31:05+00:00",
+ "updated_at": "2026-12-11T06:09:24+00:00",
  "rules": {
   "day_drop_pct": -7.0,
   "drawdown_pct": -20.0,
@@ -26,7 +26,7 @@
   "RKLB": false,
   "ASTS": false,
   "LMT": true,
-  "PEP": true,
+  "PEP": false,
   "MCD": false,
   "GDX": false
  },
@@ -305,6 +305,28 @@
    "drawdown_pct": -34.14,
    "title_th": "AVGO ร่วง 7.8% ในวันเดียว",
    "detail_th": "ปิดที่ 317.18 (ก่อนหน้า 344.08) ต่ำกว่าจุดสูงสุด 52 สัปดาห์ 34.1%"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "ASTS",
+   "name": "AST SpaceMobile",
+   "kind": "day_drop",
+   "value": -7.39,
+   "price": 24.93,
+   "drawdown_pct": -81.27,
+   "title_th": "ASTS ร่วง 7.4% ในวันเดียว",
+   "detail_th": "ปิดที่ 24.93 (ก่อนหน้า 26.92) ต่ำกว่าจุดสูงสุด 52 สัปดาห์ 81.3%"
+  },
+  {
+   "date": "2026-12-10",
+   "ticker": "PEP",
+   "name": "PepsiCo",
+   "kind": "drawdown",
+   "value": -21.3,
+   "price": 134.17,
+   "drawdown_pct": -21.3,
+   "title_th": "PEP ต่ำกว่าจุดสูงสุดเกิน 20%",
+   "detail_th": "ราคา 134.17 ต่ำกว่าจุดสูงสุด 52 สัปดาห์ (170.49) อยู่ 21.3%"
   }
  ]
 }
