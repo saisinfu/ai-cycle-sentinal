@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T01:08:00Z",
+ "updated_at": "2026-12-11T13:55:12Z",
  "items": [
   {
    "id": "2026-10-28-morning",
@@ -967,6 +967,20 @@
    "news_ids": [
     "2026-12-11-us-stocks-plunge-cpi-rate-fears",
     "2026-12-01-shutdown-deadline-dec11"
+   ]
+  },
+  {
+   "id": "2026-12-11-evening",
+   "date": "2026-12-11",
+   "run": "evening",
+   "time_utc": "2026-12-11T13:55:12Z",
+   "headline_th": "ช่วงค่ำไม่มีข่าวที่ต้องทำอะไร",
+   "level": "medium",
+   "text_th": "ช่วงค่ำไม่มีข่าวที่ต้องทำอะไร\nหมวด AI (KLAC −5.1% ETN −4.9% เมื่อคืน) ยังโดนความกังวลเงินทุน AI ลามถึงตลาดเอเชีย เป็นการลงทั้งกลุ่ม แผนยังซื้อตามปกติ\nดูรายละเอียดในแอป AI Sentinel · ข้อมูลตามกฎ ไม่ใช่คำแนะนำการลงทุน",
+   "news_ids": [
+    "2026-12-11-asia-ai-funding-selloff-nscale",
+    "2026-12-11-iran-peace-hopes-oil-plunge",
+    "2026-12-11-asts-pep-price-events"
    ]
   }
  ]

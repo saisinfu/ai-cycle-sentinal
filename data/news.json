@@ -1,85 +1,6 @@
 {
- "updated_at": "2026-12-11T01:08:00Z",
+ "updated_at": "2026-12-11T13:55:12Z",
  "items": [
-  {
-   "id": "2026-10-28-bot-holds-1pct",
-   "date": "2026-10-28",
-   "time_utc": "2026-10-28T07:00:00Z",
-   "run": "morning",
-   "level": "low",
-   "category": "thailand",
-   "title_th": "ธปท. คงดอกเบี้ยนโยบาย 1.00% เป็นเอกฉันท์",
-   "summary_th": "กนง. ครั้งที่ 5/2026 (28 ต.ค.) คงดอกเบี้ย 1.00% คาดเศรษฐกิจไทยปี 2026 โต 2.4% ปี 2027 โต 2.1% เงินเฟ้อ 2.1% และ 1.3% เฝ้าระวังเงินเฟ้อจากน้ำมันและสงครามตะวันออกกลาง เงินบาทอ่อนจากความคาดหวังดอกเบี้ยสหรัฐฯ ขาขึ้น",
-   "impacts": [
-    {
-     "target": "main:kkp",
-     "label_th": "KKP",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "ดอกเบี้ยต่ำคงที่ช่วยคุณภาพหนี้ แต่ส่วนต่างดอกเบี้ยของธนาคารยังแคบ"
-    }
-   ],
-   "what_to_do_th": "ไม่ต้องเปลี่ยนแผน",
-   "watch_next_th": "ประชุม กนง. ครั้งถัดไป ธ.ค. 2026",
-   "sources": [
-    {
-     "label": "Bank of Thailand · MPC 5/2026",
-     "url": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20261028-5FWvBPSf.html"
-    }
-   ]
-  },
-  {
-   "id": "2026-10-28-fomc-hold-hike-priced",
-   "date": "2026-10-28",
-   "time_utc": "2026-10-28T18:00:00Z",
-   "run": "morning",
-   "level": "high",
-   "category": "fed",
-   "title_th": "Fed คงดอกเบี้ย 3.75–4.00% (10–2) ตลาดคาดขึ้นดอกเบี้ย ธ.ค.",
-   "summary_th": "28 ต.ค. 2026 Fed คงดอกเบี้ย 3.75–4.00% ด้วยเสียง 10–2 โดย Hammack และ Cook ต้องการขึ้น 0.25% แถลงการณ์ปรับมุมมองเศรษฐกิจเป็น 'แข็งแกร่ง' และระบุว่าเงินเฟ้อยังสูง CME FedWatch ให้โอกาสขึ้นดอกเบี้ยเดือน ธ.ค. ราว 78% และ Fed จะลดจำนวนการประชุมตั้งแต่ปี 2027",
-   "impacts": [
-    {
-     "target": "finance",
-     "label_th": "การเงิน / ธนาคาร",
-     "direction": "mixed",
-     "strength": "medium",
-     "reason_th": "ดอกเบี้ยสูงช่วยรายได้ดอกเบี้ยธนาคาร แต่เพิ่มความเสี่ยงหนี้เสียและกดคะแนนนโยบาย Fed"
-    },
-    {
-     "target": "main:nasdaq",
-     "label_th": "กองทุน NASDAQ",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "หุ้นเทคโนโลยีมูลค่าสูงอ่อนไหวต่อดอกเบี้ยขาขึ้น"
-    },
-    {
-     "target": "main:gold",
-     "label_th": "ทองคำ",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "ดอกเบี้ยแท้จริงสูงขึ้นเพิ่มต้นทุนการถือทอง"
-    },
-    {
-     "target": "space",
-     "label_th": "อวกาศ",
-     "direction": "negative",
-     "strength": "low",
-     "reason_th": "หุ้นเติบโตที่ยังไม่มีกำไรถูกกดดันจากดอกเบี้ยสูง"
-    }
-   ],
-   "what_to_do_th": "ระวังความผันผวนก่อนประชุม Fed 9 ธ.ค. ไม่ต้องเปลี่ยนแผน DCA",
-   "watch_next_th": "CPI ต.ค. (กลาง พ.ย.) · ประชุม Fed 9 ธ.ค.",
-   "sources": [
-    {
-     "label": "StockAnalysis · Fed holds Oct 2026",
-     "url": "https://stockanalysis.com/news/fed-holds-rates-steady-oct-2026/"
-    },
-    {
-     "label": "Nation Thailand · Fed holds",
-     "url": "https://www.nationthailand.com/news/world/40072859"
-    }
-   ]
-  },
   {
    "id": "2026-10-30-bigtech-capex-earnings",
    "date": "2026-10-30",
@@ -5653,6 +5574,41 @@
    ]
   },
   {
+   "id": "2026-12-11-asts-pep-price-events",
+   "date": "2026-12-11",
+   "time_utc": "2026-12-10T21:00:00Z",
+   "run": "evening",
+   "level": "low",
+   "category": "market",
+   "title_th": "ASTS −7.4% และ PEP ต่ำกว่าจุดสูงสุดเกิน 20% ในวันตลาดร่วงหลัง CPI",
+   "summary_th": "10 ธ.ค. ASTS ปิด 24.93 (−7.4%) ต่ำกว่าจุดสูงสุด 52 สัปดาห์ 81% และ PEP ปิด 134.17 (−1.7%) ต่ำกว่าจุดสูงสุด 21.3% ทั้งคู่ลงในวันที่ S&P 500 ร่วง 2.9% จากความกังวลดอกเบี้ยและเงินทุน AI ไม่พบข่าวเฉพาะบริษัทที่ยืนยันได้ในวันนี้",
+   "impacts": [
+    {
+     "target": "ASTS",
+     "label_th": "AST SpaceMobile",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "หุ้นเก็งกำไรสูงมักลงแรงกว่าตลาดเมื่อดอกเบี้ยขึ้นและตลาดกลัวความเสี่ยง"
+    },
+    {
+     "target": "PEP",
+     "label_th": "PepsiCo",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "หุ้นปลอดภัยก็ถูกขายตามตลาด และดอกเบี้ยสูงลดความน่าสนใจของหุ้นปันผล"
+    }
+   ],
+   "what_to_do_th": "หมวดนี้ดูอย่างเดียว ไม่ต้องทำอะไร",
+   "watch_next_th": "",
+   "caveat_th": "ยังไม่พบข่าวเฉพาะบริษัท ถ้ามีข่าวร้ายของบริษัทออกมาภายหลัง สาเหตุอาจไม่ใช่แค่ภาวะตลาด",
+   "sources": [
+    {
+     "label": "AP (Spectrum News): The S&P 500 sinks 2.9% as inflation stays high",
+     "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+    }
+   ]
+  },
+  {
    "id": "2026-12-11-us-stocks-plunge-cpi-rate-fears",
    "date": "2026-12-11",
    "time_utc": "2026-12-10T21:30:00Z",
@@ -5756,6 +5712,106 @@
     {
      "label": "Yahoo News: Government shutdown Dec. 2026 deadline",
      "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-dec-2026-deadline-135457530.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-asia-ai-funding-selloff-nscale",
+   "date": "2026-12-11",
+   "time_utc": "2026-12-11T06:00:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "sector",
+   "title_th": "ความกังวลเงินทุน AI ลามถึงเอเชีย: Kospi/Nikkei −3~5% หุ้นชิปโดนหนัก",
+   "summary_th": "ต้นเหตุคือ Nscale (บริษัทศูนย์ข้อมูลที่ Nvidia ลงทุน) ประกาศหยุดก่อสร้างศูนย์ข้อมูลในเวสต์เวอร์จิเนียระหว่างหาเงินทุน ทำให้ตลาดกังวลว่าการลงทุน AI จะชะลอ · คืน 10 ธ.ค. หุ้นในหมวด AI ที่ถือ KLAC ปิด −5.1% และ ETN −4.9% (AVGO +2% จากงบดี) · ศุกร์ 11 ธ.ค. Kospi ลงราว 3–5.4% Nikkei −3~3.8% ไต้หวันเกือบ −4% ส่วนฟิวเจอร์สสหรัฐฯ ก่อนเปิดทรงตัวถึงบวกเล็กน้อย (Nasdaq ราว +0.4%) หลังร่วงหนักวันก่อน",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI (KLAC AVGO ETN)",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "ถ้าบริษัทศูนย์ข้อมูลหาเงินยาก คำสั่งซื้อเครื่องผลิตชิป (KLAC) และอุปกรณ์ไฟฟ้า (ETN) อาจชะลอ ตลาดจึงขายหุ้นกลุ่มนี้ก่อน"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "negative",
+     "strength": "medium",
+     "reason_th": "หุ้นเทคขนาดใหญ่ที่ลงทุน AI หนักมีน้ำหนักมากในดัชนี จึงไวต่อข่าวเงินทุน AI"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องขาย เป็นความกังวลทั้งอุตสาหกรรม ไม่ใช่ข่าวร้ายของบริษัทที่ถือโดยตรง แผนยังซื้อหมวด AI ตามปกติ และถ้าราคาย่อต่อ งบยืดหยุ่นจะซื้อเพิ่มตามกฎ (หุ้นรายตัวไม่เกิน ×1.5 และไม่เกิน 15% ของเดือน)",
+   "watch_next_th": "จันทร์ 14 ธ.ค. งบ Oracle (ตัวชี้วัดเรื่องหนี้ลงทุน AI) · ข่าวการหาเงินทุนของ Nscale และบริษัทศูนย์ข้อมูลอื่น",
+   "caveat_th": "Nscale เป็นบริษัทเดียวและอาจหาเงินได้ในไม่ช้า ถ้าบริษัทใหญ่อย่าง Microsoft หรือ Google ยืนยันงบลงทุน AI เดิม ความกังวลอาจคลายเร็ว",
+   "sources": [
+    {
+     "label": "Reuters (SRN News): Stocks slide on AI financing worries; bonds and dollar gain",
+     "url": "https://srnnews.com/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain/"
+    },
+    {
+     "label": "BBC (Yahoo Finance): Oil price falls to lowest since August; Asian stocks fall on AI concerns",
+     "url": "https://finance.yahoo.com/energy/articles/oil-price-falls-lowest-since-131902587.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-iran-peace-hopes-oil-plunge",
+   "date": "2026-12-11",
+   "time_utc": "2026-12-11T13:19:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "geopolitics",
+   "title_th": "น้ำมันดิ่ง ~6% ต่ำสุดตั้งแต่ ส.ค. หลังสภาฯ สหรัฐฯ โหวตจำกัดศึกอิหร่าน",
+   "summary_th": "10 ธ.ค. สภาผู้แทนฯ สหรัฐฯ ผ่านมติจำกัดอำนาจทำสงครามกับอิหร่าน 213–208 (ทำเนียบขาวคัดค้าน และยังต้องผ่านวุฒิสภา) วันเดียวกันรัฐสภาอิสราเอลโหวต 58–50 ให้ กาดี ไอเซนคอต เป็นนายกฯ แทนเนทันยาฮู ซึ่งไม่หนุนการโจมตีอิหร่านในระยะใกล้ · ศุกร์ 11 ธ.ค. น้ำมันเบรนต์ลงถึง 6% ต่ำกว่า $85 ต่ำสุดตั้งแต่ ส.ค. แต่ยังสูงกว่าราว $72 ก่อนสงคราม",
+   "impacts": [
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "น้ำมันถูกลงช่วยลดเงินเฟ้อและต้นทุนธุรกิจ อาจลดแรงกดดันให้ Fed ขึ้นดอกเบี้ยต่อ"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ความเสี่ยงสงครามที่ลดลงอาจลดแรงซื้อทอง แต่เงินเฟ้อที่ชะลอก็อาจลดแรงกดดันจากดอกเบี้ย ผลสุทธิยังไม่ชัด"
+    },
+    {
+     "target": "main:kkp",
+     "label_th": "KKP",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "ไทยนำเข้าน้ำมันสุทธิ น้ำมันถูกลงช่วยเศรษฐกิจไทยและหุ้นไทยทางอ้อม"
+    },
+    {
+     "target": "space",
+     "label_th": "หมวดอวกาศ/กลาโหม",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ถ้าสงครามสงบ ความต้องการงบกลาโหมพิเศษอาจลดลง"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องเปลี่ยนแผน ซื้อตามปกติ หมวดอวกาศ/กลาโหมดูอย่างเดียว ไม่ต้องทำอะไร",
+   "watch_next_th": "ท่าทีวุฒิสภาและทำเนียบขาวต่อมติสงครามอิหร่าน · สถานการณ์ช่องแคบฮอร์มุซ · นโยบายรัฐบาลใหม่ของอิสราเอล",
+   "caveat_th": "ตลาดกำลังคาดการณ์ว่าอาจมีสันติภาพ ไม่ใช่สันติภาพจริง มติสภาฯ อาจถูกวีโต้ และถ้าเกิดเหตุในช่องแคบฮอร์มุซอีก น้ำมันอาจพุ่งกลับได้เร็ว",
+   "sources": [
+    {
+     "label": "Reuters (Euronext): Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+     "url": "https://live.euronext.com/en/financial-news/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster"
+    },
+    {
+     "label": "BBC (Yahoo Finance): Oil price falls to lowest since August on US-Iran war peace hopes",
+     "url": "https://finance.yahoo.com/energy/articles/oil-price-falls-lowest-since-131902587.html"
+    },
+    {
+     "label": "AFP (The Star): Eisenkot ousts Netanyahu as PM",
+     "url": "https://www.thestar.com.my/news/world/2026/12/11/eisenkot-ousts-netanyahu-as-pm-promising-039new-chapter039-for-israel"
+    },
+    {
+     "label": "Jewish Insider: House passes Iran war powers resolution",
+     "url": "https://jewishinsider.com/2026/12/house-passes-war-powers-resolution-iran-falling-gop-support/"
     }
    ]
   }
