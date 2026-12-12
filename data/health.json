@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T01:07:19Z",
+ "updated_at": "2026-12-12T01:40:00Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1571,6 +1571,57 @@
      "key": "prices",
      "label": "Yahoo Finance (data/market.json)",
      "url": "https://finance.yahoo.com/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-12",
+   "indicators": {
+    "lly_revenue_growth_yoy_pct": 39.0,
+    "unh_medical_care_ratio_pct": 88.4,
+    "isrg_procedure_growth_yoy_pct": 14.0,
+    "hc_policy_risk": 7.5,
+    "healthcare_jobs_growth_yoy_pct": 2.0
+   },
+   "confidence": {
+    "glp1_demand": "low",
+    "insurer_cost": "low",
+    "surgery_volume": "low",
+    "policy_risk": "low",
+    "hc_jobs": "medium",
+    "prices": "high"
+   },
+   "notes_th": {
+    "glp1_demand": "เสาร์ 12 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · Eli Lilly รายได้ไตรมาส 3/2026 +39% เทียบปีก่อน (ประกาศ 29 ต.ค.)",
+    "insurer_cost": "เสาร์ 12 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · UnitedHealth สัดส่วนค่ารักษาไตรมาส 3/2026 = 88.4%",
+    "surgery_volume": "เสาร์ 12 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · Intuitive Surgical ผ่าตัด da Vinci ไตรมาส 3/2026 โตราว 14%",
+    "policy_risk": "เสาร์ 12 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · คงไว้ 7.5/10 ไม่พบนโยบายใหม่ในสัปดาห์นี้ ยังค้าง: ข้อเสนอ CMS เรื่อง Medicare Advantage คดี UnitedHealth ฟ้อง CMS และราคายาเจรจารอบ 3",
+    "hc_jobs": "การจ้างงานสาธารณสุขและสังคมสงเคราะห์ พ.ย. 2026 = 24.02 ล้านคน +2.0% เทียบปีก่อน (BLS ประกาศ 4 ธ.ค. เดือนนี้เพิ่ม 24,500 คน) จากเดิม +2.21% (ต.ค.) ชะลอลงเล็กน้อย",
+    "prices": "ราคาปิดพฤหัส 10 ธ.ค. (Yahoo Finance) ราคาปิดศุกร์ 11 ธ.ค. ยังไม่เข้าระบบในรอบนี้ (คืนศุกร์ S&P 500 +0.28% Nasdaq +1.09% ดัชนีชิป +4.2% น้ำมัน WTI −6% ตาม investingLive): LLY $1,369.98 (-2.68% วันที่ 10/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -5.09%) · ISRG $395.64 (-4.12% วันที่ 10/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -33.26%) · UNH $346.02 (-3.80% วันที่ 10/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -20.70%)"
+   },
+   "prices": {
+    "LLY": 1369.98,
+    "ISRG": 395.64,
+    "UNH": 346.02
+   },
+   "prices_as_of": "2026-12-10",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "market",
+     "label": "investingLive: Americas wrap 11 Dec (ราคาปิดศุกร์)",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/"
+    },
+    {
+     "key": "hc_jobs",
+     "label": "BLS Employment Situation (4 ธ.ค.)",
+     "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm?dec4=1"
     }
    ],
    "created_by": "claude",

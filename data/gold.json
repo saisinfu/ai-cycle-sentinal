@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T01:07:19Z",
+ "updated_at": "2026-12-12T01:40:00Z",
  "readings": [
   {
    "date": "2026-11-20",
@@ -1318,6 +1318,76 @@
      "key": "news",
      "label": "Reuters (Euronext): Stocks fall, dollar rises",
      "url": "https://live.euronext.com/en/financial-news/stocks-fall-dollar-rises-rate-hike-outlook-focus"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-12",
+   "indicators": {
+    "real_yield_10y_pct": 2.81,
+    "usd_index_change_3m_pct": 6.1,
+    "central_bank_gold_tonnes_q": 321.2,
+    "gold_etf_flows_tonnes_1m": -21,
+    "breakeven_inflation_10y_pct": 2.13,
+    "gold_usd_oz": 3745.8,
+    "usd_thb": 33.9,
+    "thai_gold_bar_sell_thb": 60700
+   },
+   "confidence": {
+    "real_yield": "high",
+    "dollar": "high",
+    "central_banks": "low",
+    "etf_flows": "high",
+    "inflation_expect": "low",
+    "prices": "high",
+    "gold_thai": "low"
+   },
+   "notes_th": {
+    "real_yield": "ดอกเบี้ยแท้จริง 10 ปีสหรัฐฯ 2.81% (FRED 9 ธ.ค.) จากเดิม 2.88% (8 ธ.ค.) ลดลงเล็กน้อย แต่ยังเกินเกณฑ์ 2.5% กดดันราคาทอง",
+    "dollar": "ดัชนีดอลลาร์ (DXY) 105.15 (11 ธ.ค. Yahoo) เทียบ 3 เดือนก่อน 99.12 = +6.1% จากเดิม +5.7% · คืนศุกร์ดอลลาร์อ่อนลงเทียบสกุลหลัก (investingLive)",
+    "central_banks": "เสาร์ 12 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · ธนาคารกลางทั่วโลกซื้อทองสุทธิไตรมาส 3/2026 = 321.2 ตัน (WGC) +42% เทียบปีก่อน ตัวเลขไตรมาส 4 ออกปลาย ม.ค.",
+    "etf_flows": "กองทุนทองทั่วโลก พ.ย. 2026 ไหลออก 21 ตัน (−1.6 พันล้านดอลลาร์, WGC) จากเดิมไหลเข้า 19 ตัน (ต.ค.) ยุติการไหลเข้า 4 เดือนติด ส่วนใหญ่จากอเมริกาเหนือและยุโรป",
+    "inflation_expect": "เสาร์ 12 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · เงินเฟ้อคาดการณ์ 10 ปีสหรัฐฯ 2.13% (FRED 8 ธ.ค.) เปิดหน้าข้อมูลล่าสุดไม่ได้",
+    "prices": "ราคาปิดพฤหัส 10 ธ.ค. (Yahoo Finance) ราคาปิดศุกร์ 11 ธ.ค. ยังไม่เข้าระบบในรอบนี้ (คืนศุกร์ S&P 500 +0.28% Nasdaq +1.09% ดัชนีชิป +4.2% น้ำมัน WTI −6% ตาม investingLive): GLD $338.14 (-4.13% วันที่ 10/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -31.81%) · GDX $78.49 (-6.86% วันที่ 10/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -32.24%)",
+    "gold_thai": "ทองโลก (GC=F) $3,745.8/ออนซ์ (ปิด 10 ธ.ค. Yahoo) จากเดิม $3,801.8 · ศุกร์ 11 ธ.ค. ทองฟื้นขึ้นราว 1% แถว $3,730–3,750 (investingLive/Yahoo) ขณะดอลลาร์อ่อนลง · เงินบาท 33.90 บาท/ดอลลาร์ (11 ธ.ค.) แทบไม่เปลี่ยน · ทองแท่งไทยขายออก 60,700 บาท (ปิดตลาด 9 ธ.ค. สมาคมค้าทองคำ ผ่าน PPTV) จากเดิม 60,650 ยังไม่ได้ราคา 10–12 ธ.ค. ความเชื่อมั่นต่ำ · สำหรับคนถือทองในไทย: ราคาทองไทยขึ้นกับทั้งราคาทองโลกและค่าเงินบาท สัปดาห์นี้ทองโลกลงแต่บาทนิ่ง ราคาในไทยจึงอ่อนลงตาม ส่วนศุกร์ทองโลกฟื้นเล็กน้อย"
+   },
+   "prices": {
+    "GLD": 338.14,
+    "GDX": 78.49
+   },
+   "prices_as_of": "2026-12-10",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "market",
+     "label": "investingLive: Americas wrap 11 Dec (ราคาปิดศุกร์)",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/"
+    },
+    {
+     "key": "real_yield",
+     "label": "FRED DFII10",
+     "url": "https://fred.stlouisfed.org/graph/?id=DFII10"
+    },
+    {
+     "key": "etf_flows",
+     "label": "WGC: Gold ETF flows Nov 2026",
+     "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
+    },
+    {
+     "key": "central_banks",
+     "label": "WGC Gold Demand Trends Q3 2026",
+     "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks"
+    },
+    {
+     "key": "gold_thai",
+     "label": "PPTV: ราคาทองปิดตลาด 9 ธ.ค.",
+     "url": "https://www.pptvhd36.com/news/Wealth/288453"
     }
    ],
    "created_by": "claude",

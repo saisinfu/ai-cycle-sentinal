@@ -1,140 +1,6 @@
 {
- "updated_at": "2026-12-11T13:55:12Z",
+ "updated_at": "2026-12-12T01:45:00Z",
  "items": [
-  {
-   "id": "2026-10-30-bigtech-capex-earnings",
-   "date": "2026-10-30",
-   "time_utc": "2026-10-30T20:00:00Z",
-   "run": "morning",
-   "level": "high",
-   "category": "earnings",
-   "title_th": "งบบริษัทเทคใหญ่: ลงทุน AI สูง กระแสเงินสดติดลบ หุ้นเทคร่วง",
-   "summary_th": "ปลาย ต.ค. 2026 Alphabet ร่วงกว่า 12% (29 ต.ค.) และ 30 ต.ค. Intel −28.6% จากคาดการณ์กำไรอ่อน Amazon มีกระแสเงินสดอิสระ 12 เดือน −$42.4 พันล้าน จากงบลงทุน $94.8 พันล้าน S&P 500 −1.8% Nasdaq −2.9% แย่สุดตั้งแต่ มิ.ย. ตลาดเข้าสู่โหมด 'ต้องเห็นผลตอบแทนก่อน' ของการลงทุน AI",
-   "impacts": [
-    {
-     "target": "ai",
-     "label_th": "ชิป / AI",
-     "direction": "mixed",
-     "strength": "high",
-     "reason_th": "งบลงทุนที่สูงยังหนุนความต้องการชิปและระบบไฟฟ้า แต่ความกังวลเรื่องผลตอบแทนทำให้หุ้น AI ถูกเทขาย"
-    },
-    {
-     "target": "AVGO",
-     "label_th": "Broadcom",
-     "direction": "mixed",
-     "strength": "medium",
-     "reason_th": "ลูกค้าคลาวด์ยังลงทุนชิปสั่งทำ แต่ราคาหุ้นถูกกดจากความกังวลรอบการลงทุน"
-    },
-    {
-     "target": "KLAC",
-     "label_th": "KLA",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "หุ้นอุปกรณ์ผลิตชิปผันผวนแรงตามมุมมองรอบการลงทุน"
-    },
-    {
-     "target": "main:nasdaq",
-     "label_th": "กองทุน NASDAQ",
-     "direction": "negative",
-     "strength": "high",
-     "reason_th": "บริษัทเทคใหญ่มีน้ำหนักสูงในดัชนี"
-    }
-   ],
-   "what_to_do_th": "ไม่ต้องขาย แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเมื่อราคาย่อ ค่าลงทุน/รายได้คลาวด์ในแอปคงที่ 1.58 เท่า",
-   "watch_next_th": "งบ Nvidia ปลาย พ.ย.",
-   "sources": [
-    {
-     "label": "AP via AJC · Oct 30",
-     "url": "https://www.ajc.com/news/2026/10/wall-street-tumbles-to-its-worst-day-since-june-after-the-sell-off-for-tech-stocks-deepens/"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-03-bkng-q3-ftc",
-   "date": "2026-11-03",
-   "time_utc": "2026-11-03T21:00:00Z",
-   "run": "morning",
-   "level": "medium",
-   "category": "earnings",
-   "title_th": "Booking งบ Q3: คืนห้องพัก +6.7% แต่โดน FTC และคาด Q4 อ่อน",
-   "summary_th": "Booking Holdings รายงานไตรมาส 3/2026 (3 พ.ย.) จำนวนคืนห้องพัก +6.7% แต่ตัดรายได้ $900 ล้านและตั้งสำรองขาดทุน $100 ล้านจากกรณี FTC และคาดไตรมาส 4 คืนห้องพักโตเพียง 1–3% จากผลกระทบการเดินทางในตะวันออกกลาง หุ้น BKNG ลง 4.8% วันที่ 6 พ.ย.",
-   "impacts": [
-    {
-     "target": "BKNG",
-     "label_th": "Booking",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "การเติบโตชะลอและค่าใช้จ่ายทางกฎหมายกดกำไร"
-    },
-    {
-     "target": "travel",
-     "label_th": "ท่องเที่ยว",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "ความต้องการเดินทางยังโต แต่ช้าลงในไตรมาส 4"
-    }
-   ],
-   "what_to_do_th": "ไม่ต้องขาย DCA ต่อตามน้ำหนักของหมวดท่องเที่ยว",
-   "watch_next_th": "",
-   "sources": [
-    {
-     "label": "Finsee · Booking Q3 2026",
-     "url": "https://finsee.ai/earnings/bkng/2026/q3/en/"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-04-midterm-democratic-sweep",
-   "date": "2026-11-04",
-   "time_utc": "2026-11-04T21:00:00Z",
-   "run": "morning",
-   "level": "medium",
-   "category": "election",
-   "title_th": "เดโมแครตชนะเลือกตั้งกลางเทอม คุมทั้งสภาล่างและวุฒิสภา",
-   "summary_th": "ผลเลือกตั้ง 3 พ.ย. 2026 พรรคเดโมแครตชนะคุมทั้งสองสภา วันที่ 4 พ.ย. ดาวโจนส์ +3.03% S&P 500 +1.58% และน้ำมันดิบสหรัฐฯ ร่วงกว่า 8% เหลือ $88.12 เพราะตลาดคาดว่าแรงกดดันเรื่องสงครามอิหร่านและเงินเฟ้อจะเปลี่ยนนโยบาย แต่วันต่อมาตลาดกลับกังวลเรื่องการคุมเข้ม AI แทน",
-   "impacts": [
-    {
-     "target": "travel",
-     "label_th": "ท่องเที่ยว",
-     "direction": "positive",
-     "strength": "low",
-     "reason_th": "น้ำมันที่ถูกลงช่วยลดต้นทุนสายการบินและค่าเดินทาง"
-    },
-    {
-     "target": "space",
-     "label_th": "อวกาศ / กลาโหม",
-     "direction": "mixed",
-     "strength": "medium",
-     "reason_th": "สภาเดโมแครตอาจทำให้การเพิ่มงบกลาโหมก้อนใหญ่ผ่านยากขึ้น แต่ความต้องการด้านความมั่นคงยังสูง"
-    },
-    {
-     "target": "health",
-     "label_th": "สุขภาพ",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "อาจมีแรงกดดันเรื่องราคายาและประกันมากขึ้นในปีหน้า"
-    },
-    {
-     "target": "ai",
-     "label_th": "ชิป / AI",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "ตลาดกังวลการตรวจสอบ AI และการชะลอสร้างศูนย์ข้อมูลเพราะค่าไฟ"
-    }
-   ],
-   "what_to_do_th": "ไม่ต้องเปลี่ยนแผน ผลการเลือกตั้งมีผลระยะยาวผ่านนโยบาย DCA ต่อตามน้ำหนักเดิม",
-   "watch_next_th": "เส้นตายงบประมาณสหรัฐฯ 11 ธ.ค. และสภาชุดใหม่เริ่ม ม.ค. 2027",
-   "sources": [
-    {
-     "label": "StockTitan · Nov 4",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-4-2026"
-    },
-    {
-     "label": "Reuters via Devdiscourse",
-     "url": "https://www.devdiscourse.com/article/international/4001634-democratic-sweep-adds-new-twist-to-markets-iran-ai-and-debt-worries"
-    }
-   ]
-  },
   {
    "id": "2026-11-05-ai-selloff-crash",
    "date": "2026-11-05",
@@ -5673,49 +5539,6 @@
    ]
   },
   {
-   "id": "2026-12-01-shutdown-deadline-dec11",
-   "date": "2026-12-11",
-   "time_utc": "2026-12-10T22:00:00Z",
-   "run": "morning",
-   "level": "medium",
-   "category": "policy",
-   "title_th": "งบรัฐบาลสหรัฐฯ หมดคืนนี้: สภาฯ ผ่านงบชั่วคราวแล้ว รอวุฒิสภาโหวต",
-   "summary_th": "9 ธ.ค. สภาผู้แทนฯ ผ่านงบชั่วคราว 344–74 ให้รัฐบาลเปิดถึง 19 มี.ค. 2027 พร้อมงบเต็มปีด้านก่อสร้างทางทหารและทหารผ่านศึก ส่วนแพ็กเกจใหญ่ของวุฒิสภา (รวม NDAA) โหวตไม่ผ่าน วุฒิสภานัดโหวตร่างของสภาฯ วันศุกร์ 11 ธ.ค. ก่อนเส้นตายเที่ยงคืน และมีรายงานว่าพรรคเดโมแครตส่งสัญญาณสนับสนุน · คำขอเงินเพิ่มให้กลาโหมกว่า 2 แสนล้านดอลลาร์สำหรับสงครามอิหร่านยังไม่อยู่ในร่างนี้",
-   "impacts": [
-    {
-     "target": "space",
-     "label_th": "หมวดอวกาศ/กลาโหม",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "ถ้าผ่าน งบกลาโหมคงระดับเดิมถึง มี.ค. (ไม่ใช่การเพิ่มจริง) ถ้าไม่ผ่านจะเกิดรัฐบาลปิดที่ชะลอสัญญาจัดซื้อ"
-    },
-    {
-     "target": "main:sp500",
-     "label_th": "กองทุน S&P 500",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "รัฐบาลปิดช่วงสั้นในอดีตกระทบตลาดไม่มาก แต่จะทำให้ข้อมูลเศรษฐกิจออกล่าช้า"
-    }
-   ],
-   "what_to_do_th": "ไม่ต้องทำอะไร หมวดอวกาศ/กลาโหมดูอย่างเดียว ส่วนกองทุนหลักซื้อตามแผนเดิม",
-   "watch_next_th": "ผลโหวตวุฒิสภา ศุกร์ 11 ธ.ค. (เช้าวันเสาร์เวลาไทย) · เส้นตายถัดไป 19 มี.ค. 2027 ถ้าผ่าน",
-   "caveat_th": "ข้อมูลล่าสุดถึง 10 ธ.ค. ถ้าวุฒิสภาเพิ่มเงื่อนไขเรื่องอิหร่านหรือโหวตไม่ผ่าน อาจเกิดรัฐบาลปิดตั้งแต่ 12 ธ.ค.",
-   "sources": [
-    {
-     "label": "GovExec: House passes stopgap spending bill",
-     "url": "https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/417676/"
-    },
-    {
-     "label": "GV Wire (New York Times): Shutdown threat dims as Senate plans vote",
-     "url": "https://gvwire.com/2026/12/10/shutdown-threat-dims-as-senate-plans-vote-on-stopgap-spending-bill/"
-    },
-    {
-     "label": "Yahoo News: Government shutdown Dec. 2026 deadline",
-     "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-dec-2026-deadline-135457530.html"
-    }
-   ]
-  },
-  {
    "id": "2026-12-11-asia-ai-funding-selloff-nscale",
    "date": "2026-12-11",
    "time_utc": "2026-12-11T06:00:00Z",
@@ -5812,6 +5635,173 @@
     {
      "label": "Jewish Insider: House passes Iran war powers resolution",
      "url": "https://jewishinsider.com/2026/12/house-passes-war-powers-resolution-iran-falling-gop-support/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-shutdown-deadline-dec11",
+   "date": "2026-12-12",
+   "time_utc": "2026-12-11T19:30:00Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "policy",
+   "title_th": "วุฒิสภาโหวตเปิดทางงบชั่วคราว 85–14 รอผลโหวตสุดท้าย เลี่ยงรัฐบาลปิด",
+   "summary_th": "ศุกร์ 11 ธ.ค. วุฒิสภาสหรัฐฯ โหวตเปิดทางร่างงบชั่วคราวของสภาฯ 85–14 (ต้องการ 60) ให้รัฐบาลมีงบถึง 19 มี.ค. 2027 ผลโหวตขั้นสุดท้ายยังไม่ยืนยัน ณ เช้าวันเสาร์เวลาไทย ถ้าล่าช้าอาจเกิดรัฐบาลปิดช่วงสั้นมาก · NDAA และงบเพิ่มกลาโหมสำหรับสงครามอิหร่านไม่อยู่ในร่างนี้ ผู้นำวุฒิสภาไม่มั่นใจว่าจะผ่านก่อนคริสต์มาส",
+   "impacts": [
+    {
+     "target": "space",
+     "label_th": "หมวดอวกาศ/กลาโหม",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "งบกลาโหมคงระดับเดิมถึง มี.ค. (ไม่ใช่การเพิ่มจริง) และงบเพิ่มยังไม่มา"
+    },
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ถ้าผ่าน ความเสี่ยงรัฐบาลปิดหมดไปถึง มี.ค. ถ้าปิดช่วงสั้นในอดีตกระทบตลาดน้อย"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร หมวดอวกาศ/กลาโหมดูอย่างเดียว ส่วนกองทุนหลักซื้อตามแผนเดิม",
+   "watch_next_th": "ผลโหวตสุดท้ายของวุฒิสภาและการลงนามของประธานาธิบดี · เส้นตายถัดไป 19 มี.ค. 2027",
+   "caveat_th": "ข้อมูลถึงบ่ายวันศุกร์ตามเวลาสหรัฐฯ ถ้าข้อพิพาทเรื่องเวลาออมแสงทำให้การโหวตเลื่อน อาจเกิดรัฐบาลปิดชั่วคราวช่วงสุดสัปดาห์",
+   "sources": [
+    {
+     "label": "ABC News: Senate advances funding in key test vote",
+     "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+    },
+    {
+     "label": "GovExec: Stopgap clears early Senate vote",
+     "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+    },
+    {
+     "label": "AJP: U.S. Senate moves to avert shutdown",
+     "url": "https://www.ajupress.com/view/20261212080901890"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-fed-officials-signal-more-hikes",
+   "date": "2026-12-12",
+   "time_utc": "2026-12-11T20:00:00Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "fed",
+   "title_th": "กรรมการ Fed ส่งสัญญาณขึ้นดอกเบี้ยต่อ ตลาดคาดขึ้นเดือน ม.ค. ราว 75%",
+   "summary_th": "ศุกร์ 11 ธ.ค. หลัง Fed ขึ้นดอกเบี้ยเป็น 4.00–4.25% เมื่อ 9 ธ.ค. Lisa Cook กล่าวว่าอาจต้องขึ้นอีก 2–3 ครั้ง Waller ว่าการขึ้น 0.25% เป็นสัญญาณเข้มงวดที่แทบล็อกการขึ้นเดือน ม.ค. (ตลาดให้โอกาสราว 75%) ส่วน Goolsbee เตือนว่าเงินเฟ้อหยุดลดลง · ผลตอบแทนพันธบัตร 10 ปีกลับลดลงเล็กน้อยเหลือราว 4.90%",
+   "impacts": [
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ดอกเบี้ยสูงนานกดมูลค่าหุ้นเติบโต แต่ตลาดรับรู้แนวโน้มนี้ไปมากแล้วหลังวันประชุม"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ดอกเบี้ยแท้จริงสูงทำให้การถือทองที่ไม่มีดอกผลเสียเปรียบ"
+    },
+    {
+     "target": "finance",
+     "label_th": "หมวดการเงิน",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ดอกเบี้ยสูงช่วยรายได้ดอกเบี้ยของธนาคาร แต่เพิ่มความเสี่ยงหนี้เสีย"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร ซื้อตามแผนเดิม อาจผันผวนช่วงก่อนประชุม Fed เดือน ม.ค.",
+   "watch_next_th": "ประชุม Fed ปลาย ม.ค. 2027 · CPI ธ.ค. กลางเดือน ม.ค.",
+   "caveat_th": "ถ้าน้ำมันที่ลดลงแรงทำให้เงินเฟ้อชะลอเร็ว Fed อาจไม่ต้องขึ้นดอกเบี้ยเท่าที่พูด",
+   "sources": [
+    {
+     "label": "investingLive: Americas wrap 11 Dec",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/"
+    },
+    {
+     "label": "Yahoo Finance: Stock market today 11 Dec",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-stocks-rebound-chips-oil-slump",
+   "date": "2026-12-12",
+   "time_utc": "2026-12-11T21:30:00Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "market",
+   "title_th": "คืนศุกร์หุ้นชิปเด้ง +4.2% น้ำมันดิ่ง 6% แต่ทั้งสัปดาห์ S&P 500 −3.2%",
+   "summary_th": "ศุกร์ 11 ธ.ค. S&P 500 ปิด +0.28% ที่ 7,066.17 Nasdaq +1.09% แต่ Dow −0.31% ดัชนีหุ้นชิปฟื้น +4.2% หลังร่วง 4.7% วันก่อน (Broadcom ขึ้นราว 6–9% ระหว่างวัน) · น้ำมัน WTI −6% เหลือราว $77 หลังข่าวลดความตึงเครียดอิหร่าน ทำให้หุ้นพลังงานลง 4.9% · ทั้งสัปดาห์ S&P 500 −3.2% Nasdaq −2.5% แย่สุดตั้งแต่ 20 พ.ย. ส่วน VIX ลดลงมาราว 23",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI (KLAC AVGO ETN)",
+     "direction": "positive",
+     "strength": "medium",
+     "reason_th": "แรงขายหุ้น AI หยุดชั่วคราว หุ้นชิปฟื้นเกือบเท่าที่ร่วงวันพฤหัส โดย Broadcom นำ แต่ความกังวลเรื่องเงินทุนดาต้าเซ็นเตอร์ยังไม่หายไป"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "หุ้นเทคและชิปฟื้น แต่ทั้งสัปดาห์ยังติดลบ"
+    },
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ดัชนีขึ้นเล็กน้อยเพราะเทคชดเชยหุ้นพลังงานที่ลงตามน้ำมัน ยังห่างจุดสูงสุดเกือบ 10%"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร ซื้อตามแผนปกติ ถ้าราคาย่อต่อ แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเองตามกฎ",
+   "watch_next_th": "จันทร์ 14 ธ.ค. งบ Oracle (ตัวชี้วัดเรื่องหนี้ลงทุน AI) · ผลประมูลไฟฟ้า PJM ปลาย ธ.ค.",
+   "caveat_th": "การเด้งวันเดียวหลังขายหนักอาจไม่ยั่งยืน ถ้างบ Oracle ทำให้กังวลเรื่องเงินทุน AI อีก หุ้นชิปอาจลงต่อ",
+   "sources": [
+    {
+     "label": "investingLive: Americas wrap 11 Dec",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/"
+    },
+    {
+     "label": "Reuters via MarketScreener: Wall St bounces back",
+     "url": "https://www.marketscreener.com/news/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery-ce7850d9d98cf726"
+    },
+    {
+     "label": "Yahoo Finance: Stock market today 11 Dec",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-gold-etf-outflow-november",
+   "date": "2026-12-12",
+   "time_utc": "2026-12-12T01:00:00Z",
+   "run": "morning",
+   "level": "low",
+   "category": "market",
+   "title_th": "กองทุนทองทั่วโลกเงินไหลออก พ.ย. 21 ตัน ยุติไหลเข้า 4 เดือนติด",
+   "summary_th": "สภาทองคำโลก (WGC) รายงานว่า พ.ย. 2026 กองทุน ETF ทองทั่วโลกมีเงินไหลออก 1.6 พันล้านดอลลาร์ (ทองลดลง 21 ตัน เหลือ 4,254 ตัน) ส่วนใหญ่จากอเมริกาเหนือและยุโรป หลังไหลเข้าติดต่อกัน 4 เดือน ทั้งปีนี้ยังไหลเข้าสุทธิราว 225 ตัน",
+   "impacts": [
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "แรงซื้อจากนักลงทุนกองทุนชะลอลง ในช่วงที่ดอลลาร์แข็งและดอกเบี้ยแท้จริงสูง"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร ทองในพอร์ตหลักซื้อตามแผน ถ้าราคาย่อ แผนงบยืดหยุ่นจะซื้อเพิ่มเอง",
+   "watch_next_th": "ตัวเลข ETF ทอง ธ.ค. ต้นเดือน ม.ค. · ธนาคารกลางซื้อทองไตรมาส 4 ปลาย ม.ค.",
+   "caveat_th": "การไหลออกเดือนเดียวยังเล็กเมื่อเทียบทั้งปี และธนาคารกลางยังซื้อทองมาก",
+   "sources": [
+    {
+     "label": "World Gold Council: Gold ETF flows Nov 2026",
+     "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
     }
    ]
   }

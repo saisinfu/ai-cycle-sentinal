@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T13:55:12Z",
+ "updated_at": "2026-12-12T01:45:00Z",
  "items": [
   {
    "id": "2026-10-28-morning",
@@ -981,6 +981,21 @@
     "2026-12-11-asia-ai-funding-selloff-nscale",
     "2026-12-11-iran-peace-hopes-oil-plunge",
     "2026-12-11-asts-pep-price-events"
+   ]
+  },
+  {
+   "id": "2026-12-12-morning",
+   "date": "2026-12-12",
+   "run": "morning",
+   "time_utc": "2026-12-12T01:45:00Z",
+   "headline_th": "วันนี้ไม่มีเรื่องต้องทำ ทุกอย่างเป็นไปตามแผน",
+   "level": "medium",
+   "text_th": "วันนี้ไม่มีเรื่องต้องทำ ทุกอย่างเป็นไปตามแผน\nคืนศุกร์หุ้นชิปเด้ง +4.2% (Broadcom นำ) น้ำมัน −6% แต่ทั้งสัปดาห์ S&P 500 −3.2% · กรรมการ Fed ส่งสัญญาณขึ้นดอกเบี้ยต่อ ตลาดคาดขึ้นเดือน ม.ค. ราว 75%\nชิป/AI 53 เตือนล่วงหน้า\nดูรายละเอียดในแอป AI Sentinel · ข้อมูลตามกฎ ไม่ใช่คำแนะนำการลงทุน",
+   "news_ids": [
+    "2026-12-12-stocks-rebound-chips-oil-slump",
+    "2026-12-12-fed-officials-signal-more-hikes",
+    "2026-12-12-gold-etf-outflow-november",
+    "2026-12-01-shutdown-deadline-dec11"
    ]
   }
  ]

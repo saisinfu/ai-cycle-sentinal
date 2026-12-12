@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T01:07:19Z",
+ "updated_at": "2026-12-12T01:40:00Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1726,6 +1726,67 @@
      "key": "news",
      "label": "AP: S&P 500 sinks 2.9% as inflation stays high",
      "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-12",
+   "indicators": {
+    "defense_budget_score": 4.5,
+    "geopolitical_risk_index": 115.8,
+    "orbital_launches_ytd_growth_pct": -2.4,
+    "rklb_backlog_growth_yoy_pct": 225.0,
+    "us10y_change_3m_pp": -0.01
+   },
+   "confidence": {
+    "defense_budget": "low",
+    "gpr": "low",
+    "launches": "low",
+    "rklb_backlog": "low",
+    "rates": "high",
+    "prices": "high"
+   },
+   "notes_th": {
+    "defense_budget": "คงไว้ 4.5/10 · ศุกร์ 11 ธ.ค. วุฒิสภาโหวตเปิดทางร่างงบชั่วคราวของสภาฯ 85–14 (งบถึง 19 มี.ค. 2027) ผลโหวตขั้นสุดท้ายยังไม่ยืนยัน ณ เวลาตรวจ · NDAA และงบเพิ่มกลาโหมไม่อยู่ในร่างนี้ ผู้นำวุฒิสภาไม่มั่นใจว่างบเพิ่มจะผ่านก่อนคริสต์มาส",
+    "gpr": "เสาร์ 12 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · เปิดหน้า GPR ไม่ได้ในรอบนี้ ใช้ค่าเดิม ≈115.8",
+    "launches": "เสาร์ 12 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · คงไว้ −2.4% (ถึง 29 พ.ย.) · Orbitalradar นับการปล่อยปี 2026 ได้ 291 ครั้งถึง 7 ธ.ค. (ทั้งปี 2025 = 330) แต่ไม่มีตัวเลขช่วงเดียวกันของปีก่อนให้เทียบ",
+    "rklb_backlog": "เสาร์ 12 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · Rocket Lab backlog ไตรมาส 3/2026 ≈ $3.57 พันล้าน +225% เทียบปีก่อน · 8 ธ.ค. ได้สัญญา NASA ดาวเทียม GDC มูลค่าสูงสุด $36.8 ล้าน (เล็กเมื่อเทียบ backlog)",
+    "rates": "ผลตอบแทนพันธบัตรสหรัฐฯ 10 ปี 4.93% (ปิด 10 ธ.ค. Yahoo) เทียบ 3 เดือนก่อน 4.94% = -0.01 จุด จากเดิม +0.10 · ศุกร์ 11 ธ.ค. ลงต่อราว 4.90%",
+    "prices": "ราคาปิดพฤหัส 10 ธ.ค. (Yahoo Finance) ราคาปิดศุกร์ 11 ธ.ค. ยังไม่เข้าระบบในรอบนี้ (คืนศุกร์ S&P 500 +0.28% Nasdaq +1.09% ดัชนีชิป +4.2% น้ำมัน WTI −6% ตาม investingLive): LMT $618.35 (-0.56% วันที่ 10/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -8.62%) · RKLB $56.67 (-2.39% วันที่ 10/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -62.28%) · ASTS $24.93 (-7.39% วันที่ 10/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -81.27%)"
+   },
+   "prices": {
+    "LMT": 618.35,
+    "RKLB": 56.67,
+    "ASTS": 24.93
+   },
+   "prices_as_of": "2026-12-10",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "market",
+     "label": "investingLive: Americas wrap 11 Dec (ราคาปิดศุกร์)",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/"
+    },
+    {
+     "key": "defense_budget",
+     "label": "ABC News: Senate advances funding 85-14",
+     "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+    },
+    {
+     "key": "launches",
+     "label": "Orbitalradar launch database 2026",
+     "url": "https://orbitalradar.com/launch-database/year/2026"
+    },
+    {
+     "key": "rklb_backlog",
+     "label": "Rocket Lab: NASA GDC contract",
+     "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/nasa-selects-rocket-lab-build-launch-and-operate-gdc-spacecraft"
     }
    ],
    "created_by": "claude",

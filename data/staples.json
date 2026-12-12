@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T01:07:19Z",
+ "updated_at": "2026-12-12T01:40:00Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1616,6 +1616,62 @@
      "key": "costco_comps",
      "label": "Costco November sales results (Finviz)",
      "url": "https://finviz.com/news/429396/costco-wholesale-corporation-reports-november-sales-results"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-12",
+   "indicators": {
+    "consumer_sentiment": 55.7,
+    "food_services_sales_yoy_pct": 7.0,
+    "food_at_home_cpi_yoy_pct": 3.06,
+    "fao_food_price_yoy_pct": 5.4,
+    "costco_us_comp_sales_pct": 8.7
+   },
+   "confidence": {
+    "sentiment": "medium",
+    "restaurant_sales": "low",
+    "food_inflation": "high",
+    "input_cost": "high",
+    "costco_comps": "high",
+    "prices": "high"
+   },
+   "notes_th": {
+    "sentiment": "ความเชื่อมั่นผู้บริโภค ม.มิชิแกน ธ.ค. 2026 ค่าเบื้องต้น 55.7 (ประกาศ 4 ธ.ค. ตลาดคาด 53.0) จากเดิม 51.5 (พ.ย. ค่าสุดท้าย) ดีขึ้นและกลับมาเหนือเกณฑ์กังวล 55 เล็กน้อย",
+    "restaurant_sales": "เสาร์ 12 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · ยอดขายร้านอาหาร ต.ค. 2026 +7.0% เทียบปีก่อน",
+    "food_inflation": "ราคาอาหารในบ้าน (FRED ปรับฤดูกาล) พ.ย. 2026 +3.06% เทียบปีก่อน จากเดิม +3.1% (ตัวเลข BLS ไม่ปรับฤดูกาล) ค่าเดือนเดียวกัน ยังต่ำกว่าเกณฑ์แจ้งเตือน 5%",
+    "input_cost": "ดัชนีราคาอาหารโลก FAO พ.ย. 2026 = 132.0 จุด สูงกว่า พ.ย. 2025 +5.4% (ตัวเลข ธ.ค. ออกต้นเดือน ม.ค.) ไม่เปลี่ยน",
+    "costco_comps": "Costco ยอดขายสาขาเดิมในสหรัฐฯ พ.ย. 2026 (ไม่รวมน้ำมันและค่าเงิน) +8.7% ตัวเลข ธ.ค. ออกต้นเดือน ม.ค. ไม่เปลี่ยน",
+    "prices": "ราคาปิดพฤหัส 10 ธ.ค. (Yahoo Finance) ราคาปิดศุกร์ 11 ธ.ค. ยังไม่เข้าระบบในรอบนี้ (คืนศุกร์ S&P 500 +0.28% Nasdaq +1.09% ดัชนีชิป +4.2% น้ำมัน WTI −6% ตาม investingLive): COST $1,066.32 (-1.38% วันที่ 10/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -4.26%) · PEP $134.17 (-1.68% วันที่ 10/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -21.30%) · MCD $283.32 (+0.36% วันที่ 10/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -16.93%)"
+   },
+   "prices": {
+    "COST": 1066.32,
+    "PEP": 134.17,
+    "MCD": 283.32
+   },
+   "prices_as_of": "2026-12-10",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "market",
+     "label": "investingLive: Americas wrap 11 Dec (ราคาปิดศุกร์)",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/"
+    },
+    {
+     "key": "sentiment",
+     "label": "Morningstar/Dow Jones: UMich ธ.ค. เบื้องต้น",
+     "url": "https://www.morningstar.com/news/dow-jones/202612044628/us-consumer-mood-continuing-to-climb-in-december"
+    },
+    {
+     "key": "food_inflation",
+     "label": "FRED CUSR0000SAF11",
+     "url": "https://fred.stlouisfed.org/data/CUSR0000SAF11"
     }
    ],
    "created_by": "claude",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T01:07:19Z",
+ "updated_at": "2026-12-12T01:40:00Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1746,6 +1746,57 @@
      "key": "oil",
      "label": "Reuters (Euronext): Stocks fall, dollar rises",
      "url": "https://live.euronext.com/en/financial-news/stocks-fall-dollar-rises-rate-hike-outlook-focus"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-12",
+   "indicators": {
+    "tsa_throughput_yoy_pct": -0.8,
+    "us_hotel_revpar_yoy_pct": 8.6,
+    "wti_usd": 81.91,
+    "real_disposable_income_yoy_pct": 1.61,
+    "bkng_room_nights_growth_yoy_pct": 6.7
+   },
+   "confidence": {
+    "tsa": "low",
+    "hotel": "medium",
+    "oil": "high",
+    "income": "low",
+    "bookings": "low",
+    "prices": "high"
+   },
+   "notes_th": {
+    "tsa": "เสาร์ 12 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · เปิดหน้า TSA ไม่ได้ในรอบนี้ ผู้โดยสาร TSA ช่วงวันขอบคุณพระเจ้า (24–29 พ.ย.) −0.8% เทียบปีก่อน",
+    "hotel": "RevPAR โรงแรมสหรัฐฯ สัปดาห์ 22–28 พ.ย. 2026 (สัปดาห์วันขอบคุณพระเจ้า) +8.6% เทียบปีก่อน (CoStar ประกาศ 7 ธ.ค.) จากเดิม +12.9% (8–14 พ.ย. ฐานต่ำช่วงรัฐบาลปิด) ยังแข็งแรง",
+    "oil": "น้ำมัน WTI $81.9/บาร์เรล (ปิด 10 ธ.ค. Yahoo) จากเดิม $82.0 · ศุกร์ 11 ธ.ค. ร่วงอีกราว 6% เหลือ ~$77 (investingLive) หลังข่าวลดความตึงเครียดอิหร่าน จะเข้าระบบรอบหน้า · ต่ำกว่าเกณฑ์กังวล $95 มาก",
+    "income": "เสาร์ 12 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · รายได้หลังหักภาษีที่แท้จริง ต.ค. 2026 +1.61% เทียบปีก่อน",
+    "bookings": "เสาร์ 12 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · Booking Holdings คืนห้องพักไตรมาส 3/2026 +6.7%",
+    "prices": "ราคาปิดพฤหัส 10 ธ.ค. (Yahoo Finance) ราคาปิดศุกร์ 11 ธ.ค. ยังไม่เข้าระบบในรอบนี้ (คืนศุกร์ S&P 500 +0.28% Nasdaq +1.09% ดัชนีชิป +4.2% น้ำมัน WTI −6% ตาม investingLive): BKNG $151.58 (-2.47% วันที่ 10/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -31.00%) · MAR $421.29 (-1.18% วันที่ 10/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -2.50%) · ABNB $184.07 (-2.91% วันที่ 10/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -3.38%)"
+   },
+   "prices": {
+    "BKNG": 151.58,
+    "MAR": 421.29,
+    "ABNB": 184.07
+   },
+   "prices_as_of": "2026-12-10",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "market",
+     "label": "investingLive: Americas wrap 11 Dec (ราคาปิดศุกร์)",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/"
+    },
+    {
+     "key": "hotel",
+     "label": "Hotel Online: US hotel RevPAR +8.6% (CoStar)",
+     "url": "https://www.hotel-online.com/news/us-hotel-revpar-rises-86-as-thanksgiving-travel-boosts-market-performance"
     }
    ],
    "created_by": "claude",
