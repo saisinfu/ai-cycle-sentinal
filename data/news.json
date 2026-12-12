@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T01:45:00Z",
+ "updated_at": "2026-12-12T13:54:06Z",
  "items": [
   {
    "id": "2026-11-05-ai-selloff-crash",
@@ -5108,60 +5108,6 @@
    ]
   },
   {
-   "id": "2026-12-06-irgc-five-tankers-fire-hormuz",
-   "date": "2026-12-09",
-   "time_utc": "2026-12-09T01:06:36Z",
-   "run": "morning",
-   "level": "medium",
-   "category": "war",
-   "title_th": "ฮอร์มุซยังตึง: อิหร่านอ้างเรือน้ำมัน 3 ลำโดนทุ่นระเบิด น้ำมันยังไม่พุ่ง",
-   "summary_th": "อัปเดต 9 ธ.ค.: Yahoo Finance รายงานว่า IRGC อ้างว่าเรือน้ำมัน 3 ลำระเบิดหลังชนทุ่นระเบิดในช่องแคบฮอร์มุซเมื่อจันทร์ 7 ธ.ค. ข้อมูลนี้ยังไม่ได้รับการยืนยันจากแหล่งอิสระ ต่อจากเหตุ 5 ธ.ค. ที่อิหร่านอ้างว่าเรือ 5 ลำไฟไหม้ (UKMTO ยืนยันเหตุใกล้ฟูไจราห์) แต่ราคาน้ำมันไม่พุ่ง: WTI ปิด 8 ธ.ค. ราว $82.2 (Yahoo) โดย Reuters ระบุว่าน้ำมันอ่อนลงเพราะอุปทานเพิ่มขึ้น",
-   "impacts": [
-    {
-     "target": "main:sp500",
-     "label_th": "กองทุน S&P 500",
-     "direction": "negative",
-     "strength": "low",
-     "reason_th": "ถ้าน้ำมันเด้งแรงตอนตลาดเปิด จะเพิ่มแรงกดดันเงินเฟ้อก่อนประชุม Fed 9 ธ.ค. แต่การโจมตีเรือเกิดต่อเนื่องมาหลายสัปดาห์ ตลาดจึงมักตอบสนองไม่มาก"
-    },
-    {
-     "target": "main:gold",
-     "label_th": "ทองคำ",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "ความตึงเครียดอาจหนุนทองบ้าง แต่ถ้าน้ำมันแพงทำให้ตลาดคาดดอกเบี้ยสูงขึ้น ก็กดดันทองได้"
-    },
-    {
-     "target": "space",
-     "label_th": "หมวดอวกาศ/กลาโหม",
-     "direction": "positive",
-     "strength": "low",
-     "reason_th": "สงครามที่ยืดเยื้อหนุนความต้องการอาวุธ เช่น LMT แต่เป็นหมวดดูอย่างเดียว"
-    }
-   ],
-   "what_to_do_th": "แผนไม่เปลี่ยน ไม่ต้องขายเพราะข่าวสงคราม ถ้าตลาดลงระบบจะซื้อเพิ่มจากเงินสำรองตามกฎ ส่วนหมวดกลาโหมเป็นหมวดดูอย่างเดียว ไม่ต้องทำอะไร",
-   "watch_next_th": "ราคาน้ำมันและรายงาน UKMTO รอบถัดไป · CPI สหรัฐฯ 10 ธ.ค.",
-   "caveat_th": "ตัวเลขเรือที่เสียหายมาจากอิหร่านฝ่ายเดียว ถ้ามีการปิดช่องแคบจริงจัง น้ำมันอาจพุ่งเร็วและกดดันตลาดหุ้นมากกว่าที่ประเมินไว้",
-   "sources": [
-    {
-     "label": "Middle East Eye (AFP) – IRGC says five tankers catch fire in Hormuz",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz"
-    },
-    {
-     "label": "Al Jazeera – Iran war live, 6 Dec 2026",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
-    },
-    {
-     "label": "Yahoo Finance live: Stock market today, Tuesday Dec 8",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
-    },
-    {
-     "label": "Reuters ผ่าน Investing.com: Wall Street indexes advance as tech rebounds, investors await Fed decision (8 ธ.ค.)",
-     "url": "https://au.investing.com/news/economy-news/wall-street-indexes-gain-as-tech-rebounds-investors-await-fed-decision-4821586"
-    }
-   ]
-  },
-  {
    "id": "2026-12-09-fed-decision-day-avgo-earnings",
    "date": "2026-12-09",
    "time_utc": "2026-12-09T01:06:36Z",
@@ -5639,49 +5585,6 @@
    ]
   },
   {
-   "id": "2026-12-01-shutdown-deadline-dec11",
-   "date": "2026-12-12",
-   "time_utc": "2026-12-11T19:30:00Z",
-   "run": "morning",
-   "level": "medium",
-   "category": "policy",
-   "title_th": "วุฒิสภาโหวตเปิดทางงบชั่วคราว 85–14 รอผลโหวตสุดท้าย เลี่ยงรัฐบาลปิด",
-   "summary_th": "ศุกร์ 11 ธ.ค. วุฒิสภาสหรัฐฯ โหวตเปิดทางร่างงบชั่วคราวของสภาฯ 85–14 (ต้องการ 60) ให้รัฐบาลมีงบถึง 19 มี.ค. 2027 ผลโหวตขั้นสุดท้ายยังไม่ยืนยัน ณ เช้าวันเสาร์เวลาไทย ถ้าล่าช้าอาจเกิดรัฐบาลปิดช่วงสั้นมาก · NDAA และงบเพิ่มกลาโหมสำหรับสงครามอิหร่านไม่อยู่ในร่างนี้ ผู้นำวุฒิสภาไม่มั่นใจว่าจะผ่านก่อนคริสต์มาส",
-   "impacts": [
-    {
-     "target": "space",
-     "label_th": "หมวดอวกาศ/กลาโหม",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "งบกลาโหมคงระดับเดิมถึง มี.ค. (ไม่ใช่การเพิ่มจริง) และงบเพิ่มยังไม่มา"
-    },
-    {
-     "target": "main:sp500",
-     "label_th": "กองทุน S&P 500",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "ถ้าผ่าน ความเสี่ยงรัฐบาลปิดหมดไปถึง มี.ค. ถ้าปิดช่วงสั้นในอดีตกระทบตลาดน้อย"
-    }
-   ],
-   "what_to_do_th": "ไม่ต้องทำอะไร หมวดอวกาศ/กลาโหมดูอย่างเดียว ส่วนกองทุนหลักซื้อตามแผนเดิม",
-   "watch_next_th": "ผลโหวตสุดท้ายของวุฒิสภาและการลงนามของประธานาธิบดี · เส้นตายถัดไป 19 มี.ค. 2027",
-   "caveat_th": "ข้อมูลถึงบ่ายวันศุกร์ตามเวลาสหรัฐฯ ถ้าข้อพิพาทเรื่องเวลาออมแสงทำให้การโหวตเลื่อน อาจเกิดรัฐบาลปิดชั่วคราวช่วงสุดสัปดาห์",
-   "sources": [
-    {
-     "label": "ABC News: Senate advances funding in key test vote",
-     "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
-    },
-    {
-     "label": "GovExec: Stopgap clears early Senate vote",
-     "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
-    },
-    {
-     "label": "AJP: U.S. Senate moves to avert shutdown",
-     "url": "https://www.ajupress.com/view/20261212080901890"
-    }
-   ]
-  },
-  {
    "id": "2026-12-12-fed-officials-signal-more-hikes",
    "date": "2026-12-12",
    "time_utc": "2026-12-11T20:00:00Z",
@@ -5802,6 +5705,115 @@
     {
      "label": "World Gold Council: Gold ETF flows Nov 2026",
      "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-shutdown-deadline-dec11",
+   "date": "2026-12-12",
+   "time_utc": "2026-12-12T01:58:00Z",
+   "run": "evening",
+   "level": "low",
+   "category": "policy",
+   "title_th": "สภาคองเกรสผ่านงบชั่วคราวถึง 19 มี.ค. เลี่ยงรัฐบาลสหรัฐฯ ปิด",
+   "summary_th": "คืนศุกร์ 11 ธ.ค. (เวลาสหรัฐฯ) วุฒิสภาผ่านร่างงบชั่วคราว 82–14 หลังสภาผู้แทนฯ ผ่าน 344–77 เมื่อ 9 ธ.ค. ให้รัฐบาลมีงบระดับเดิมถึง 19 มี.ค. 2027 ส่งให้ทรัมป์ลงนาม (คาดว่าจะลงนาม ยังไม่พบรายงานยืนยัน ณ ค่ำเสาร์เวลาไทย) · NDAA งบกลาโหม และร่างจำกัดงบปฏิบัติการในอิหร่านไม่อยู่ในร่างนี้",
+   "impacts": [
+    {
+     "target": "space",
+     "label_th": "หมวดอวกาศ/กลาโหม",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "งบกลาโหมคงระดับเดิมถึง มี.ค. (ไม่ใช่การเพิ่มจริง) และงบเพิ่มยังไม่มา"
+    },
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "ความเสี่ยงรัฐบาลปิดหมดไปถึง มี.ค. ตัดความไม่แน่นอนเล็ก ๆ ออกไปหนึ่งเรื่อง"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร กองทุนหลักซื้อตามแผนเดิม ส่วนหมวดอวกาศ/กลาโหมเป็นหมวดดูอย่างเดียว ไม่ต้องทำอะไร",
+   "watch_next_th": "การลงนามของทรัมป์ · การโหวต NDAA ก่อนสภาชุดใหม่เริ่ม 3 ม.ค. · เส้นตายถัดไป 19 มี.ค. 2027",
+   "caveat_th": "ถ้าการลงนามล่าช้าผิดคาด อาจเกิดรัฐบาลปิดทางเทคนิคช่วงสั้น ๆ แต่ในอดีตแทบไม่กระทบตลาด",
+   "sources": [
+    {
+     "label": "The Hill: Senate approves stopgap funding (82–14)",
+     "url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/amp/"
+    },
+    {
+     "label": "ABC News: Senate advances funding in key test vote",
+     "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+    },
+    {
+     "label": "GovExec: Stopgap clears early Senate vote",
+     "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+    },
+    {
+     "label": "AJP: U.S. Senate moves to avert shutdown",
+     "url": "https://www.ajupress.com/view/20261212080901890"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06-irgc-five-tankers-fire-hormuz",
+   "date": "2026-12-12",
+   "time_utc": "2026-12-12T11:00:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "war",
+   "title_th": "ฮอร์มุซยังตึง: อิหร่านจะห้ามเรือที่แวะอิสราเอลผ่านช่องแคบ เริ่ม 1 ม.ค.",
+   "summary_th": "อัปเดต 12 ธ.ค.: หน่วยงานช่องแคบของอิหร่านประกาศ 11 ธ.ค. ว่าตั้งแต่ 1 ม.ค. 2027 เรือที่แวะท่าเรืออิสราเอลจะถูกห้ามผ่านฮอร์มุซนานสูงสุด 24 เดือน (Al Jazeera) · IRGC อ้างว่าเรือซูเปอร์แทงเกอร์บรรทุกน้ำมันกว่า 2 ล้านบาร์เรลชนทุ่นระเบิดไฟไหม้คืนศุกร์ ข้อมูลนี้ยังไม่ได้รับการยืนยันจากแหล่งอิสระ · UKMTO ระบุการเดินเรือผ่านช่องแคบยังต่ำกว่าก่อนสงครามราว 80% แต่น้ำมัน WTI กลับลง 6% เหลือราว $77 เมื่อคืนศุกร์จากความหวังลดความตึงเครียด",
+   "impacts": [
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ถ้าน้ำมันเด้งกลับแรงจะเพิ่มแรงกดดันเงินเฟ้อในช่วงที่ Fed ส่งสัญญาณขึ้นดอกเบี้ยต่อ แต่เหตุโจมตีเรือเกิดต่อเนื่องมาหลายสัปดาห์ ตลาดจึงตอบสนองไม่มาก"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ความตึงเครียดอาจหนุนทองบ้าง แต่ถ้าน้ำมันแพงทำให้ตลาดคาดดอกเบี้ยสูงขึ้น ก็กดดันทองได้"
+    },
+    {
+     "target": "space",
+     "label_th": "หมวดอวกาศ/กลาโหม",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "สงครามที่ยืดเยื้อหนุนความต้องการอาวุธ เช่น LMT แต่เป็นหมวดดูอย่างเดียว"
+    }
+   ],
+   "what_to_do_th": "แผนไม่เปลี่ยน ไม่ต้องขายเพราะข่าวสงคราม ถ้าตลาดลงระบบจะซื้อเพิ่มจากเงินสำรองตามกฎ ส่วนหมวดกลาโหมเป็นหมวดดูอย่างเดียว ไม่ต้องทำอะไร",
+   "watch_next_th": "ราคาน้ำมันตอนตลาดเปิดจันทร์ 14 ธ.ค. · ท่าทีสหรัฐฯ/อิสราเอลต่อประกาศห้ามเรือ · การบังคับใช้ 1 ม.ค.",
+   "caveat_th": "ข่าวเรือโดนทุ่นระเบิดมาจากอิหร่านฝ่ายเดียว ถ้าการเจรจาคืบหน้า น้ำมันอาจลงต่อ แต่ถ้าการปิดช่องแคบรุนแรงขึ้น น้ำมันอาจพุ่งเร็วและกดดันตลาดหุ้นมากกว่าที่ประเมิน",
+   "sources": [
+    {
+     "label": "Al Jazeera – Iran's 24-month Hormuz ban on ships visiting Israeli ports (11 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+    },
+    {
+     "label": "Iran International live, 12 Dec 2026",
+     "url": "https://www.iranintl.com/en/liveblog/202612126297"
+    },
+    {
+     "label": "Middle East Eye (AFP) – IRGC says five tankers catch fire in Hormuz",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz"
+    },
+    {
+     "label": "Al Jazeera – Iran war live, 6 Dec 2026",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+    },
+    {
+     "label": "Yahoo Finance live: Stock market today, Tuesday Dec 8",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+     "label": "Reuters ผ่าน Investing.com: Wall Street indexes advance as tech rebounds, investors await Fed decision (8 ธ.ค.)",
+     "url": "https://au.investing.com/news/economy-news/wall-street-indexes-gain-as-tech-rebounds-investors-await-fed-decision-4821586"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T01:45:00Z",
+ "updated_at": "2026-12-12T13:54:06Z",
  "items": [
   {
    "id": "2026-10-28-morning",
@@ -996,6 +996,19 @@
     "2026-12-12-fed-officials-signal-more-hikes",
     "2026-12-12-gold-etf-outflow-november",
     "2026-12-01-shutdown-deadline-dec11"
+   ]
+  },
+  {
+   "id": "2026-12-12-evening",
+   "date": "2026-12-12",
+   "run": "evening",
+   "time_utc": "2026-12-12T13:54:06Z",
+   "headline_th": "ช่วงค่ำไม่มีข่าวที่ต้องทำอะไร",
+   "level": "medium",
+   "text_th": "ช่วงค่ำไม่มีข่าวที่ต้องทำอะไร\nดูรายละเอียดในแอป AI Sentinel · ข้อมูลตามกฎ ไม่ใช่คำแนะนำการลงทุน",
+   "news_ids": [
+    "2026-12-01-shutdown-deadline-dec11",
+    "2026-12-06-irgc-five-tankers-fire-hormuz"
    ]
   }
  ]
