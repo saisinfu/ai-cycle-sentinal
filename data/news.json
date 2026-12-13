@@ -1,72 +1,6 @@
 {
- "updated_at": "2026-12-12T13:54:06Z",
+ "updated_at": "2026-12-13T01:06:15Z",
  "items": [
-  {
-   "id": "2026-11-05-ai-selloff-crash",
-   "date": "2026-11-05",
-   "time_utc": "2026-11-05T21:00:00Z",
-   "run": "morning",
-   "level": "high",
-   "category": "market",
-   "title_th": "หุ้น AI ร่วงหนัก S&P 500 −4.4% Nasdaq เข้าสู่ช่วงปรับฐาน",
-   "summary_th": "5 พ.ย. 2026 S&P 500 −4.4% (แย่สุดตั้งแต่ เม.ย. 2025) Nasdaq −5.5% ต่ำกว่าจุดสูงสุด 6 ต.ค. เกิน 10% ดัชนีชิป SOX −12% Nvidia −9.3% จากความกังวลว่าสภาเดโมแครตจะทำให้การสร้างศูนย์ข้อมูล AI ช้าลงและแพงขึ้น วันที่ 6 พ.ย. ฟื้นบางส่วน: KLAC +6.7% ETN +4.5% SMH +3.6% QQQ +1.4%",
-   "impacts": [
-    {
-     "target": "ai",
-     "label_th": "ชิป / AI",
-     "direction": "negative",
-     "strength": "high",
-     "reason_th": "หุ้นชิปและโครงสร้างพื้นฐาน AI ถูกเทขายเพราะกลัวการลงทุน AI ชะลอ"
-    },
-    {
-     "target": "KLAC",
-     "label_th": "KLA",
-     "direction": "negative",
-     "strength": "high",
-     "reason_th": "ต่ำกว่าจุดสูงสุด 52 สัปดาห์ 54% แม้ฟื้น 6.7% วันที่ 6 พ.ย."
-    },
-    {
-     "target": "AVGO",
-     "label_th": "Broadcom",
-     "direction": "negative",
-     "strength": "high",
-     "reason_th": "ต่ำกว่าจุดสูงสุด 39%"
-    },
-    {
-     "target": "ETN",
-     "label_th": "Eaton",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "ต่ำกว่าจุดสูงสุด 26% จากความกังวลการชะลอศูนย์ข้อมูล"
-    },
-    {
-     "target": "main:nasdaq",
-     "label_th": "กองทุน NASDAQ",
-     "direction": "negative",
-     "strength": "high",
-     "reason_th": "QQQ ต่ำกว่าจุดสูงสุด 13.6% เพราะน้ำหนักหุ้นเทคโนโลยีสูง"
-    },
-    {
-     "target": "main:sp500",
-     "label_th": "กองทุน S&P 500",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "SPY ต่ำกว่าจุดสูงสุด 5.6%"
-    }
-   ],
-   "what_to_do_th": "ไม่ต้องขาย แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเมื่อราคาย่อ (หุ้นชิปลง 25–54% จากจุดสูงสุด) ทำตามแผนต่อไป",
-   "watch_next_th": "VIX ยังสูง 25.6 · งบ Nvidia ปลาย พ.ย. · ประชุม Fed 9 ธ.ค.",
-   "sources": [
-    {
-     "label": "AP via NBC Bay Area",
-     "url": "https://www.nbcbayarea.com/news/national-international/november-5-stock-market/4170982/"
-    },
-    {
-     "label": "Fox Business · Nov 5",
-     "url": "https://www.foxbusiness.com/markets/stocks-nov-5-2026"
-    }
-   ]
-  },
   {
    "id": "2026-11-06-jobs-fed-hike-odds",
    "date": "2026-11-06",
@@ -5814,6 +5748,52 @@
     {
      "label": "Reuters ผ่าน Investing.com: Wall Street indexes advance as tech rebounds, investors await Fed decision (8 ธ.ค.)",
      "url": "https://au.investing.com/news/economy-news/wall-street-indexes-gain-as-tech-rebounds-investors-await-fed-decision-4821586"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-week-ahead-central-banks",
+   "date": "2026-12-13",
+   "time_utc": "2026-12-13T01:06:15Z",
+   "run": "morning",
+   "level": "low",
+   "category": "rates",
+   "title_th": "สัปดาห์หน้า: BoE/ECB/BoJ ตัดสินดอกเบี้ย 17–18 ธ.ค. ยอดค้าปลีกสหรัฐฯ 16 ธ.ค.",
+   "summary_th": "สัปดาห์ที่แล้ว S&P 500 −3.2% Nasdaq −2.5% หลัง Fed ขึ้นดอกเบี้ยและ CPI ทำให้ตลาดกังวลการขึ้นดอกเบี้ยต่อ ส่วนน้ำมัน WTI ร่วงราว 7% เหลือ $77.2 · สัปดาห์นี้มี PPI (15 ธ.ค.) ยอดค้าปลีก พ.ย. (16 ธ.ค.) ธนาคารกลางอังกฤษและยุโรป (17 ธ.ค.) และญี่ปุ่น (18 ธ.ค.) บางสำนักคาดว่าทั้งสามแห่งจะขึ้นดอกเบี้ย (ยังเป็นการคาดการณ์จากแหล่งเดียว ไม่ยืนยัน) · มีรายงานว่ายูเครนและรัสเซียส่งสัญญาณรับข้อเสนอหยุดยิงช่วงเทศกาลของทรัมป์ แต่ยังไม่ตกลงกันจริง",
+   "impacts": [
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ถ้าธนาคารกลางหลักขึ้นดอกเบี้ยพร้อมกันหรือยอดค้าปลีกร้อนแรง ดอกเบี้ยระยะยาวอาจขึ้นกดดันหุ้นเทค แต่ถ้าออกมาอ่อน ความกังวลจะลดลง"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ (GLD)",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ดอกเบี้ยโลกสูงขึ้นและดอลลาร์แข็งกดดันทอง ส่วนข่าวหยุดยิงลดแรงซื้อเพื่อหลบภัย"
+    },
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "งบ Micron (17 ธ.ค.) และ Oracle (14 ธ.ค.) จะบอกทิศทางการใช้จ่าย AI หลังความกังวลเรื่องเงินทุนดาต้าเซ็นเตอร์สัปดาห์ก่อน"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร DCA ตามแผนเดิม ถ้าตลาดย่อลง แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเอง ไม่จำเป็นต้องเปิดดูทุกวัน",
+   "watch_next_th": "Oracle 14 ธ.ค. · PPI 15 ธ.ค. · ยอดค้าปลีก 16 ธ.ค. · BoE/ECB และงบ Micron 17 ธ.ค. · BoJ 18 ธ.ค. · ผลประมูล PJM ปลาย ธ.ค.",
+   "caveat_th": "ตารางและคาดการณ์มาจากสรุปข่าวสุดสัปดาห์แหล่งเดียว วันที่หรือผลจริงอาจต่างไป และตลาดอาจรับรู้ไปแล้วบางส่วน",
+   "sources": [
+    {
+     "label": "The Company Chronicle: Weekend brief 12 ธ.ค. 2026",
+     "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+    },
+    {
+     "label": "Eastern Herald: S&P 500 ends week down 3.2%",
+     "url": "https://easternherald.com/market/sp-500-today-december-12-2026/"
     }
    ]
   }

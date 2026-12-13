@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T01:40:00Z",
+ "updated_at": "2026-12-13T01:05:53Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1797,6 +1797,57 @@
      "key": "hotel",
      "label": "Hotel Online: US hotel RevPAR +8.6% (CoStar)",
      "url": "https://www.hotel-online.com/news/us-hotel-revpar-rises-86-as-thanksgiving-travel-boosts-market-performance"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-13",
+   "indicators": {
+    "tsa_throughput_yoy_pct": -0.8,
+    "us_hotel_revpar_yoy_pct": 8.6,
+    "wti_usd": 77.2,
+    "real_disposable_income_yoy_pct": 1.61,
+    "bkng_room_nights_growth_yoy_pct": 6.7
+   },
+   "confidence": {
+    "tsa": "low",
+    "hotel": "medium",
+    "oil": "high",
+    "income": "low",
+    "bookings": "low",
+    "prices": "high"
+   },
+   "notes_th": {
+    "tsa": "อาทิตย์ 13 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · เปิดหน้า TSA ไม่ได้ในรอบนี้ ผู้โดยสาร TSA ช่วงวันขอบคุณพระเจ้า (24–29 พ.ย.) −0.8% เทียบปีก่อน",
+    "hotel": "RevPAR โรงแรมสหรัฐฯ สัปดาห์ 22–28 พ.ย. 2026 (สัปดาห์วันขอบคุณพระเจ้า) +8.6% เทียบปีก่อน (CoStar ประกาศ 7 ธ.ค.) จากเดิม +12.9% (8–14 พ.ย. ฐานต่ำช่วงรัฐบาลปิด) ยังแข็งแรง",
+    "oil": "น้ำมัน WTI $77.2/บาร์เรล (ปิดศุกร์ 11 ธ.ค. Yahoo) จากเดิม $81.9 ร่วง -5.8% ในวันเดียว ทั้งสัปดาห์ราว −7% หลังความหวังยุติศึกอิหร่าน · ต่ำกว่าเกณฑ์กังวล $95 มาก ดีต่อต้นทุนสายการบินและการเดินทาง",
+    "income": "อาทิตย์ 13 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · รายได้หลังหักภาษีที่แท้จริง ต.ค. 2026 +1.61% เทียบปีก่อน",
+    "bookings": "อาทิตย์ 13 ธ.ค. ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · Booking Holdings คืนห้องพักไตรมาส 3/2026 +6.7%",
+    "prices": "ราคาปิดศุกร์ 11 ธ.ค. (Yahoo Finance) ตลาดสหรัฐฯ ปิดเสาร์–อาทิตย์: BKNG $155.47 (+2.57% วันศุกร์ 11/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -29.23%) · MAR $417.82 (-0.82% วันศุกร์ 11/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -3.30%) · ABNB $189.61 (+3.01% วันศุกร์ 11/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -0.47%)"
+   },
+   "prices": {
+    "BKNG": 155.47,
+    "MAR": 417.82,
+    "ABNB": 189.61
+   },
+   "prices_as_of": "2026-12-11",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "hotel",
+     "label": "Hotel Online: US hotel RevPAR +8.6% (CoStar)",
+     "url": "https://www.hotel-online.com/news/us-hotel-revpar-rises-86-as-thanksgiving-travel-boosts-market-performance"
+    },
+    {
+     "key": "market",
+     "label": "The Company Chronicle: Weekend brief 12 ธ.ค. (สรุปตลาดสัปดาห์)",
+     "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
     }
    ],
    "created_by": "claude",
