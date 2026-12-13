@@ -1,65 +1,6 @@
 {
- "updated_at": "2026-12-13T01:06:15Z",
+ "updated_at": "2026-12-13T13:55:00Z",
  "items": [
-  {
-   "id": "2026-11-06-jobs-fed-hike-odds",
-   "date": "2026-11-06",
-   "time_utc": "2026-11-06T13:30:00Z",
-   "run": "morning",
-   "level": "high",
-   "category": "fed",
-   "title_th": "จ้างงาน ต.ค. แรงเกินคาด โอกาส Fed ขึ้นดอกเบี้ย ธ.ค. 77%",
-   "summary_th": "6 พ.ย. 2026 สหรัฐฯ เพิ่มการจ้างงาน 165,000 ตำแหน่ง (คาด 59,000) ว่างงาน 4.1% (คาด 4.2%) CME FedWatch ให้โอกาสขึ้นดอกเบี้ย 0.25% ในประชุม 9 ธ.ค. ที่ 76.8% พันธบัตร 10 ปีขึ้นเป็น ~4.87% และ 2 ปี 4.52% ความเชื่อมั่นผู้บริโภคเบื้องต้น พ.ย. ขึ้นเป็น 51",
-   "impacts": [
-    {
-     "target": "finance",
-     "label_th": "การเงิน / ธนาคาร",
-     "direction": "mixed",
-     "strength": "medium",
-     "reason_th": "ดอกเบี้ยสูงช่วยส่วนต่างดอกเบี้ยธนาคาร แต่เพิ่มความเสี่ยงหนี้เสียและทำให้คะแนนนโยบาย Fed ลดลง"
-    },
-    {
-     "target": "main:gold",
-     "label_th": "ทองคำ",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "ดอกเบี้ยที่สูงขึ้นเพิ่มต้นทุนการถือทอง ทองลง ~1% เหลือ ~$4,048"
-    },
-    {
-     "target": "main:nasdaq",
-     "label_th": "กองทุน NASDAQ",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "หุ้นเติบโตอ่อนไหวต่อดอกเบี้ยสูง"
-    },
-    {
-     "target": "space",
-     "label_th": "อวกาศ",
-     "direction": "negative",
-     "strength": "low",
-     "reason_th": "หุ้นเติบโตอย่าง RKLB/ASTS กดดันจากดอกเบี้ยสูง"
-    },
-    {
-     "target": "main:kkp",
-     "label_th": "KKP",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "ดอกเบี้ยสหรัฐฯ สูงทำให้เงินบาทอ่อนและเงินทุนไหลออก แต่ธนาคารไทยได้ประโยชน์จากส่วนต่างดอกเบี้ย"
-    }
-   ],
-   "what_to_do_th": "ระวังความผันผวนก่อนประชุม Fed 9 ธ.ค. ไม่ต้องเปลี่ยนแผน DCA",
-   "watch_next_th": "CPI ต.ค. (กลาง พ.ย.) · ประชุม Fed 9 ธ.ค.",
-   "sources": [
-    {
-     "label": "InvestmentNews · October jobs",
-     "url": "https://www.investmentnews.com/fixed-income/october-jobs-report-beats-forecasts-lifting-december-fed-hike-odds/268915"
-    },
-    {
-     "label": "Kitco · Nov 6",
-     "url": "https://www.kitco.com/news/article/2026-11-06/gold-price-trades-near-4050oz-after-preliminary-consumer-sentiment-rises-51"
-    }
-   ]
-  },
   {
    "id": "2026-11-06-drawdown-events",
    "date": "2026-11-06",
@@ -5794,6 +5735,45 @@
     {
      "label": "Eastern Herald: S&P 500 ends week down 3.2%",
      "url": "https://easternherald.com/market/sp-500-today-december-12-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-trump-xi-g20-truce-extension",
+   "date": "2026-12-13",
+   "time_utc": "2026-12-13T13:55:00Z",
+   "run": "evening",
+   "level": "medium",
+   "category": "policy",
+   "title_th": "ทรัมป์-สีจิ้นผิงพบกันที่ G20 จันทร์ 14 ธ.ค. ทรัมป์บอกจะต่อสงบศึกการค้า",
+   "summary_th": "ทรัมป์กล่าวเมื่อ 10 ธ.ค. ว่าจะขยายข้อตกลงสงบศึกการค้าสหรัฐฯ-จีนที่จะหมดอายุ 10 ม.ค. ('We'll extend it') แต่ยังไม่บอกว่านานเท่าไร ผู้นำทั้งสองมีกำหนดพบกันครั้งที่ 4 ของปีที่การประชุม G20 ที่ดอรัล ฟลอริดา วันจันทร์-อังคาร 14–15 ธ.ค. (ตรงกับคืนวันจันทร์-อังคารเวลาไทย) ข้อตกลงเดิมรวมการผ่อนคุมส่งออกเทคโนโลยีชิปของสหรัฐฯ และจีนผ่อนการส่งออกแร่หายาก",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI",
+     "direction": "mixed",
+     "strength": "medium",
+     "reason_th": "ถ้าต่อสงบศึกและผ่อนคุมชิปต่อ จะลดความเสี่ยงยอดขายในจีนและการขาดแร่หายาก แต่ร่างงบกลาโหม 2027 มีข้อจำกัดเครื่องผลิตชิปต่อจีน ซึ่งกระทบผู้ผลิตเครื่องจักรอย่าง KLAC ได้"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ข่าวดีด้านการค้าช่วยหุ้นเทคที่ขายในจีน ส่วนถ้าการพบกันล่มหรือมีภาษีใหม่ ตลาดอาจผันผวน"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร แผนซื้อตามปกติ ถ้าข่าวการค้าทำให้หุ้นชิปร่วงทั้งกลุ่ม แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเอง",
+   "watch_next_th": "ผลการพบทรัมป์-สีจิ้นผิง 14–15 ธ.ค. · กำหนดหมดอายุสงบศึก 10 ม.ค. · งบ Oracle 14 ธ.ค. · Micron 17 ธ.ค.",
+   "caveat_th": "ทรัมป์ยังไม่ให้รายละเอียดและจีนยังไม่ยืนยัน การประชุมอาจจบโดยไม่มีข้อตกลงเรื่องชิป หรือตลาดอาจรับข่าวไปแล้ว",
+   "sources": [
+    {
+     "label": "AP via CP24: Trump says US and China will extend trade truce (10 ธ.ค. 2026)",
+     "url": "https://www.cp24.com/news/world/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/"
+    },
+    {
+     "label": "Al Jazeera: Trump says US will extend trade truce with China (10 ธ.ค. 2026)",
+     "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
     }
    ]
   }
