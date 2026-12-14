@@ -1,72 +1,6 @@
 {
- "updated_at": "2026-12-13T13:55:00Z",
+ "updated_at": "2026-12-14T01:08:10Z",
  "items": [
-  {
-   "id": "2026-11-06-drawdown-events",
-   "date": "2026-11-06",
-   "time_utc": "2026-11-06T21:00:00Z",
-   "run": "morning",
-   "level": "medium",
-   "category": "market",
-   "title_th": "9 รายการต่ำกว่าจุดสูงสุด 52 สัปดาห์เกิน 20%",
-   "summary_th": "ระบบราคาเริ่มติดตาม 6 พ.ย. พบ 9 รายการลงเกิน 20% จากจุดสูงสุด: ASTS −75.7%, RKLB −64.7%, KLAC −54.1%, AVGO −39.0%, BKNG −26.9%, ETN −25.7%, GLD −24.9%, GS −24.9%, ISRG −23.6% หุ้นชิปมาจากการเทขาย AI (5 พ.ย.) BKNG จากงบ 3 พ.ย. ทอง GLD จากความคาดหวังว่า Fed จะขึ้นดอกเบี้ย ธ.ค. (โอกาส ~77–78%) ทองลง ~1% เหลือ ~$4,048 วันที่ 6 พ.ย. ส่วน ASTS, RKLB, GS, ISRG ยังไม่พบข่าวเฉพาะในรอบนี้",
-   "impacts": [
-    {
-     "target": "ai",
-     "label_th": "ชิป / AI",
-     "direction": "negative",
-     "strength": "high",
-     "reason_th": "KLAC, AVGO, ETN ลดลงแรงตามการเทขายหุ้น AI"
-    },
-    {
-     "target": "space",
-     "label_th": "อวกาศ",
-     "direction": "negative",
-     "strength": "high",
-     "reason_th": "ASTS และ RKLB ผันผวนสูงมาก RKLB ฟื้น 15.4% วันที่ 6 พ.ย. ก่อนงบไตรมาส 3"
-    },
-    {
-     "target": "BKNG",
-     "label_th": "Booking",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "งบไตรมาส 3 มีรายการ FTC และคาดการณ์ไตรมาส 4 อ่อน"
-    },
-    {
-     "target": "main:gold",
-     "label_th": "ทองคำ",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "GLD ต่ำกว่าจุดสูงสุด 24.9% ขณะตลาดคาด Fed ขึ้นดอกเบี้ย"
-    },
-    {
-     "target": "GS",
-     "label_th": "Goldman Sachs",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "ต่ำกว่าจุดสูงสุด 24.9%"
-    },
-    {
-     "target": "ISRG",
-     "label_th": "Intuitive Surgical",
-     "direction": "negative",
-     "strength": "low",
-     "reason_th": "ต่ำกว่าจุดสูงสุด 23.6% แม้ผ่าตัดยังโต ~14%"
-    }
-   ],
-   "what_to_do_th": "ไม่ต้องขาย แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเมื่อราคาย่อ อยู่ในแผนต่อไป",
-   "watch_next_th": "งบ Rocket Lab ~9–10 พ.ย.",
-   "sources": [
-    {
-     "label": "Yahoo Finance (data/price_events.json)",
-     "url": "https://finance.yahoo.com/"
-    },
-    {
-     "label": "AP via NBC Bay Area",
-     "url": "https://www.nbcbayarea.com/news/national-international/november-5-stock-market/4170982/"
-    }
-   ]
-  },
   {
    "id": "2026-11-07-iran-qeshm-strikes-hormuz",
    "date": "2026-11-07",
@@ -5631,68 +5565,6 @@
    ]
   },
   {
-   "id": "2026-12-06-irgc-five-tankers-fire-hormuz",
-   "date": "2026-12-12",
-   "time_utc": "2026-12-12T11:00:00Z",
-   "run": "evening",
-   "level": "medium",
-   "category": "war",
-   "title_th": "ฮอร์มุซยังตึง: อิหร่านจะห้ามเรือที่แวะอิสราเอลผ่านช่องแคบ เริ่ม 1 ม.ค.",
-   "summary_th": "อัปเดต 12 ธ.ค.: หน่วยงานช่องแคบของอิหร่านประกาศ 11 ธ.ค. ว่าตั้งแต่ 1 ม.ค. 2027 เรือที่แวะท่าเรืออิสราเอลจะถูกห้ามผ่านฮอร์มุซนานสูงสุด 24 เดือน (Al Jazeera) · IRGC อ้างว่าเรือซูเปอร์แทงเกอร์บรรทุกน้ำมันกว่า 2 ล้านบาร์เรลชนทุ่นระเบิดไฟไหม้คืนศุกร์ ข้อมูลนี้ยังไม่ได้รับการยืนยันจากแหล่งอิสระ · UKMTO ระบุการเดินเรือผ่านช่องแคบยังต่ำกว่าก่อนสงครามราว 80% แต่น้ำมัน WTI กลับลง 6% เหลือราว $77 เมื่อคืนศุกร์จากความหวังลดความตึงเครียด",
-   "impacts": [
-    {
-     "target": "main:sp500",
-     "label_th": "กองทุน S&P 500",
-     "direction": "negative",
-     "strength": "low",
-     "reason_th": "ถ้าน้ำมันเด้งกลับแรงจะเพิ่มแรงกดดันเงินเฟ้อในช่วงที่ Fed ส่งสัญญาณขึ้นดอกเบี้ยต่อ แต่เหตุโจมตีเรือเกิดต่อเนื่องมาหลายสัปดาห์ ตลาดจึงตอบสนองไม่มาก"
-    },
-    {
-     "target": "main:gold",
-     "label_th": "ทองคำ",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "ความตึงเครียดอาจหนุนทองบ้าง แต่ถ้าน้ำมันแพงทำให้ตลาดคาดดอกเบี้ยสูงขึ้น ก็กดดันทองได้"
-    },
-    {
-     "target": "space",
-     "label_th": "หมวดอวกาศ/กลาโหม",
-     "direction": "positive",
-     "strength": "low",
-     "reason_th": "สงครามที่ยืดเยื้อหนุนความต้องการอาวุธ เช่น LMT แต่เป็นหมวดดูอย่างเดียว"
-    }
-   ],
-   "what_to_do_th": "แผนไม่เปลี่ยน ไม่ต้องขายเพราะข่าวสงคราม ถ้าตลาดลงระบบจะซื้อเพิ่มจากเงินสำรองตามกฎ ส่วนหมวดกลาโหมเป็นหมวดดูอย่างเดียว ไม่ต้องทำอะไร",
-   "watch_next_th": "ราคาน้ำมันตอนตลาดเปิดจันทร์ 14 ธ.ค. · ท่าทีสหรัฐฯ/อิสราเอลต่อประกาศห้ามเรือ · การบังคับใช้ 1 ม.ค.",
-   "caveat_th": "ข่าวเรือโดนทุ่นระเบิดมาจากอิหร่านฝ่ายเดียว ถ้าการเจรจาคืบหน้า น้ำมันอาจลงต่อ แต่ถ้าการปิดช่องแคบรุนแรงขึ้น น้ำมันอาจพุ่งเร็วและกดดันตลาดหุ้นมากกว่าที่ประเมิน",
-   "sources": [
-    {
-     "label": "Al Jazeera – Iran's 24-month Hormuz ban on ships visiting Israeli ports (11 Dec)",
-     "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
-    },
-    {
-     "label": "Iran International live, 12 Dec 2026",
-     "url": "https://www.iranintl.com/en/liveblog/202612126297"
-    },
-    {
-     "label": "Middle East Eye (AFP) – IRGC says five tankers catch fire in Hormuz",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz"
-    },
-    {
-     "label": "Al Jazeera – Iran war live, 6 Dec 2026",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
-    },
-    {
-     "label": "Yahoo Finance live: Stock market today, Tuesday Dec 8",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
-    },
-    {
-     "label": "Reuters ผ่าน Investing.com: Wall Street indexes advance as tech rebounds, investors await Fed decision (8 ธ.ค.)",
-     "url": "https://au.investing.com/news/economy-news/wall-street-indexes-gain-as-tech-rebounds-investors-await-fed-decision-4821586"
-    }
-   ]
-  },
-  {
    "id": "2026-12-13-week-ahead-central-banks",
    "date": "2026-12-13",
    "time_utc": "2026-12-13T01:06:15Z",
@@ -5739,14 +5611,68 @@
    ]
   },
   {
+   "id": "2026-12-06-irgc-five-tankers-fire-hormuz",
+   "date": "2026-12-14",
+   "time_utc": "2026-12-14T00:54:00Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "war",
+   "title_th": "ฮอร์มุซ: อิหร่านอ้างแทงเกอร์ 5 ลำชนทุ่นระเบิด สหรัฐฯ ปฏิเสธ น้ำมันนิ่ง",
+   "summary_th": "อัปเดต 14 ธ.ค.: อิหร่านอ้างว่าเรือบรรทุกน้ำมัน 5 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซวันอาทิตย์ แต่กองบัญชาการกลางสหรัฐฯ (CENTCOM) ระบุว่าไม่มีเรือลำใดโดน (Reuters) ข้อมูลนี้ยังไม่ได้รับการยืนยันจากแหล่งอิสระ · เช้าจันทร์น้ำมันแทบไม่ขยับ Brent +0.3% ที่ $85.01 WTI $77.34 หลังสัปดาห์ก่อนร่วง 7.5% · อิหร่านยังมีแผนห้ามเรือที่แวะท่าเรืออิสราเอลผ่านช่องแคบตั้งแต่ 1 ม.ค. 2027",
+   "impacts": [
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ถ้าน้ำมันเด้งกลับแรงจะเพิ่มแรงกดดันเงินเฟ้อในช่วงที่ Fed ส่งสัญญาณขึ้นดอกเบี้ยต่อ แต่เหตุโจมตีเรือเกิดต่อเนื่องมาหลายสัปดาห์ ตลาดจึงตอบสนองไม่มาก"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ความตึงเครียดอาจหนุนทองบ้าง แต่ถ้าน้ำมันแพงทำให้ตลาดคาดดอกเบี้ยสูงขึ้น ก็กดดันทองได้"
+    },
+    {
+     "target": "space",
+     "label_th": "หมวดอวกาศ/กลาโหม",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "สงครามที่ยืดเยื้อหนุนความต้องการอาวุธ เช่น LMT แต่เป็นหมวดดูอย่างเดียว"
+    }
+   ],
+   "what_to_do_th": "แผนไม่เปลี่ยน ไม่ต้องขายเพราะข่าวสงคราม ถ้าตลาดลงระบบจะซื้อเพิ่มจากเงินสำรองตามกฎ ส่วนหมวดกลาโหมเป็นหมวดดูอย่างเดียว ไม่ต้องทำอะไร",
+   "watch_next_th": "ราคาน้ำมันสัปดาห์นี้ · ท่าทีสหรัฐฯ/อิสราเอล · การบังคับใช้ประกาศห้ามเรือ 1 ม.ค.",
+   "caveat_th": "ข่าวเรือโดนทุ่นระเบิดมาจากอิหร่านฝ่ายเดียว ถ้าการเจรจาคืบหน้า น้ำมันอาจลงต่อ แต่ถ้าการปิดช่องแคบรุนแรงขึ้น น้ำมันอาจพุ่งเร็วและกดดันตลาดหุ้นมากกว่าที่ประเมิน",
+   "sources": [
+    {
+     "label": "Reuters ผ่าน Investing.com: Asia stocks bounce, eyes on central banks and Nvidia (14 ธ.ค.)",
+     "url": "https://investing.com/news/stock-market-news/asia-stocks-bounce-eyes-on-central-banks-and-nvidia-5084159"
+    },
+    {
+     "label": "Al Jazeera – Iran's 24-month Hormuz ban on ships visiting Israeli ports (11 Dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+    },
+    {
+     "label": "Iran International live, 12 Dec 2026",
+     "url": "https://www.iranintl.com/en/liveblog/202612126297"
+    },
+    {
+     "label": "Middle East Eye (AFP) – IRGC says five tankers catch fire in Hormuz",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz"
+    }
+   ]
+  },
+  {
    "id": "2026-12-13-trump-xi-g20-truce-extension",
-   "date": "2026-12-13",
-   "time_utc": "2026-12-13T13:55:00Z",
-   "run": "evening",
+   "date": "2026-12-14",
+   "time_utc": "2026-12-14T00:54:00Z",
+   "run": "morning",
    "level": "medium",
    "category": "policy",
-   "title_th": "ทรัมป์-สีจิ้นผิงพบกันที่ G20 จันทร์ 14 ธ.ค. ทรัมป์บอกจะต่อสงบศึกการค้า",
-   "summary_th": "ทรัมป์กล่าวเมื่อ 10 ธ.ค. ว่าจะขยายข้อตกลงสงบศึกการค้าสหรัฐฯ-จีนที่จะหมดอายุ 10 ม.ค. ('We'll extend it') แต่ยังไม่บอกว่านานเท่าไร ผู้นำทั้งสองมีกำหนดพบกันครั้งที่ 4 ของปีที่การประชุม G20 ที่ดอรัล ฟลอริดา วันจันทร์-อังคาร 14–15 ธ.ค. (ตรงกับคืนวันจันทร์-อังคารเวลาไทย) ข้อตกลงเดิมรวมการผ่อนคุมส่งออกเทคโนโลยีชิปของสหรัฐฯ และจีนผ่อนการส่งออกแร่หายาก",
+   "title_th": "ทรัมป์-สีจิ้นผิงร่วมมื้อค่ำที่ G20 อังคาร 15 ธ.ค. ลุ้นต่อสงบศึกการค้า",
+   "summary_th": "อัปเดต 14 ธ.ค.: Reuters รายงานว่าทรัมป์จะร่วมมื้อค่ำกับสีจิ้นผิงคืนวันอังคาร 15 ธ.ค. (เวลาสหรัฐฯ ตรงกับเช้าพุธไทย) ระหว่างการประชุม G20 ที่ไมอามี ทรัมป์กล่าวเมื่อ 10 ธ.ค. ว่าจะขยายสงบศึกการค้าที่หมดอายุ 10 ม.ค. (\"We'll extend it\") แต่จีนยังไม่ยืนยันอย่างเป็นทางการ · เช้าจันทร์ตลาดเอเชียเด้ง Nikkei +2.0% KOSPI +1.9% ฟิวเจอร์ส S&P 500 +0.5%",
    "impacts": [
     {
      "target": "ai",
@@ -5764,9 +5690,17 @@
     }
    ],
    "what_to_do_th": "ไม่ต้องทำอะไร แผนซื้อตามปกติ ถ้าข่าวการค้าทำให้หุ้นชิปร่วงทั้งกลุ่ม แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเอง",
-   "watch_next_th": "ผลการพบทรัมป์-สีจิ้นผิง 14–15 ธ.ค. · กำหนดหมดอายุสงบศึก 10 ม.ค. · งบ Oracle 14 ธ.ค. · Micron 17 ธ.ค.",
+   "watch_next_th": "ผลมื้อค่ำทรัมป์-สีจิ้นผิง 15 ธ.ค. (เวลาสหรัฐฯ) · สงบศึกหมดอายุ 10 ม.ค. · Lutnick ให้การเรื่องคุมส่งออกชิป 17 ธ.ค.",
    "caveat_th": "ทรัมป์ยังไม่ให้รายละเอียดและจีนยังไม่ยืนยัน การประชุมอาจจบโดยไม่มีข้อตกลงเรื่องชิป หรือตลาดอาจรับข่าวไปแล้ว",
    "sources": [
+    {
+     "label": "Reuters ผ่าน Investing.com: Asia stocks bounce, eyes on central banks and Nvidia (14 ธ.ค.)",
+     "url": "https://investing.com/news/stock-market-news/asia-stocks-bounce-eyes-on-central-banks-and-nvidia-5084159"
+    },
+    {
+     "label": "AFP via Gulf News: Trump signals extension of US-China trade truce (10 ธ.ค.)",
+     "url": "https://gulfnews.com/business/economy/trump-signals-extension-of-us-china-trade-truce-1.500779303"
+    },
     {
      "label": "AP via CP24: Trump says US and China will extend trade truce (10 ธ.ค. 2026)",
      "url": "https://www.cp24.com/news/world/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/"
@@ -5774,6 +5708,63 @@
     {
      "label": "Al Jazeera: Trump says US will extend trade truce with China (10 ธ.ค. 2026)",
      "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-ai-week-oracle-micron-lutnick",
+   "date": "2026-12-14",
+   "time_utc": "2026-12-14T00:55:00Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "sector",
+   "title_th": "สัปดาห์ชี้ชะตาหุ้น AI: งบ Oracle, Micron และไต่สวนคุมชิป",
+   "summary_th": "สัปดาห์นี้มีข่าวใหญ่ของหมวดชิป/AI: Oracle ประกาศงบหลังตลาดปิดจันทร์ 14 ธ.ค. (เวลาสหรัฐฯ) Micron ประกาศงบพฤหัส 17 ธ.ค. (บริษัทเคยคาดรายได้ไตรมาส ~$61.5 พันล้าน) และรัฐมนตรีพาณิชย์ Lutnick ให้การต่อสภาคองเกรสเรื่องคุมส่งออกชิปวันเดียวกัน · Reuters ระบุราคาหุ้น Nvidia ลดลงเกือบครึ่งจากจุดสูงสุดเดือน ต.ค. และ 10-Q ของ Nvidia เปิดเผยการสอบสวนจาก SEC/DOJ/กระทรวงพาณิชย์",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI",
+     "direction": "mixed",
+     "strength": "medium",
+     "reason_th": "งบ Oracle บอกว่าการลงทุนดาต้าเซ็นเตอร์ยังไปต่อได้แค่ไหนท่ามกลางความกังวลเรื่องเงินทุน AI ส่วน Micron สะท้อนความต้องการหน่วยความจำของ AI ผลออกมาดีหรือแย่จะลากทั้งกลุ่ม"
+    },
+    {
+     "target": "AVGO",
+     "label_th": "Broadcom",
+     "direction": "mixed",
+     "strength": "medium",
+     "reason_th": "Oracle เป็นผู้ลงทุนดาต้าเซ็นเตอร์รายใหญ่ ถ้ายืนยันแผนลงทุน จะหนุนความต้องการชิปเครือข่ายและชิปสั่งทำของ Broadcom"
+    },
+    {
+     "target": "KLAC",
+     "label_th": "KLA",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "การคุมส่งออกชิปที่เข้มขึ้นอาจกระทบยอดขายเครื่องตรวจวัดชิปให้จีน"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "Nvidia และหุ้น AI มีน้ำหนักมากในดัชนี ข่าวสัปดาห์นี้จึงอาจทำให้ดัชนีผันผวน"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร ซื้อตามแผนปกติ ถ้าหุ้นชิปร่วงทั้งกลุ่ม แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเอง (ไม่เกินกรอบที่ตั้งไว้)",
+   "watch_next_th": "Oracle 14 ธ.ค. หลังตลาดปิด (เช้า 15 ธ.ค. ไทย) · Micron และ Lutnick 17 ธ.ค. · ทรัมป์-สีจิ้นผิง 15 ธ.ค.",
+   "caveat_th": "เป็นการคาดการณ์ล่วงหน้า ถ้างบออกมาใกล้เคียงคาด ตลาดอาจแทบไม่ขยับ และข่าวการค้าสหรัฐฯ-จีนอาจกลบผลของงบ",
+   "sources": [
+    {
+     "label": "Investing.com: Stocks to watch in the week ahead Dec 14–18, 2026",
+     "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158"
+    },
+    {
+     "label": "Reuters ผ่าน Investing.com: Asia stocks bounce, eyes on central banks and Nvidia (14 ธ.ค.)",
+     "url": "https://investing.com/news/stock-market-news/asia-stocks-bounce-eyes-on-central-banks-and-nvidia-5084159"
+    },
+    {
+     "label": "TipRanks: The Week That Was, The Week Ahead (13 ธ.ค.)",
+     "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-13"
     }
    ]
   }

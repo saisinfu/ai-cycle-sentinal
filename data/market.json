@@ -64,7 +64,7 @@
    "source_url": "https://finance.yahoo.com/quote/ETN",
    "currency": "USD",
    "pe": 32.0,
-   "pe_5y_avg": 31.28,
+   "pe_5y_avg": 31.86,
    "pe_source_url": "https://fullratio.com/stocks/nyse-etn/pe-ratio",
    "name": "Eaton Corporation",
    "gauge": false
@@ -86,7 +86,7 @@
    "source_url": "https://finance.yahoo.com/quote/JPM",
    "currency": "USD",
    "pe": 12.71,
-   "pe_5y_avg": 11.05,
+   "pe_5y_avg": 11.75,
    "pe_source_url": "https://fullratio.com/stocks/nyse-jpm/pe-ratio",
    "name": "JPMorgan Chase",
    "gauge": false
@@ -108,7 +108,7 @@
    "source_url": "https://finance.yahoo.com/quote/V",
    "currency": "USD",
    "pe": 34.85,
-   "pe_5y_avg": 33.84,
+   "pe_5y_avg": 30.61,
    "pe_source_url": "https://fullratio.com/stocks/nyse-v/pe-ratio",
    "name": "Visa Inc.",
    "gauge": false
@@ -130,7 +130,7 @@
    "source_url": "https://finance.yahoo.com/quote/GS",
    "currency": "USD",
    "pe": 11.4,
-   "pe_5y_avg": 11.19,
+   "pe_5y_avg": 12.94,
    "pe_source_url": "https://fullratio.com/stocks/nyse-gs/pe-ratio",
    "name": "Goldman Sachs",
    "gauge": false
@@ -174,7 +174,7 @@
    "source_url": "https://finance.yahoo.com/quote/ISRG",
    "currency": "USD",
    "pe": 49.65,
-   "pe_5y_avg": 70.48,
+   "pe_5y_avg": 66.19,
    "pe_source_url": "https://fullratio.com/stocks/nasdaq-isrg/pe-ratio",
    "name": "Intuitive Surgical",
    "gauge": false
@@ -218,7 +218,7 @@
    "source_url": "https://finance.yahoo.com/quote/COST",
    "currency": "USD",
    "pe": 51.24,
-   "pe_5y_avg": 46.64,
+   "pe_5y_avg": 46.69,
    "pe_source_url": "https://fullratio.com/stocks/nasdaq-cost/pe-ratio",
    "name": "Costco Wholesale",
    "gauge": false
@@ -262,7 +262,7 @@
    "source_url": "https://finance.yahoo.com/quote/MCD",
    "currency": "USD",
    "pe": 22.45,
-   "pe_5y_avg": 27.6,
+   "pe_5y_avg": 25.78,
    "pe_source_url": "https://fullratio.com/stocks/nyse-mcd/pe-ratio",
    "name": "McDonald's",
    "gauge": false
@@ -284,7 +284,7 @@
    "source_url": "https://finance.yahoo.com/quote/BKNG",
    "currency": "USD",
    "pe": 16.86,
-   "pe_5y_avg": 39.51,
+   "pe_5y_avg": 38.4,
    "pe_source_url": "https://fullratio.com/stocks/nasdaq-bkng/pe-ratio",
    "name": "Booking Holdings",
    "gauge": false
@@ -328,7 +328,7 @@
    "source_url": "https://finance.yahoo.com/quote/ABNB",
    "currency": "USD",
    "pe": 35.57,
-   "pe_5y_avg": 36.53,
+   "pe_5y_avg": 36.16,
    "pe_source_url": "https://fullratio.com/stocks/nasdaq-abnb/pe-ratio",
    "name": "Airbnb",
    "gauge": false
@@ -350,7 +350,7 @@
    "source_url": "https://finance.yahoo.com/quote/LMT",
    "currency": "USD",
    "pe": 21.67,
-   "pe_5y_avg": 17.92,
+   "pe_5y_avg": 20.4,
    "pe_source_url": "https://fullratio.com/stocks/nyse-lmt/pe-ratio",
    "name": "Lockheed Martin",
    "gauge": false

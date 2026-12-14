@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T01:05:53Z",
+ "updated_at": "2026-12-14T01:07:19Z",
  "readings": [
   {
    "date": "2026-11-20",
@@ -1458,6 +1458,71 @@
      "key": "gold_thai",
      "label": "PPTV: ราคาทองปิดตลาด 10 ธ.ค. 2569 (สมาคมค้าทองคำ)",
      "url": "https://www.pptvhd36.com/news/Wealth/288518"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-14",
+   "indicators": {
+    "real_yield_10y_pct": 2.8,
+    "usd_index_change_3m_pct": 6.4,
+    "central_bank_gold_tonnes_q": 321.2,
+    "gold_etf_flows_tonnes_1m": -21,
+    "breakeven_inflation_10y_pct": 2.13,
+    "gold_usd_oz": 3743.7,
+    "usd_thb": 34.07,
+    "thai_gold_bar_sell_thb": 59750
+   },
+   "confidence": {
+    "real_yield": "high",
+    "dollar": "high",
+    "central_banks": "low",
+    "etf_flows": "high",
+    "inflation_expect": "low",
+    "prices": "high",
+    "gold_thai": "medium"
+   },
+   "notes_th": {
+    "real_yield": "ดอกเบี้ยแท้จริง 10 ปีสหรัฐฯ 2.80% (FRED 10 ธ.ค. ล่าสุด) จากเดิม 2.81% (9 ธ.ค.) ลดลงเล็กน้อย แต่ยังเกินเกณฑ์ 2.5% กดดันราคาทอง",
+    "dollar": "ดัชนีดอลลาร์ (DXY) 105.51 (ปิดศุกร์ 11 ธ.ค. Yahoo) เทียบ 3 เดือนก่อน 99.12 = +6.4% จากเดิม +6.1% ดอลลาร์แข็งกดดันราคาทอง",
+    "central_banks": "จันทร์ 14 ธ.ค. (เช้าไทย) ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · ธนาคารกลางทั่วโลกซื้อทองสุทธิไตรมาส 3/2026 = 321.2 ตัน (WGC) +42% เทียบปีก่อน ตัวเลขไตรมาส 4 ออกปลาย ม.ค.",
+    "etf_flows": "กองทุนทองทั่วโลก พ.ย. 2026 ไหลออก 21 ตัน (−1.6 พันล้านดอลลาร์, WGC) จากเดิมไหลเข้า 19 ตัน (ต.ค.) ยุติการไหลเข้า 4 เดือนติด ส่วนใหญ่จากอเมริกาเหนือและยุโรป",
+    "inflation_expect": "จันทร์ 14 ธ.ค. (เช้าไทย) ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · เงินเฟ้อคาดการณ์ 10 ปีสหรัฐฯ 2.13% (FRED 8 ธ.ค.) เปิดหน้าข้อมูลล่าสุดไม่ได้",
+    "prices": "ราคาปิดศุกร์ 11 ธ.ค. (Yahoo Finance) ตลาดสหรัฐฯ ยังไม่เปิดของวันจันทร์: GLD $340.79 (+0.78% วันศุกร์ 11/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -31.28%) · GDX $78.86 (+0.47% วันศุกร์ 11/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -31.92%)",
+    "gold_thai": "ทองโลก (GC=F) $3,743.7/ออนซ์ (ปิดศุกร์ 11 ธ.ค. Yahoo) เช้าจันทร์ตลาดเอเชียทองขึ้นราว +0.4% เป็น ~$3,744 (Reuters) · เงินบาท 34.07 บาท/ดอลลาร์ · ทองแท่งไทยขายออก 59,750 บาท (ปิดตลาด 11 ธ.ค. สมาคมค้าทองคำ ผ่าน PPTV ลง 800 บาท จากเดิม 60,550) · สำหรับคนถือทองในไทย: ราคาทองไทยขึ้นกับทั้งทองโลกและค่าเงินบาท วันที่ 11 ธ.ค. ทองไทยลงตามทองโลกที่อ่อนตัวช่วงกลางวัน แม้บาทอ่อนลงจะช่วยพยุงได้บางส่วน"
+   },
+   "prices": {
+    "GLD": 340.79,
+    "GDX": 78.86
+   },
+   "prices_as_of": "2026-12-11",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "real_yield",
+     "label": "FRED DFII10",
+     "url": "https://fred.stlouisfed.org/graph/?id=DFII10"
+    },
+    {
+     "key": "etf_flows",
+     "label": "WGC: Gold ETF flows Nov 2026",
+     "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12"
+    },
+    {
+     "key": "central_banks",
+     "label": "WGC Gold Demand Trends Q3 2026",
+     "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks"
+    },
+    {
+     "key": "gold_thai",
+     "label": "PPTV ราคาทองปิดตลาด 11 ธ.ค. 2569",
+     "url": "https://www.pptvhd36.com/news/Wealth/288582"
     }
    ],
    "created_by": "claude",

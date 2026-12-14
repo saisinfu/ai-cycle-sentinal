@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T01:05:53Z",
+ "updated_at": "2026-12-14T01:07:19Z",
  "readings": [
   {
    "confidence": {
@@ -3269,6 +3269,74 @@
      "key": "market",
      "label": "The Company Chronicle: Weekend brief 12 ธ.ค. (สรุปตลาดสัปดาห์)",
      "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-14",
+   "indicators": {
+    "capex_to_cloud_revenue_ratio": 1.58,
+    "chip_lead_time_weeks": 24,
+    "gpu_spot_price_usd_hr": 3.2,
+    "gpu_spot_price_change_1m_pct": 5.6,
+    "enterprise_ai_adoption_pct": 66.71,
+    "enterprise_ai_adoption_change_3m_pp": 1.82,
+    "power_grid_stress_level": 8.8
+   },
+   "confidence": {
+    "capex_vs_revenue": "low",
+    "chip_lead_time": "low",
+    "gpu_spot_price": "low",
+    "enterprise_adoption": "low",
+    "power_grid": "low",
+    "prices": "high"
+   },
+   "notes_th": {
+    "capex_vs_revenue": "จันทร์ 14 ธ.ค. (เช้าไทย) ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · 1.58 เท่า ตามงบไตรมาส 3/2026 ของ Microsoft, Alphabet, Amazon ตัวเลขใหม่หลังงบไตรมาสถัดไป (ปลาย ม.ค. 2027)",
+    "chip_lead_time": "คงไว้ 24 สัปดาห์ (ความเชื่อมั่นต่ำ) ยังไม่พบรายงานใหม่ · รายงานล่าสุด TrendForce 25 พ.ย.: สั่ง B300 ใหม่รอ 26–40 สัปดาห์ GB300 รอ 14–26 สัปดาห์ ค่ากลางราว 24",
+    "gpu_spot_price": "จันทร์ 14 ธ.ค. (เช้าไทย) ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · เปิดหน้า Ornn ไม่ได้ในรอบนี้ (ค่าเก่าตั้งแต่ 29 พ.ย.) ราคาเช่า H100 (Ornn OCPI) $3.20/ชม. +5.6% ใน 30 วัน · อ้างอิงดัชนีอื่น: Spheron ราคาเช่า H100 แบบ spot $3.29/ชม. (11 ธ.ค.) ไม่ได้ใช้คำนวณเพราะเป็นคนละดัชนี",
+    "enterprise_adoption": "จันทร์ 14 ธ.ค. (เช้าไทย) ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · Ramp AI Index ธุรกิจใหญ่ (FRED) ต.ค. 2026 = 66.7% เทียบ ก.ค. 64.9% = +1.8 จุดใน 3 เดือน · เว็บ Ramp ประกาศ พ.ย. แล้ว (ธุรกิจใหญ่ 59.1% จาก 58.8% ใน ต.ค. +0.3 จุด) แต่ใช้ฐานต่างจาก FRED จึงยังไม่นำมาใช้ รอ FRED อัปเดต",
+    "power_grid": "คงไว้ 8.8/10 (ความเชื่อมั่นต่ำ) ยังไม่มีข่าวใหม่ (เช้าจันทร์) · ประมูลกำลังผลิต PJM ปี 2029/30 ปิดรับ 15 ธ.ค. ผลประกาศปลาย ธ.ค. (ผู้ตรวจตลาดคาดชนเพดาน $337.83/MW-วัน)",
+    "prices": "ราคาปิดศุกร์ 11 ธ.ค. (Yahoo Finance) ตลาดสหรัฐฯ ยังไม่เปิดของวันจันทร์: KLAC $142.10 (+4.29% วันศุกร์ 11/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -52.90%) · AVGO $350.80 (+8.72% วันศุกร์ 11/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -27.15%) · ETN $320.37 (+0.14% วันศุกร์ 11/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -30.35%)"
+   },
+   "prices": {
+    "KLAC": 142.1,
+    "AVGO": 350.8,
+    "ETN": 320.37
+   },
+   "prices_as_of": "2026-12-11",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "chip_lead_time",
+     "label": "TrendForce: B300 lead times up to 40 weeks (25 พ.ย.)",
+     "url": "https://www.trendforce.com/news/2026-11-25/news-nvidia-b300-lead-times-reportedly-hit-40-weeks-rtx-60-may-face-delays-as-memory-supply-tightens/"
+    },
+    {
+     "key": "power_grid",
+     "label": "Maryland Matters: PJM auction proceeds",
+     "url": "https://marylandmatters.org/2026/12/09/pjm-power-auction-proceeds-despite-pleas-for-delay-from-maryland-other-states/"
+    },
+    {
+     "key": "enterprise_adoption",
+     "label": "Ramp AI Index",
+     "url": "https://ramp.com/data/ai-index"
+    },
+    {
+     "key": "power_grid",
+     "label": "S&P Global: PJM costs could rise $10B",
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/111226-pjm-customer-costs-could-increase-by-10-billion-after-dec-capacity-auction"
+    },
+    {
+     "key": "gpu_spot_price",
+     "label": "Spheron GPU Price Index H100 (11 ธ.ค.)",
+     "url": "https://www.spheron.network/gpu-price-index/h100/"
     }
    ],
    "created_by": "claude",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T01:05:53Z",
+ "updated_at": "2026-12-14T01:07:19Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1728,6 +1728,57 @@
      "key": "market",
      "label": "The Company Chronicle: Weekend brief 12 ธ.ค. (สรุปตลาดสัปดาห์)",
      "url": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-14",
+   "indicators": {
+    "consumer_sentiment": 55.7,
+    "food_services_sales_yoy_pct": 7.0,
+    "food_at_home_cpi_yoy_pct": 3.06,
+    "fao_food_price_yoy_pct": 5.4,
+    "costco_us_comp_sales_pct": 8.7
+   },
+   "confidence": {
+    "sentiment": "medium",
+    "restaurant_sales": "low",
+    "food_inflation": "high",
+    "input_cost": "high",
+    "costco_comps": "high",
+    "prices": "high"
+   },
+   "notes_th": {
+    "sentiment": "ความเชื่อมั่นผู้บริโภค ม.มิชิแกน ธ.ค. 2026 ค่าเบื้องต้น 55.7 (ประกาศ 4 ธ.ค. ตลาดคาด 53.0) จากเดิม 51.5 (พ.ย. ค่าสุดท้าย) ดีขึ้นและกลับมาเหนือเกณฑ์กังวล 55 เล็กน้อย",
+    "restaurant_sales": "จันทร์ 14 ธ.ค. (เช้าไทย) ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · ยอดขายร้านอาหาร ต.ค. 2026 +7.0% เทียบปีก่อน (ตัวเลข พ.ย. ออก 16 ธ.ค.)",
+    "food_inflation": "ราคาอาหารในบ้าน (FRED ปรับฤดูกาล) พ.ย. 2026 +3.06% เทียบปีก่อน จากเดิม +3.1% (ตัวเลข BLS ไม่ปรับฤดูกาล) ค่าเดือนเดียวกัน ยังต่ำกว่าเกณฑ์แจ้งเตือน 5%",
+    "input_cost": "ดัชนีราคาอาหารโลก FAO พ.ย. 2026 = 132.0 จุด สูงกว่า พ.ย. 2025 +5.4% (ตัวเลข ธ.ค. ออกต้นเดือน ม.ค.) ไม่เปลี่ยน",
+    "costco_comps": "Costco ยอดขายสาขาเดิมในสหรัฐฯ พ.ย. 2026 (ไม่รวมน้ำมันและค่าเงิน) +8.7% ตัวเลข ธ.ค. ออกต้นเดือน ม.ค. ไม่เปลี่ยน",
+    "prices": "ราคาปิดศุกร์ 11 ธ.ค. (Yahoo Finance) ตลาดสหรัฐฯ ยังไม่เปิดของวันจันทร์: COST $1,048.88 (-1.64% วันศุกร์ 11/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -5.82%) · PEP $133.97 (-0.15% วันศุกร์ 11/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -21.42%) · MCD $283.78 (+0.16% วันศุกร์ 11/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -16.79%)"
+   },
+   "prices": {
+    "COST": 1048.88,
+    "PEP": 133.97,
+    "MCD": 283.78
+   },
+   "prices_as_of": "2026-12-11",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "sentiment",
+     "label": "Morningstar/Dow Jones: UMich ธ.ค. เบื้องต้น",
+     "url": "https://www.morningstar.com/news/dow-jones/202612044628/us-consumer-mood-continuing-to-climb-in-december"
+    },
+    {
+     "key": "food_inflation",
+     "label": "FRED CUSR0000SAF11",
+     "url": "https://fred.stlouisfed.org/data/CUSR0000SAF11"
     }
    ],
    "created_by": "claude",
