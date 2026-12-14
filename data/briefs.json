@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T01:08:10Z",
+ "updated_at": "2026-12-14T13:54:26Z",
  "items": [
   {
    "id": "2026-10-28-morning",
@@ -1047,6 +1047,18 @@
     "2026-12-13-trump-xi-g20-truce-extension",
     "2026-12-06-irgc-five-tankers-fire-hormuz",
     "2026-12-14-ai-week-oracle-micron-lutnick"
+   ]
+  },
+  {
+   "id": "2026-12-14-evening",
+   "date": "2026-12-14",
+   "run": "evening",
+   "time_utc": "2026-12-14T13:54:26Z",
+   "headline_th": "ช่วงค่ำไม่มีข่าวที่ต้องทำอะไร",
+   "level": "low",
+   "text_th": "ช่วงค่ำไม่มีข่าวที่ต้องทำอะไร\nดูรายละเอียดในแอป AI Sentinel · ข้อมูลตามกฎ ไม่ใช่คำแนะนำการลงทุน",
+   "news_ids": [
+    "2026-12-14-premarket-muted-oracle-anthropic-lockup"
    ]
   }
  ]

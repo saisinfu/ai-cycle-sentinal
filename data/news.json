@@ -1,77 +1,6 @@
 {
- "updated_at": "2026-12-14T01:08:10Z",
+ "updated_at": "2026-12-14T13:54:26Z",
  "items": [
-  {
-   "id": "2026-11-07-iran-qeshm-strikes-hormuz",
-   "date": "2026-11-07",
-   "time_utc": "2026-11-07T13:43:00Z",
-   "run": "evening",
-   "level": "high",
-   "category": "war",
-   "title_th": "สหรัฐฯ โจมตีเกาะเกชม์ของอิหร่าน ช่องแคบฮอร์มุซตึงเครียด เสี่ยงขยายวง",
-   "summary_th": "ทรัมป์ยืนยัน (7 พ.ย.) ว่าสหรัฐฯ ทำ “การโจมตีเล็กน้อย” ที่เกาะเกชม์ในช่องแคบฮอร์มุซ ขณะที่ IRGC อ้างว่าเรือบรรทุกน้ำมันชนทุ่นระเบิดและไฟไหม้อีกลำ (ยังไม่มีการยืนยันจากหน่วยงานเดินเรือ) และยกเลิกข้อจำกัดระยะยิงขีปนาวุธ 1,200 ไมล์ ทรัมป์กำลังพิจารณาว่าจะกลับมาปฏิบัติการทางทหารเต็มรูปแบบหรือไม่ ราคาน้ำมันเบรนต์ดีดกลับ ~3.9% ไปที่ ~$98 หลังร่วงกว่า 8% วันที่ 5 พ.ย. ส่วนกาตาร์บอกว่าการเจรจาไกล่เกลี่ย “มีความคืบหน้า” อัปเดต 7 พ.ย. ค่ำ: กองบัญชาการ CENTCOM ยิงสกัดเรือพาณิชย์อีกลำที่พยายามฝ่าการปิดล้อมอิหร่าน (รวม 5 ลำตั้งแต่ ก.ค.) และตั้งหน่วย “Iron Gate” เพื่อตัดเส้นทางขนส่งทางบกและทะเลแคสเปียนของอิหร่าน ขณะที่ทรัมป์ย้ำว่า “กำลังคุยกับอิหร่าน และดีลอาจเกิดขึ้นได้” ยังไม่มีการกลับมาโจมตีเต็มรูปแบบ",
-   "impacts": [
-    {
-     "target": "main:sp500",
-     "label_th": "กองทุน S&P 500",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "ถ้าสงครามขยายวงช่วงสุดสัปดาห์ ตลาดเปิดวันจันทร์อาจลงแรง เพราะน้ำมันแพงดันเงินเฟ้อและความคาดหวังให้ Fed ขึ้นดอกเบี้ย"
-    },
-    {
-     "target": "main:nasdaq",
-     "label_th": "กองทุน NASDAQ",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "หุ้นเทคยังเปราะบางหลังร่วงหนักสัปดาห์นี้ ความเสี่ยงสงครามบวกดอกเบี้ยสูงกดดันหุ้นเติบโต"
-    },
-    {
-     "target": "travel",
-     "label_th": "ท่องเที่ยว",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "น้ำมันแพงเพิ่มต้นทุนสายการบินและค่าเดินทาง สงครามในอ่าวเปอร์เซียกระทบการเดินทางระหว่างประเทศ"
-    },
-    {
-     "target": "space",
-     "label_th": "อวกาศ / กลาโหม",
-     "direction": "positive",
-     "strength": "low",
-     "reason_th": "ความขัดแย้งยืดเยื้อหนุนความต้องการอาวุธ เช่น LMT"
-    },
-    {
-     "target": "main:gold",
-     "label_th": "ทองคำ",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "สงครามหนุนทองในฐานะสินทรัพย์ปลอดภัย แต่ถ้าน้ำมันดันเงินเฟ้อจน Fed ขึ้นดอกเบี้ย ทองจะถูกกดดัน (ทองล่าสุด ~$4,065)"
-    }
-   ],
-   "what_to_do_th": "ไม่ต้องขายเพราะข่าวสงคราม แผนยังซื้อตามปกติ ถ้าตลาดลงวันจันทร์ แผนจะใช้เงินสำรองซื้อเพิ่มตามระยะห่างจากจุดสูงสุด",
-   "watch_next_th": "ราคาน้ำมันตอนเปิดตลาดวันจันทร์ 9 พ.ย. · ประชุม รมต.ต่างประเทศ G7 ปารีส 9–10 พ.ย. · ความคืบหน้าการไกล่เกลี่ยของกาตาร์",
-   "sources": [
-    {
-     "label": "CBS News live updates · Nov 7",
-     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-strait-hormuz-persian-gulf/"
-    },
-    {
-     "label": "Gulf News · Nov 6",
-     "url": "https://gulfnews.com/world/mena/us-israel-iran-war-trump-warns-iran-heavy-hit-tehran-gulf-diplomacy-1.500737918"
-    },
-    {
-     "label": "Khaleej Times live · Nov 7",
-     "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-7-2026"
-    },
-    {
-     "label": "Geopolitics Unplugged · Nov 7",
-     "url": "https://geopoliticsunplugged.substack.com/p/trump-confirms-new-us-strikes-on"
-    },
-    {
-     "label": "RFE/RL live blog · Nov 7",
-     "url": "https://www.rferl.org/a/iran-live-blog-trump-middle-east/33803414.html"
-    }
-   ]
-  },
   {
    "id": "2026-11-08-houthi-riyadh-tankers-hormuz",
    "date": "2026-11-08",
@@ -5765,6 +5694,56 @@
     {
      "label": "TipRanks: The Week That Was, The Week Ahead (13 ธ.ค.)",
      "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-13"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-premarket-muted-oracle-anthropic-lockup",
+   "date": "2026-12-14",
+   "time_utc": "2026-12-14T13:20:00Z",
+   "run": "evening",
+   "level": "low",
+   "category": "market",
+   "title_th": "ก่อนเปิดตลาดจันทร์นิ่ง ฟิวเจอร์ส S&P +0.2% รอผลงบ Oracle คืนนี้",
+   "summary_th": "Reuters รายงานเวลา 05:30 น. (เวลานิวยอร์ก) 14 ธ.ค. ฟิวเจอร์ส S&P 500 +0.19% Nasdaq 100 −0.08% Dow +0.29% หลังสัปดาห์ก่อน S&P 500 ร่วง 3.2% · หุ้นชิปก่อนเปิดตลาดขยับไม่มาก (Nvidia ทรงตัว, AMD −1%, Micron −0.4%) ส่วน Anthropic −2~3% ก่อนหุ้นราว 300 ล้านหุ้นพ้นช่วงห้ามขาย 15 ธ.ค. · น้ำมันเบรนต์ +0.7% ราว $85.4 หลังฝ่ายฮูตีอ้างโจมตีท่อส่งน้ำมันและท่าเรือเจดดาห์ของซาอุฯ (ยังไม่มีการยืนยันจากซาอุฯ) · Musalem กรรมการ Fed พูดคืนนี้ และ Oracle ประกาศงบหลังตลาดปิด",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI (KLAC AVGO ETN)",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ก่อนเปิดตลาดหุ้นชิปนิ่งหลังเด้งวันศุกร์ ทิศทางต่อไปขึ้นกับงบ Oracle ซึ่งบอกว่าการลงทุนดาต้าเซ็นเตอร์ยังเดินหน้าแค่ไหน"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "หุ้น AI มีน้ำหนักมากในดัชนี การพ้นช่วงห้ามขายของหุ้น Anthropic และงบ Oracle อาจทำให้ผันผวนระยะสั้น"
+    },
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ถ้าน้ำมันเด้งแรงจากการโจมตีซาอุฯ จะเพิ่มแรงกดดันเงินเฟ้อในช่วงที่ Fed ยังเอนไปทางขึ้นดอกเบี้ย"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไร ซื้อตามแผนปกติ ถ้างบ Oracle ทำให้หุ้นชิปร่วงทั้งกลุ่ม แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเองตามกรอบที่ตั้งไว้",
+   "watch_next_th": "งบ Oracle หลังตลาดปิด 14 ธ.ค. (เช้า 15 ธ.ค. ไทย) · หุ้น Anthropic พ้นช่วงห้ามขาย 15 ธ.ค. · ยอดค้าปลีกสหรัฐฯ 16 ธ.ค. · Micron 17 ธ.ค.",
+   "caveat_th": "ตัวเลขก่อนเปิดตลาดเปลี่ยนได้เร็ว และข่าวจากการพบทรัมป์-สีจิ้นผิงหรือคำพูดกรรมการ Fed คืนนี้อาจกลบภาพนี้ได้ทั้งหมด",
+   "sources": [
+    {
+     "label": "Reuters ผ่าน Yahoo Finance: US stock futures muted as AI stocks steady after selloff (14 ธ.ค.)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
+    },
+    {
+     "label": "TipRanks: Stock Futures Muted After Last Week's AI-Related Losses (14 ธ.ค.)",
+     "url": "https://www.tipranks.com/news/stock-futures-muted-after-last-weeks-ai-related-losses"
+    },
+    {
+     "label": "The Defense Post: Houthis claim five attacks on Saudi pipeline, Jeddah port, Riyadh (13 ธ.ค.)",
+     "url": "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/"
     }
    ]
   }
