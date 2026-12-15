@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T01:07:19Z",
+ "updated_at": "2026-12-15T01:07:21Z",
  "readings": [
   {
    "date": "2026-11-07",
@@ -1914,6 +1914,72 @@
      "key": "defense_budget",
      "label": "The Hill: Senate approves stopgap funding (82–14)",
      "url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/amp/"
+    }
+   ],
+   "created_by": "claude",
+   "method_version": 1
+  },
+  {
+   "date": "2026-12-15",
+   "indicators": {
+    "defense_budget_score": 4.5,
+    "geopolitical_risk_index": 115.8,
+    "orbital_launches_ytd_growth_pct": -2.4,
+    "rklb_backlog_growth_yoy_pct": 225.0,
+    "us10y_change_3m_pp": -0.09
+   },
+   "confidence": {
+    "defense_budget": "medium",
+    "gpr": "low",
+    "launches": "low",
+    "rklb_backlog": "low",
+    "rates": "high",
+    "prices": "high"
+   },
+   "notes_th": {
+    "defense_budget": "คงไว้ 4.5/10 · ทรัมป์ลงนามงบชั่วคราวแล้ว เสาร์ 12 ธ.ค. หน่วยงานส่วนใหญ่มีงบถึง 19 มี.ค. 2027 (AP) งบคงระดับเดิม ไม่ใช่การเพิ่มจริง · ร่างกฎหมายกลาโหมประจำปีหลุดจากแพ็กเกจ เพราะเดโมแครตต้องการจำกัดงบปฏิบัติการในอิหร่าน และเดโมแครตจะคุมทั้งสองสภาตั้งแต่ ม.ค.",
+    "gpr": "อังคาร 15 ธ.ค. (เช้าไทย) ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · เปิดหน้า GPR ไม่ได้ในรอบนี้ ใช้ค่าเดิม ≈115.8",
+    "launches": "อังคาร 15 ธ.ค. (เช้าไทย) ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · คงไว้ −2.4% (ถึง 29 พ.ย.) · Orbitalradar นับการปล่อยปี 2026 ได้ 291 ครั้งถึง 7 ธ.ค. (ทั้งปี 2025 = 330) แต่ไม่มีตัวเลขช่วงเดียวกันของปีก่อนให้เทียบ",
+    "rklb_backlog": "อังคาร 15 ธ.ค. (เช้าไทย) ยังไม่พบตัวเลขใหม่ จึงคงค่าเดิม ความเชื่อมั่นต่ำ · Rocket Lab backlog ไตรมาส 3/2026 ≈ $3.57 พันล้าน +225% เทียบปีก่อน · 8 ธ.ค. ได้สัญญา NASA ดาวเทียม GDC มูลค่าสูงสุด $36.8 ล้าน (เล็กเมื่อเทียบ backlog)",
+    "rates": "ผลตอบแทนพันธบัตรสหรัฐฯ 10 ปี 4.88% (ปิดศุกร์ 11 ธ.ค. Yahoo) เทียบ 3 เดือนก่อน 4.97% = -0.09 จุด จากเดิม -0.01 ต่ำสุดตั้งแต่ 25 พ.ย.",
+    "prices": "ราคาปิดศุกร์ 11 ธ.ค. (Yahoo Finance) ระบบดึงราคาอัตโนมัติยังไม่อัปเดตราคาวันจันทร์ 14 ธ.ค. (คืนจันทร์ S&P 500 −1.15% Nasdaq −1.18%): LMT $610.34 (-1.30% วันศุกร์ 11/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -9.81%) · RKLB $55.84 (-1.46% วันศุกร์ 11/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -62.83%) · ASTS $23.91 (-4.09% วันศุกร์ 11/12, ต่ำกว่าจุดสูงสุด 52 สัปดาห์ -82.03%)"
+   },
+   "prices": {
+    "LMT": 610.34,
+    "RKLB": 55.84,
+    "ASTS": 23.91
+   },
+   "prices_as_of": "2026-12-11",
+   "sources": [
+    {
+     "key": "prices",
+     "label": "Yahoo Finance (data/market.json)",
+     "url": "https://finance.yahoo.com/"
+    },
+    {
+     "key": "defense_budget",
+     "label": "ABC News: Senate advances funding 85-14",
+     "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+    },
+    {
+     "key": "launches",
+     "label": "Orbitalradar launch database 2026",
+     "url": "https://orbitalradar.com/launch-database/year/2026"
+    },
+    {
+     "key": "rklb_backlog",
+     "label": "Rocket Lab: NASA GDC contract",
+     "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/nasa-selects-rocket-lab-build-launch-and-operate-gdc-spacecraft"
+    },
+    {
+     "key": "defense_budget",
+     "label": "The Hill: Senate approves stopgap funding (82–14)",
+     "url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/amp/"
+    },
+    {
+     "key": "defense_budget",
+     "label": "AP via WABE: Trump signs stopgap (12 ธ.ค.)",
+     "url": "https://www.wabe.org/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/"
     }
    ],
    "created_by": "claude",

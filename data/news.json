@@ -1,130 +1,6 @@
 {
- "updated_at": "2026-12-14T13:54:26Z",
+ "updated_at": "2026-12-15T01:08:02Z",
  "items": [
-  {
-   "id": "2026-11-08-houthi-riyadh-tankers-hormuz",
-   "date": "2026-11-08",
-   "time_utc": "2026-11-08T09:26:00Z",
-   "run": "evening",
-   "level": "high",
-   "category": "war",
-   "title_th": "ฮูตียิงขีปนาวุธใส่ริยาด อาคารอารัมโกเสียหาย เรือน้ำมันไฟไหม้ในฮอร์มุซ",
-   "summary_th": "เช้า 8 พ.ย. 2026 ซาอุฯ สกัดขีปนาวุธ 3 ลูก ขีปนาวุธร่อน 2 ลูก และโดรน 1 ลำจากเยเมน โดยมีเป้าหมายที่ริยาด เศษชิ้นส่วนตกใส่อาคารของ Saudi Aramco ในริยาด เสียหายเล็กน้อยและไม่มีผู้บาดเจ็บ ส่วนคืนวันที่ 7 พ.ย. UKMTO รายงานว่าเรือบรรทุกน้ำมันลำหนึ่งในช่องแคบฮอร์มุซถูกวัตถุไม่ทราบชนิดโจมตี และอีกลำเกิดไฟไหม้ใกล้คาซับ (โอมาน) โดยลูกเรือปลอดภัย ขณะที่อิหร่านอ้างว่าเรือ 2 ลำชนทุ่นระเบิด การเจรจาที่กาตาร์ไกล่เกลี่ยยังไม่คืบหน้า (อิหร่านกำลังพิจารณาข้อเสนอ) ตลาดน้ำมันและหุ้นสหรัฐฯ จะเปิดคืนวันจันทร์เวลาไทย จึงยังไม่มีราคาตอบสนอง",
-   "impacts": [
-    {
-     "target": "main:sp500",
-     "label_th": "กองทุน S&P 500",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "สงครามที่ลามไปถึงซาอุฯ อาจทำให้น้ำมันแพงขึ้นเมื่อตลาดเปิด ดันเงินเฟ้อและเพิ่มโอกาสที่ Fed จะขึ้นดอกเบี้ย ธ.ค."
-    },
-    {
-     "target": "main:nasdaq",
-     "label_th": "กองทุน NASDAQ",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "หุ้นเทคยังเปราะบางหลังร่วงหนักสัปดาห์ก่อน ข่าวสงครามบวกดอกเบี้ยสูงกดดันหุ้นเติบโตเพิ่ม"
-    },
-    {
-     "target": "travel",
-     "label_th": "ท่องเที่ยว",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "น้ำมันเครื่องบินแพงขึ้นและความไม่ปลอดภัยในตะวันออกกลางกดดันการเดินทาง (BKNG, MAR, ABNB)"
-    },
-    {
-     "target": "main:gold",
-     "label_th": "ทองคำ",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "สงครามหนุนทองในฐานะสินทรัพย์ปลอดภัย แต่ถ้าน้ำมันดันความคาดหวังให้ Fed ขึ้นดอกเบี้ย ก็ฉุดทองลง"
-    },
-    {
-     "target": "main:kkp",
-     "label_th": "KKP",
-     "direction": "negative",
-     "strength": "low",
-     "reason_th": "ไทยนำเข้าน้ำมัน ราคาน้ำมันที่สูงขึ้นกดดันเศรษฐกิจและหุ้นไทย"
-    }
-   ],
-   "what_to_do_th": "ไม่ต้องขายตามข่าว ถ้าตลาดเปิดวันจันทร์แล้วลง แผนจะใช้เงินสำรองซื้อเพิ่มตามระยะห่างจากจุดสูงสุดโดยอัตโนมัติ เตรียมใจรับความผันผวนเท่านั้น",
-   "watch_next_th": "ราคาน้ำมันตอนเปิดตลาด (เช้าวันจันทร์ 9 พ.ย. เวลาไทย) · ท่าทีทรัมป์ว่าจะโจมตีอิหร่านรอบใหม่หรือไม่ · ผลการเจรจาผ่านกาตาร์ · CPI สหรัฐฯ ต.ค. กลาง พ.ย.",
-   "sources": [
-    {
-     "label": "ABC News – Iran live updates (8 พ.ย.)",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-trump-good-call-netanyahu/?id=137762456"
-    },
-    {
-     "label": "Al Jazeera – Iran war live (8 พ.ย.)",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/11/8/iran-war-live-explosions-hit-qeshm-us-moves-to-block-land-supply-routes"
-    },
-    {
-     "label": "ABC (Australia) – Explosions heard in Strait of Hormuz",
-     "url": "https://www.abc.net.au/news/2026-11-08/iran-strait-of-hormuz-update-explosions-talks/107360730"
-    },
-    {
-     "label": "Iran International – live blog",
-     "url": "https://www.iranintl.com/en/liveblog/202611077068"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-09-iran-mines-irongate",
-   "date": "2026-11-09",
-   "time_utc": "2026-11-09T01:00:00+00:00",
-   "run": "morning",
-   "level": "high",
-   "category": "war",
-   "title_th": "เรือน้ำมันชนทุ่นระเบิดในฮอร์มุซ สหรัฐฯ ตั้งหน่วยปิดล้อมอิหร่านทางบก",
-   "summary_th": "8 พ.ย. 2026 กองทัพอิหร่านระบุเรือน้ำมัน 2 ลำไฟไหม้หลังชนทุ่นระเบิดในช่องแคบฮอร์มุซ และกองกำลังพิทักษ์ปฏิวัติประกาศยกเลิกเพดานพิสัยขีปนาวุธ 2,000 กม. ขณะที่ 7 พ.ย. สหรัฐฯ ตั้ง Task Force Iron Gate สกัดการขนส่งทางบกของอิหร่าน ส่วนอิหร่านกำลังพิจารณาข้อเสนอลดความตึงเครียดของกาตาร์ อัปเดตค่ำ 9 พ.ย.: ทรัมป์ให้สัมภาษณ์ CNN ว่า \"แทบไม่น่าจะต้อง\" สั่งโจมตีอิหร่านอีก หากการเจรจานิวเคลียร์และการเปิดช่องแคบฮอร์มุซคืบหน้า ราคาน้ำมันจึงลดลง (Brent ~96.5 ดอลลาร์ −1.8%, WTI ราว 88–90 ดอลลาร์) และนายกฯ กาตาร์มีกำหนดพบทรัมป์ที่ทำเนียบขาววันนี้",
-   "impacts": [
-    {
-     "target": "travel",
-     "label_th": "ท่องเที่ยว",
-     "direction": "negative",
-     "strength": "medium",
-     "reason_th": "ความเสี่ยงต่อการขนส่งน้ำมันยังอยู่ แต่สัญญาณผ่อนคลายของทรัมป์ทำให้น้ำมันลดลง 9 พ.ย. ถ้าเจรจาคืบหน้า ต้นทุนสายการบินจะเบาลง"
-    },
-    {
-     "target": "space",
-     "label_th": "อวกาศ/กลาโหม",
-     "direction": "positive",
-     "strength": "low",
-     "reason_th": "สงครามยืดเยื้อหนุนความต้องการอาวุธและงบกลาโหม เช่น LMT"
-    },
-    {
-     "target": "main:gold",
-     "label_th": "ทองคำ (GLD)",
-     "direction": "positive",
-     "strength": "medium",
-     "reason_th": "ความเสี่ยงภูมิรัฐศาสตร์ทำให้นักลงทุนหาสินทรัพย์ปลอดภัย"
-    },
-    {
-     "target": "main:sp500",
-     "label_th": "S&P 500",
-     "direction": "mixed",
-     "strength": "low",
-     "reason_th": "น้ำมันลดลงช่วยลดแรงกดดันเงินเฟ้อ ฟิวเจอร์ส S&P 500 บวก ~0.5% เช้า 9 พ.ย. แต่ถ้าความขัดแย้งปะทุอีกตลาดอาจกลับมาผันผวน"
-    }
-   ],
-   "what_to_do_th": "ไม่ต้องขายหรือรีบซื้อตามข่าว สถานการณ์ยังเปลี่ยนเร็ว แผนยังซื้อตามปกติและใช้เงินสำรองเมื่อราคาย่อ",
-   "watch_next_th": "ผลการพบกันระหว่างนายกฯ กาตาร์กับทรัมป์ 9 พ.ย. · ประชุม G7 ปารีส 9–10 พ.ย. · ราคาน้ำมันหลัง CPI 10 พ.ย.",
-   "sources": [
-    {
-     "label": "ABC News (8 Nov 2026)",
-     "url": "https://www.abc.net.au/news/2026-11-08/iran-strait-of-hormuz-update-explosions-talks/107360730"
-    },
-    {
-     "label": "CBS News live updates",
-     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-strait-hormuz-persian-gulf/"
-    },
-    {
-     "label": "The National (9 Nov 2026)",
-     "url": "https://www.thenationalnews.com/business/energy/2026/11/09/oil-edges-lower-as-trump-plays-down-prospect-of-new-us-attacks-on-iran/"
-    }
-   ],
-   "updated_at": "2026-11-09T13:55:58+00:00"
-  },
   {
    "id": "2026-11-09-msft-oracle-winddown",
    "date": "2026-11-09",
@@ -5744,6 +5620,105 @@
     {
      "label": "The Defense Post: Houthis claim five attacks on Saudi pipeline, Jeddah port, Riyadh (13 ธ.ค.)",
      "url": "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-us-stocks-reverse-tech-banks",
+   "date": "2026-12-15",
+   "time_utc": "2026-12-14T21:10:00Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "market",
+   "title_th": "คืนจันทร์หุ้นสหรัฐฯ กลับตัวลง S&P 500 −1.15% หุ้นเทคและธนาคารฉุด",
+   "summary_th": "จันทร์ 14 ธ.ค. ตลาดเปิดบวก Nasdaq เคยขึ้นถึง 1.4% แต่ปิดกลับตัวลง: S&P 500 −1.15% (6,984.58) Nasdaq −1.18% Dow −1.01% Nvidia −3.2% JPMorgan ลงเกือบ 3% VIX ขึ้นเป็นราว 24.5 · ตลาดยังกังวลว่า Fed จะขึ้นดอกเบี้ยอีกเดือน ม.ค. (ให้โอกาสราว 85%) ผลตอบแทนพันธบัตร 10 ปี 4.86% ทองโลกอ่อนลง",
+   "impacts": [
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "หุ้นเทคใหญ่อย่าง Nvidia ถูกขายทำกำไรหลังเด้งวันศุกร์ ดัชนีลงราว 1%"
+    },
+    {
+     "target": "main:sp500",
+     "label_th": "กองทุน S&P 500",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ความคาดหวังว่า Fed จะขึ้นดอกเบี้ยต่อกดมูลค่าหุ้นทั้งตลาด"
+    },
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "หุ้นชิปผันผวนตามความกังวลเรื่องเงินลงทุน AI และดอกเบี้ย"
+    },
+    {
+     "target": "main:gold",
+     "label_th": "ทองคำ",
+     "direction": "negative",
+     "strength": "low",
+     "reason_th": "ดอลลาร์แข็งและคาดการณ์ดอกเบี้ยสูงขึ้นทำให้ถือทองที่ไม่มีดอกเบี้ยน่าสนใจน้อยลง"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องขาย การลงวันเดียวราว 1% เป็นความผันผวนปกติ แผนงบยืดหยุ่นจะใช้เงินสำรองซื้อเพิ่มเองเมื่อราคาย่อลึก",
+   "watch_next_th": "PPI พ.ย. คืนนี้ (15 ธ.ค.) · ทรัมป์-สีจิ้นผิงร่วมมื้อค่ำที่ G20 15 ธ.ค. (เวลาสหรัฐฯ) · ยอดค้าปลีก 16 ธ.ค. · งบ Micron 17 ธ.ค.",
+   "caveat_th": "ตัวเลขทองและน้ำมันคืนนี้จากแต่ละแหล่งไม่ตรงกัน และถ้า PPI ออกมาต่ำกว่าคาด ตลาดอาจลดการคาดการณ์ขึ้นดอกเบี้ยและฟื้นตัวเร็ว",
+   "sources": [
+    {
+     "label": "Vista: Daily Market Summary 14 ธ.ค.",
+     "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+    },
+    {
+     "label": "Yahoo Finance: Stock market today 14 ธ.ค.",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-oracle-q2-beat-capex",
+   "date": "2026-12-15",
+   "time_utc": "2026-12-14T21:30:00Z",
+   "run": "morning",
+   "level": "medium",
+   "category": "earnings",
+   "title_th": "Oracle งบดีกว่าคาด คลาวด์ +80% หุ้นขึ้น ~4% หลังปิดตลาด แต่ลงทุนหนัก",
+   "summary_th": "Oracle ประกาศงบไตรมาส 2 (ปีบัญชี 2027) เมื่อ 14 ธ.ค. หลังตลาดปิด: รายได้ $22.09 พันล้าน +38% สูงกว่าคาดราว $0.77 พันล้าน คลาวด์โครงสร้างพื้นฐาน +146% งานในมือ (RPO) $638 พันล้าน และคงงบลงทุนทั้งปี $90–95 พันล้าน · แต่กระแสเงินสดอิสระไตรมาสนี้ติดลบ $24.4 พันล้าน ต้องระดมทุนเพิ่ม $20 พันล้าน หุ้นขึ้นราว 4% หลังตลาดปิด",
+   "impacts": [
+    {
+     "target": "ai",
+     "label_th": "หมวดชิป/AI",
+     "direction": "positive",
+     "strength": "medium",
+     "reason_th": "ความต้องการศูนย์ข้อมูล AI ยังโตแรงและงบลงทุนไม่ถูกตัด หนุนความต้องการชิปเครือข่าย (AVGO) อุปกรณ์ผลิตชิป (KLAC) และระบบไฟฟ้า (ETN)"
+    },
+    {
+     "target": "ETN",
+     "label_th": "Eaton",
+     "direction": "positive",
+     "strength": "low",
+     "reason_th": "Oracle เร่งสร้างแคมปัสระดับกิกะวัตต์ ต้องใช้อุปกรณ์ไฟฟ้าจำนวนมาก"
+    },
+    {
+     "target": "main:nasdaq",
+     "label_th": "กองทุน NASDAQ",
+     "direction": "mixed",
+     "strength": "low",
+     "reason_th": "ช่วยลดความกังวลฟองสบู่ AI ระยะสั้น แต่การใช้เงินสดและก่อหนี้สูงยังเป็นความเสี่ยง"
+    }
+   ],
+   "what_to_do_th": "ไม่ต้องทำอะไรเพิ่ม DCA หมวดชิป/AI ตามน้ำหนักโซนเตือนล่วงหน้าเหมือนเดิม",
+   "watch_next_th": "ราคาเปิดคืนนี้ของ ORCL และหุ้นชิป · งบ Micron 17 ธ.ค. · Lutnick ให้การเรื่องคุมส่งออกชิป 17 ธ.ค.",
+   "caveat_th": "ถ้าตลาดหันไปกังวลเรื่องกระแสเงินสดติดลบและหนี้ของ Oracle แทนการเติบโต การขึ้นหลังปิดตลาดอาจหายไปในการซื้อขายปกติ",
+   "sources": [
+    {
+     "label": "TradingKey: Oracle Q2 FY27",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262348498-oracle-q2-earnings-oci-free-cash-flow-tradingkey"
+    },
+    {
+     "label": "Vista: Daily Market Summary 14 ธ.ค.",
+     "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
     }
    ]
   }
