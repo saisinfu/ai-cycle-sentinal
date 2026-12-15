@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T01:08:02Z",
+ "updated_at": "2026-12-15T13:55:00Z",
  "items": [
   {
    "id": "2026-10-28-morning",
@@ -1072,6 +1072,19 @@
    "news_ids": [
     "2026-12-15-us-stocks-reverse-tech-banks",
     "2026-12-15-oracle-q2-beat-capex"
+   ]
+  },
+  {
+   "id": "2026-12-15-evening",
+   "date": "2026-12-15",
+   "run": "evening",
+   "time_utc": "2026-12-15T13:55:00Z",
+   "headline_th": "ช่วงค่ำไม่มีข่าวที่ต้องทำอะไร",
+   "level": "medium",
+   "text_th": "ช่วงค่ำไม่มีข่าวที่ต้องทำอะไร\nฟิวเจอร์สหุ้นสหรัฐฯ ฟื้นราว 0.6–0.7% หลังงบ Oracle ดีกว่าคาด รอตัวเลข PPI คืนนี้ ซื้อตามแผนเดิม\nดูรายละเอียดในแอป AI Sentinel · ข้อมูลตามกฎ ไม่ใช่คำแนะนำการลงทุน",
+   "news_ids": [
+    "2026-12-15-oracle-q2-beat-capex",
+    "2026-12-15-futures-rebound-ppi-bitcoin"
    ]
   }
  ]
