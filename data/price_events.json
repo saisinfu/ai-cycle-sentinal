@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T09:53:57+00:00",
+ "updated_at": "2026-12-16T21:23:12+00:00",
  "rules": {
   "day_drop_pct": -7.0,
   "drawdown_pct": -20.0,
@@ -9,7 +9,7 @@
   "KLAC": false,
   "AVGO": false,
   "ETN": false,
-  "JPM": true,
+  "JPM": false,
   "V": true,
   "GS": false,
   "GLD": false,
@@ -327,6 +327,17 @@
    "drawdown_pct": -21.3,
    "title_th": "PEP ต่ำกว่าจุดสูงสุดเกิน 20%",
    "detail_th": "ราคา 134.17 ต่ำกว่าจุดสูงสุด 52 สัปดาห์ (170.49) อยู่ 21.3%"
+  },
+  {
+   "date": "2026-12-16",
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "kind": "drawdown",
+   "value": -20.04,
+   "price": 292.01,
+   "drawdown_pct": -20.04,
+   "title_th": "JPM ต่ำกว่าจุดสูงสุดเกิน 20%",
+   "detail_th": "ราคา 292.01 ต่ำกว่าจุดสูงสุด 52 สัปดาห์ (365.18) อยู่ 20.0%"
   }
  ]
 }
